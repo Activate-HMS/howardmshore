@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+content/generated
+# Accidental binary scrape artifacts (exceed GitHub size limits)
+data/scraped/pages/wp-content--uploads--*.json
+*.log
+.DS_Store

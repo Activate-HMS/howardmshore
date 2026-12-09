@@ -1,0 +1,12 @@
+books:
+  - slug: "the-leader-launchpad"
+    credentials: "USA Today, Wall Street Journal, Amazon, and Barnes & Noble bestseller"
+  - slug: "your-business-is-a-leaky-bucket"
+    credentials: "Amazon bestseller"
+  - slug: "dont-be-a-hero"
+    title: "Don't Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance"
+    publishDate: "2027-02-23"
+    status: "forthcoming"
+    ctaLabel: "Keep me updated"
+seo:
+  description: "Books by Howard M. Shore — The Leader Launchpad, Your Business Is a Leaky Bucket, and Don't Be a Hero (February 23, 2027)."

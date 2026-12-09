@@ -1,0 +1,10 @@
+removeParagraphsContaining:
+  - "But it's not all talk"
+  - "Other Topics Include"
+  - "DOWNLOAD ONE SHEET"
+organizationsSection:
+  title: "Organizations Howard Has Spoken For"
+  placeholder: "Add organization names from Attachment C when provided. This section is structured and ready for the client list."
+seo:
+  description: "Book Howard M. Shore for keynotes on leadership, growth, and the Leader Launchpad trilogy."
+mediaKitHref: "/media/"

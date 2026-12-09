@@ -1,0 +1,43 @@
+{
+  "columns": [
+    {
+      "title": "About",
+      "links": [{ "label": "About", "href": "/about/" }]
+    },
+    {
+      "title": "Speaking",
+      "links": [{ "label": "Speaking", "href": "/speaking/" }]
+    },
+    {
+      "title": "Resources",
+      "links": [{ "label": "Blog", "href": "/blog/" }]
+    },
+    {
+      "title": "Coaching",
+      "links": [
+        { "label": "Work with Activate Group", "href": "/coaching/" },
+        { "label": "Business", "href": "/coaching/" },
+        { "label": "Executive", "href": "/coaching/" }
+      ]
+    },
+    {
+      "title": "Press/Media",
+      "links": [{ "label": "Press Kit", "href": "/media/" }]
+    },
+    {
+      "title": "Activate Group",
+      "links": [
+        { "label": "Find a Coach", "href": "https://activategroupinc.com/contact/", "external": true },
+        { "label": "Become a Coach", "href": "https://activategroupinc.com/become-a-coach/", "external": true }
+      ]
+    },
+    {
+      "title": "Contact",
+      "links": [
+        { "label": "Bookings", "href": "mailto:info@howardmshore.com?subject=Speaking%20Booking", "external": true },
+        { "label": "Media Interviews", "href": "mailto:info@howardmshore.com?subject=Media%20Interview", "external": true }
+      ]
+    }
+  ],
+  "copyright": "©2026 Howard M. Shore - All rights reserved."
+}

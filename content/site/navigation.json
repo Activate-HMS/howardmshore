@@ -1,0 +1,11 @@
+{
+  "links": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Coaching", "href": "/coaching/" },
+    { "label": "Books", "href": "/books/" },
+    { "label": "Speaking", "href": "/speaking/" },
+    { "label": "Media", "href": "/media/" },
+    { "label": "Blog", "href": "/blog/" }
+  ]
+}

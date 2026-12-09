@@ -1,0 +1,16 @@
+bios:
+  - id: "short"
+    label: "Short bio"
+    placeholder: "Paste short bio copy when provided."
+  - id: "medium"
+    label: "Medium bio"
+    placeholder: "Paste medium bio copy when provided."
+  - id: "long"
+    label: "Long bio"
+    placeholder: "Paste long bio copy when provided."
+  - id: "speaker"
+    label: "Speaker bio"
+    placeholder: "Paste speaker bio copy when provided."
+pressKitHref: "/media/"
+seo:
+  description: "Media resources, bios, and headshots for Howard M. Shore — author, keynote speaker, and CEO coach."

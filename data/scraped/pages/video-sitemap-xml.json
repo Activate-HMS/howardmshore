@@ -1,0 +1,18 @@
+{
+  "url": "https://howardmshore.com/video-sitemap.xml",
+  "pathname": "/video-sitemap.xml",
+  "pageSlug": "video-sitemap-xml",
+  "crawledAt": "2026-12-09T04:57:19.700Z",
+  "statusCode": 200,
+  "contentType": "text/xml; charset=UTF-8",
+  "title": "/video-sitemap.xml",
+  "openGraph": {},
+  "twitter": {},
+  "headings": [],
+  "landmarks": {},
+  "contentText": "https://howardmshore.com/video/video-1/ 2020-06-05T18:08:01+00:00 https://howardmshore.com/video/video-2/ 2020-06-05T18:09:35+00:00 https://howardmshore.com/video/video-3/ 2020-06-05T18:32:11+00:00 https://howardmshore.com/wp-content/uploads/2020/06/fpd2q6xwwsgsft17tzennequvb7b-mp3-image.jpg",
+  "contentBlocks": [],
+  "links": [],
+  "assets": [],
+  "localImagesDir": "/pages/video-sitemap-xml/images"
+}

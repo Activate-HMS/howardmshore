@@ -1,0 +1,16 @@
+type: bridge
+seo:
+  title: "Coaching - Howard M. Shore"
+  description: "Coaching with Howard M. Shore and the Activate Group team for CEOs and leadership teams ready to accelerate growth."
+title: "Coaching"
+intro: "Howard M. Shore is the Founder, CEO & President of Activate Group, Inc. He and the AGI coaching team work side-by-side with CEOs and their leadership teams—not as outsiders, but as partners focused on measurable results."
+body: "Personal coaching inquiries are handled through Activate Group, where executive, team, and business coaching programs are tailored to privately held companies with 30+ employees."
+links:
+  - label: "Executive Coaching"
+    href: "https://activategroupinc.com/coaching/executive-coaching/"
+  - label: "Team Coaching"
+    href: "https://activategroupinc.com/coaching/team-coaching/"
+  - label: "Business Coaching"
+    href: "https://activategroupinc.com/coaching/business-coaching/"
+  - label: "Contact Activate Group"
+    href: "https://activategroupinc.com/contact/"

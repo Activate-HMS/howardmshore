@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-source-serif);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1c1c1c;
+  --card: #ffffff;
+  --card-foreground: #1c1c1c;
+  --muted: #f4f6f7;
+  --muted-foreground: #4a5560;
+  --border: #d7dee2;
+  --primary: #084f61;
+  --primary-foreground: #ffffff;
+  --accent: #bc8e1e;
+  --accent-foreground: #ffffff;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif tracking-tight;
+    color: inherit;
+  }
+}
+
+.prose-hms {
+  @apply max-w-none text-foreground/90 leading-relaxed;
+}
+
+.prose-hms h2 {
+  @apply mt-10 mb-4 text-3xl font-serif;
+}
+
+.prose-hms h3 {
+  @apply mt-8 mb-3 text-2xl font-serif;
+}
+
+.prose-hms p {
+  @apply mb-4;
+}
+
+.prose-hms ul {
+  @apply mb-4 list-disc pl-6 space-y-1;
+}
+
+.prose-hms a {
+  @apply text-accent underline-offset-4 hover:underline;
+}

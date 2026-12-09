@@ -1,0 +1,378 @@
+{
+  "site": {
+    "seed": "https://howardmshore.com/",
+    "origin": "https://howardmshore.com",
+    "scrapedAt": "2026-12-09T05:01:14.802Z",
+    "options": {
+      "url": "https://howardmshore.com/",
+      "maxPages": 500,
+      "maxDepth": 10,
+      "delayMs": 300,
+      "concurrency": 5,
+      "useSitemap": true,
+      "useBrowser": false,
+      "saveHtml": false,
+      "waitMs": 2000
+    },
+    "jobId": "d9785c36-b727-4de0-94d9-16508759524a"
+  },
+  "stats": {
+    "pages": 50,
+    "images": 203,
+    "bytesDownloaded": 67606280,
+    "errors": 0
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "pathname": "/",
+      "title": "Howard M. Shore",
+      "localImagesDir": "/pages/index/images",
+      "jsonPath": "data/scraped/pages/index.json"
+    },
+    {
+      "slug": "post-sitemap-xml",
+      "pathname": "/post-sitemap.xml",
+      "title": "/post-sitemap.xml",
+      "localImagesDir": "/pages/post-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/post-sitemap-xml.json"
+    },
+    {
+      "slug": "page-sitemap-xml",
+      "pathname": "/page-sitemap.xml",
+      "title": "/page-sitemap.xml",
+      "localImagesDir": "/pages/page-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/page-sitemap-xml.json"
+    },
+    {
+      "slug": "testimonial-sitemap-xml",
+      "pathname": "/testimonial-sitemap.xml",
+      "title": "/testimonial-sitemap.xml",
+      "localImagesDir": "/pages/testimonial-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/testimonial-sitemap-xml.json"
+    },
+    {
+      "slug": "book-sitemap-xml",
+      "pathname": "/book-sitemap.xml",
+      "title": "/book-sitemap.xml",
+      "localImagesDir": "/pages/book-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/book-sitemap-xml.json"
+    },
+    {
+      "slug": "speak-sitemap-xml",
+      "pathname": "/speak-sitemap.xml",
+      "title": "/speak-sitemap.xml",
+      "localImagesDir": "/pages/speak-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/speak-sitemap-xml.json"
+    },
+    {
+      "slug": "photo-sitemap-xml",
+      "pathname": "/photo-sitemap.xml",
+      "title": "/photo-sitemap.xml",
+      "localImagesDir": "/pages/photo-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/photo-sitemap-xml.json"
+    },
+    {
+      "slug": "video-sitemap-xml",
+      "pathname": "/video-sitemap.xml",
+      "title": "/video-sitemap.xml",
+      "localImagesDir": "/pages/video-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/video-sitemap-xml.json"
+    },
+    {
+      "slug": "category-sitemap-xml",
+      "pathname": "/category-sitemap.xml",
+      "title": "/category-sitemap.xml",
+      "localImagesDir": "/pages/category-sitemap-xml/images",
+      "jsonPath": "data/scraped/pages/category-sitemap-xml.json"
+    },
+    {
+      "slug": "about",
+      "pathname": "/about/",
+      "title": "About - Howard M. Shore",
+      "localImagesDir": "/pages/about/images",
+      "jsonPath": "data/scraped/pages/about.json"
+    },
+    {
+      "slug": "coaching",
+      "pathname": "/coaching/",
+      "title": "Coaching - Howard M. Shore",
+      "localImagesDir": "/pages/coaching/images",
+      "jsonPath": "data/scraped/pages/coaching.json"
+    },
+    {
+      "slug": "books",
+      "pathname": "/books/",
+      "title": "Books - Howard M. Shore",
+      "localImagesDir": "/pages/books/images",
+      "jsonPath": "data/scraped/pages/books.json"
+    },
+    {
+      "slug": "speaking",
+      "pathname": "/speaking/",
+      "title": "Speaking - Howard M. Shore",
+      "localImagesDir": "/pages/speaking/images",
+      "jsonPath": "data/scraped/pages/speaking.json"
+    },
+    {
+      "slug": "media",
+      "pathname": "/media/",
+      "title": "Media - Howard M. Shore",
+      "localImagesDir": "/pages/media/images",
+      "jsonPath": "data/scraped/pages/media.json"
+    },
+    {
+      "slug": "blog",
+      "pathname": "/blog/",
+      "title": "Blog - Howard M. Shore",
+      "localImagesDir": "/pages/blog/images",
+      "jsonPath": "data/scraped/pages/blog.json"
+    },
+    {
+      "slug": "how-does-impatience-affect-leadership",
+      "pathname": "/how-does-impatience-affect-leadership/",
+      "title": "How Does Impatience Affect Leadership? - Howard M. Shore",
+      "localImagesDir": "/pages/how-does-impatience-affect-leadership/images",
+      "jsonPath": "data/scraped/pages/how-does-impatience-affect-leadership.json"
+    },
+    {
+      "slug": "the-10-steps-to-acquire-top-talent",
+      "pathname": "/the-10-steps-to-acquire-top-talent/",
+      "title": "The 10 Steps to Acquire Top Talent - Howard M. Shore",
+      "localImagesDir": "/pages/the-10-steps-to-acquire-top-talent/images",
+      "jsonPath": "data/scraped/pages/the-10-steps-to-acquire-top-talent.json"
+    },
+    {
+      "slug": "are-you-sending-mixed-motivational-messages",
+      "pathname": "/are-you-sending-mixed-motivational-messages/",
+      "title": "Are You Sending Mixed Motivational Messages? - Howard M. Shore",
+      "localImagesDir": "/pages/are-you-sending-mixed-motivational-messages/images",
+      "jsonPath": "data/scraped/pages/are-you-sending-mixed-motivational-messages.json"
+    },
+    {
+      "slug": "blog--strategy",
+      "pathname": "/blog/strategy/",
+      "title": "Strategy - Howard M. Shore",
+      "localImagesDir": "/pages/blog--strategy/images",
+      "jsonPath": "data/scraped/pages/blog--strategy.json"
+    },
+    {
+      "slug": "book--your-business-is-a-leaky-bucket",
+      "pathname": "/book/your-business-is-a-leaky-bucket/",
+      "title": "Your Business is a Leaky Bucket - Howard M. Shore",
+      "localImagesDir": "/pages/book--your-business-is-a-leaky-bucket/images",
+      "jsonPath": "data/scraped/pages/book--your-business-is-a-leaky-bucket.json"
+    },
+    {
+      "slug": "book--the-leader-launchpad",
+      "pathname": "/book/the-leader-launchpad/",
+      "title": "The Leader Launchpad - Howard M. Shore",
+      "localImagesDir": "/pages/book--the-leader-launchpad/images",
+      "jsonPath": "data/scraped/pages/book--the-leader-launchpad.json"
+    },
+    {
+      "slug": "wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf",
+      "pathname": "/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf",
+      "title": "/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf",
+      "localImagesDir": "/pages/wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf/images",
+      "jsonPath": "data/scraped/pages/wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf.json"
+    },
+    {
+      "slug": "wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3",
+      "pathname": "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3",
+      "title": "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3",
+      "localImagesDir": "/pages/wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3/images",
+      "jsonPath": "data/scraped/pages/wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3.json"
+    },
+    {
+      "slug": "wp-content--uploads--2020--06--howardmshore-onesheet-png",
+      "pathname": "/wp-content/uploads/2020/06/HowardMShore-OneSheet.png",
+      "title": "/wp-content/uploads/2020/06/HowardMShore-OneSheet.png",
+      "localImagesDir": "/pages/wp-content--uploads--2020--06--howardmshore-onesheet-png/images",
+      "jsonPath": "data/scraped/pages/wp-content--uploads--2020--06--howardmshore-onesheet-png.json"
+    },
+    {
+      "slug": "increase-business-success-by-identifying-growth-accelerators",
+      "pathname": "/increase-business-success-by-identifying-growth-accelerators/",
+      "title": "Increase Business Success by Identifying Growth Accelerators - Howard M. Shore",
+      "localImagesDir": "/pages/increase-business-success-by-identifying-growth-accelerators/images",
+      "jsonPath": "data/scraped/pages/increase-business-success-by-identifying-growth-accelerators.json"
+    },
+    {
+      "slug": "category--all-blogs",
+      "pathname": "/category/all-blogs/",
+      "title": "All Blogs Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--all-blogs/images",
+      "jsonPath": "data/scraped/pages/category--all-blogs.json"
+    },
+    {
+      "slug": "category--accountability",
+      "pathname": "/category/accountability/",
+      "title": "Accountability Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--accountability/images",
+      "jsonPath": "data/scraped/pages/category--accountability.json"
+    },
+    {
+      "slug": "category--leadership",
+      "pathname": "/category/leadership/",
+      "title": "Leadership Development Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--leadership/images",
+      "jsonPath": "data/scraped/pages/category--leadership.json"
+    },
+    {
+      "slug": "three-leadership-mindsets-for-rocket-launchers",
+      "pathname": "/three-leadership-mindsets-for-rocket-launchers/",
+      "title": "Three Leadership Mindsets for Rocket Launchers - Howard M. Shore",
+      "localImagesDir": "/pages/three-leadership-mindsets-for-rocket-launchers/images",
+      "jsonPath": "data/scraped/pages/three-leadership-mindsets-for-rocket-launchers.json"
+    },
+    {
+      "slug": "what-type-of-ceo-are-you",
+      "pathname": "/what-type-of-ceo-are-you/",
+      "title": "What Type of CEO Are You? - Howard M. Shore",
+      "localImagesDir": "/pages/what-type-of-ceo-are-you/images",
+      "jsonPath": "data/scraped/pages/what-type-of-ceo-are-you.json"
+    },
+    {
+      "slug": "3-2-1-liftoff",
+      "pathname": "/3-2-1-liftoff/",
+      "title": "3-2-1—Liftoff! - Howard M. Shore",
+      "localImagesDir": "/pages/3-2-1-liftoff/images",
+      "jsonPath": "data/scraped/pages/3-2-1-liftoff.json"
+    },
+    {
+      "slug": "is-your-business-taking-you-on-the-ride-of-your-life",
+      "pathname": "/is-your-business-taking-you-on-the-ride-of-your-life/",
+      "title": "Is Your Business Taking You on the Ride of Your Life? - Howard M. Shore",
+      "localImagesDir": "/pages/is-your-business-taking-you-on-the-ride-of-your-life/images",
+      "jsonPath": "data/scraped/pages/is-your-business-taking-you-on-the-ride-of-your-life.json"
+    },
+    {
+      "slug": "how-to-get-a-strong-start-when-resuming-after-a-hiccup",
+      "pathname": "/how-to-get-a-strong-start-when-resuming-after-a-hiccup/",
+      "title": "How to Get a Strong Start When Resuming After a Hiccup - Howard M. Shore",
+      "localImagesDir": "/pages/how-to-get-a-strong-start-when-resuming-after-a-hiccup/images",
+      "jsonPath": "data/scraped/pages/how-to-get-a-strong-start-when-resuming-after-a-hiccup.json"
+    },
+    {
+      "slug": "restart-with-smart-moves",
+      "pathname": "/restart-with-smart-moves/",
+      "title": "Restart with Smart Moves - Howard M. Shore",
+      "localImagesDir": "/pages/restart-with-smart-moves/images",
+      "jsonPath": "data/scraped/pages/restart-with-smart-moves.json"
+    },
+    {
+      "slug": "be-smart-when-rebuilding-your-business",
+      "pathname": "/be-smart-when-rebuilding-your-business/",
+      "title": "Be Smart When Rebuilding Your Business - Howard M. Shore",
+      "localImagesDir": "/pages/be-smart-when-rebuilding-your-business/images",
+      "jsonPath": "data/scraped/pages/be-smart-when-rebuilding-your-business.json"
+    },
+    {
+      "slug": "what-do-you-do-if-your-business-is-regressing",
+      "pathname": "/what-do-you-do-if-your-business-is-regressing/",
+      "title": "What Do You Do If Your Business Is Regressing? % - Howard M. Shore",
+      "localImagesDir": "/pages/what-do-you-do-if-your-business-is-regressing/images",
+      "jsonPath": "data/scraped/pages/what-do-you-do-if-your-business-is-regressing.json"
+    },
+    {
+      "slug": "knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits",
+      "pathname": "/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits/",
+      "title": "Knowing Your “R” Can Help You Move to Greater Stability, Revenue, and Profits - Howard M. Shore",
+      "localImagesDir": "/pages/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits/images",
+      "jsonPath": "data/scraped/pages/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits.json"
+    },
+    {
+      "slug": "do-you-need-a-coach-the-best-professionals-do",
+      "pathname": "/do-you-need-a-coach-the-best-professionals-do/",
+      "title": "Do You Need a Coach? The Best Professionals Do! - Howard M. Shore",
+      "localImagesDir": "/pages/do-you-need-a-coach-the-best-professionals-do/images",
+      "jsonPath": "data/scraped/pages/do-you-need-a-coach-the-best-professionals-do.json"
+    },
+    {
+      "slug": "results-are-not-achieved-by-creating-wish-lists",
+      "pathname": "/results-are-not-achieved-by-creating-wish-lists/",
+      "title": "Results are Not Achieved by Creating Wish Lists - Howard M. Shore",
+      "localImagesDir": "/pages/results-are-not-achieved-by-creating-wish-lists/images",
+      "jsonPath": "data/scraped/pages/results-are-not-achieved-by-creating-wish-lists.json"
+    },
+    {
+      "slug": "of-course-you-can-do-better",
+      "pathname": "/of-course-you-can-do-better/",
+      "title": "Of Course You Can Do Better - Howard M. Shore",
+      "localImagesDir": "/pages/of-course-you-can-do-better/images",
+      "jsonPath": "data/scraped/pages/of-course-you-can-do-better.json"
+    },
+    {
+      "slug": "growwithpurpose",
+      "pathname": "/growwithpurpose/",
+      "title": "Grow with Purpose: A Better Alternative to Grow or Die - Howard M. Shore",
+      "localImagesDir": "/pages/growwithpurpose/images",
+      "jsonPath": "data/scraped/pages/growwithpurpose.json"
+    },
+    {
+      "slug": "does-your-brand-promise-matter",
+      "pathname": "/does-your-brand-promise-matter/",
+      "title": "Does Your Brand Promise Matter? - Howard M. Shore",
+      "localImagesDir": "/pages/does-your-brand-promise-matter/images",
+      "jsonPath": "data/scraped/pages/does-your-brand-promise-matter.json"
+    },
+    {
+      "slug": "category--hcm",
+      "pathname": "/category/hcm/",
+      "title": "Human Capital Management Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--hcm/images",
+      "jsonPath": "data/scraped/pages/category--hcm.json"
+    },
+    {
+      "slug": "how-to-increase-accountability",
+      "pathname": "/how-to-increase-accountability/",
+      "title": "How to Increase Accountability - Howard M. Shore",
+      "localImagesDir": "/pages/how-to-increase-accountability/images",
+      "jsonPath": "data/scraped/pages/how-to-increase-accountability.json"
+    },
+    {
+      "slug": "adapting-for-success-managing-change",
+      "pathname": "/adapting-for-success-managing-change/",
+      "title": "Adapting for Success: Managing Change - Howard M. Shore",
+      "localImagesDir": "/pages/adapting-for-success-managing-change/images",
+      "jsonPath": "data/scraped/pages/adapting-for-success-managing-change.json"
+    },
+    {
+      "slug": "category--strategy",
+      "pathname": "/category/strategy/",
+      "title": "Strategy Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--strategy/images",
+      "jsonPath": "data/scraped/pages/category--strategy.json"
+    },
+    {
+      "slug": "who-are-you-today",
+      "pathname": "/who-are-you-today/",
+      "title": "Who Are You Today? - Howard M. Shore",
+      "localImagesDir": "/pages/who-are-you-today/images",
+      "jsonPath": "data/scraped/pages/who-are-you-today.json"
+    },
+    {
+      "slug": "forward-motion-for-your-business-the-ooda-loop",
+      "pathname": "/forward-motion-for-your-business-the-ooda-loop/",
+      "title": "Forward Motion for your Business: The OODA Loop - Howard M. Shore",
+      "localImagesDir": "/pages/forward-motion-for-your-business-the-ooda-loop/images",
+      "jsonPath": "data/scraped/pages/forward-motion-for-your-business-the-ooda-loop.json"
+    },
+    {
+      "slug": "category--accountability--page--2",
+      "pathname": "/category/accountability/page/2/",
+      "title": "Accountability Archives - Page 2 of 2 - Howard M. Shore",
+      "localImagesDir": "/pages/category--accountability--page--2/images",
+      "jsonPath": "data/scraped/pages/category--accountability--page--2.json"
+    },
+    {
+      "slug": "category--leadership--page--2",
+      "pathname": "/category/leadership/page/2/",
+      "title": "Leadership Development Archives - Page 2 of 2 - Howard M. Shore",
+      "localImagesDir": "/pages/category--leadership--page--2/images",
+      "jsonPath": "data/scraped/pages/category--leadership--page--2.json"
+    }
+  ],
+  "errors": []
+}

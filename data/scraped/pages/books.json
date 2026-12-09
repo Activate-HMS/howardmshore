@@ -1,0 +1,345 @@
+{
+  "url": "https://howardmshore.com/books/",
+  "pathname": "/books/",
+  "pageSlug": "books",
+  "crawledAt": "2026-12-09T04:57:22.623Z",
+  "statusCode": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "title": "Books - Howard M. Shore",
+  "canonical": "https://howardmshore.com/books/",
+  "lang": "en",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Books - Howard M. Shore",
+    "og:url": "https://howardmshore.com/books/",
+    "og:site_name": "Howard M. Shore"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Books"
+    },
+    {
+      "level": 2,
+      "text": "Howard’s Books"
+    },
+    {
+      "level": 4,
+      "text": "Your Business is a Leaky Bucket"
+    },
+    {
+      "level": 6,
+      "text": "Inside you’ll learn:"
+    },
+    {
+      "level": 4,
+      "text": "The Leader Launchpad"
+    },
+    {
+      "level": 6,
+      "text": "Packed with practical information to:"
+    },
+    {
+      "level": 2,
+      "text": "Book Howard for Your Next Speaking Event"
+    },
+    {
+      "level": 5,
+      "text": "Sign Up for My Valuable Weekly Newsletter"
+    },
+    {
+      "level": 6,
+      "text": "About"
+    },
+    {
+      "level": 6,
+      "text": "Speaking"
+    },
+    {
+      "level": 6,
+      "text": "Resources"
+    },
+    {
+      "level": 6,
+      "text": "Coaching"
+    },
+    {
+      "level": 6,
+      "text": "Press/Media"
+    },
+    {
+      "level": 6,
+      "text": "Activate Group"
+    },
+    {
+      "level": 6,
+      "text": "Contact"
+    }
+  ],
+  "landmarks": {
+    "nav": "Home About Coaching Books Speaking Media Blog",
+    "footer": "About Speaking ResourcesBlog CoachingBusiness Executive Press/MediaPress Kit Activate GroupFind a Coach Become a Coach ContactBookings Media Interviews ©2026 Howard M. Shore - All rights reserved."
+  },
+  "contentText": "Excellent Book About What Counts Most: The Bottom Line",
+  "contentBlocks": [
+    {
+      "tag": "p",
+      "text": "Excellent Book About What Counts Most: The Bottom Line"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "Home",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/about/",
+      "text": "About",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/coaching/",
+      "text": "Coaching",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/books/",
+      "text": "Books",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/speaking/",
+      "text": "Speaking",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/media/",
+      "text": "Media",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/blog/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket",
+      "text": "Read More",
+      "internal": true
+    },
+    {
+      "href": "https://www.linkedin.com/in/howardshore",
+      "text": "",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
+      "text": "Read Reviews",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
+      "text": "Get Free Chapter",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/book/the-leader-launchpad/",
+      "text": "Read Reviews",
+      "internal": true
+    },
+    {
+      "href": "https://geni.us/Leaderlaunchpad",
+      "text": "Order Now",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/blog/strategy/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/business-coaching/",
+      "text": "Business",
+      "internal": false
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/executive-coaching/",
+      "text": "Executive",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/media",
+      "text": "Press Kit",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/",
+      "text": "",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    }
+  ],
+  "assets": [
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoTag-1.png",
+      "localPath": "/assets/shared/9df0652b-HMS-LogoTag-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/2019-Q3-HOWARD-SHORE-Activate-Group-Inc-IMAGE-019_FIXED-scaled-e1591309779580.jpg",
+      "localPath": "/assets/shared/940e544e-2019-Q3-HOWARD-SHORE-Activate-Group-Inc-IMAGE-019_FIXED-scaled-e1591309779580.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/logo5.svg",
+      "localPath": "/assets/shared/1b2f7c0a-logo5.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/logo6.svg",
+      "localPath": "/assets/shared/4f0fa709-logo6.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/logo7.svg",
+      "localPath": "/assets/shared/079614b3-logo7.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/logo8.svg",
+      "localPath": "/assets/shared/2ae16a37-logo8.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/logo9.svg",
+      "localPath": "/assets/shared/e4de8753-logo9.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/12-Mavens.png",
+      "localPath": "/assets/shared/e55843f7-12-Mavens.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/book1.png",
+      "localPath": "/assets/shared/f267abd5-book1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/09/Leader_Launchpad-1.png",
+      "localPath": "/assets/shared/9ccd6655-Leader_Launchpad-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/store1.svg",
+      "localPath": "/assets/shared/b219943b-store1.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/store3.svg",
+      "localPath": "/assets/shared/c9bc04b9-store3.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/store5.svg",
+      "localPath": "/assets/shared/4a0dda24-store5.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/04/AGI_Footer-1.svg",
+      "localPath": "/assets/shared/93c9fcbd-AGI_Footer-1.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoFoot-2.png",
+      "localPath": "/assets/shared/822b31ad-HMS-LogoFoot-2.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/themes/howardshore/assets/img/howard-logo.svg",
+      "localPath": "/assets/shared/e98dd92d-howard-logo.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/transparent-bg1.jpg",
+      "localPath": "/assets/shared/ed039678-transparent-bg1.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/about-banner2.jpg",
+      "localPath": "/assets/shared/3ef5fd81-about-banner2.jpg"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/e5086.css",
+      "localPath": "/assets/shared/65e8eaf8-e5086.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=168",
+      "localPath": "/assets/shared/0cdd47fe-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=385",
+      "localPath": "/assets/shared/c284e967-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=978",
+      "localPath": "/assets/shared/03ccb61e-font-awesome.min.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/c0368.css",
+      "localPath": "/assets/shared/f2743ca6-c0368.css"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://www.googletagmanager.com/gtag/js?id=UA-172640734-1",
+      "localPath": "/assets/shared/a6473218-js.bin"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/818c0.js",
+      "localPath": "/assets/shared/df56e73a-818c0.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/792e5.js",
+      "localPath": "/assets/shared/a7e432e7-792e5.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/501dc.js",
+      "localPath": "/assets/shared/e38b579c-501dc.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/1f540.js",
+      "localPath": "/assets/shared/23002273-1f540.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/16ee8.js",
+      "localPath": "/assets/shared/7d0120d9-16ee8.js"
+    }
+  ],
+  "localImagesDir": "/pages/books/images"
+}

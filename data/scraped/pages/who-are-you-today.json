@@ -1,0 +1,259 @@
+{
+  "url": "https://howardmshore.com/who-are-you-today/",
+  "pathname": "/who-are-you-today/",
+  "pageSlug": "who-are-you-today",
+  "crawledAt": "2026-12-09T05:00:00.906Z",
+  "statusCode": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "title": "Who Are You Today? - Howard M. Shore",
+  "description": "When one of my clients asked what they should be doing right now to \"look better\" in the eyes of their prospective customers, I recorded this video so",
+  "canonical": "https://howardmshore.com/who-are-you-today/",
+  "lang": "en",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Who Are You Today? - Howard M. Shore",
+    "og:description": "When one of my clients asked what they should be doing right now to \"look better\" in the eyes of their prospective customers, I recorded this video so",
+    "og:url": "https://howardmshore.com/who-are-you-today/",
+    "og:site_name": "Howard M. Shore",
+    "og:image": "https://howardmshore.com/wp-content/uploads/2020/05/whoareyoutoday.png",
+    "og:image:width": "480",
+    "og:image:height": "400",
+    "og:image:type": "image/png"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Howard M. Shore"
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "Who Are You Today? by Howard M. Shore, Date: May 05, 2020"
+    },
+    {
+      "level": 3,
+      "text": "People are watching us closer than ever. They want to know, “when the chips are down, can we count on you?”"
+    },
+    {
+      "level": 6,
+      "text": "About"
+    },
+    {
+      "level": 6,
+      "text": "Speaking"
+    },
+    {
+      "level": 6,
+      "text": "Resources"
+    },
+    {
+      "level": 6,
+      "text": "Coaching"
+    },
+    {
+      "level": 6,
+      "text": "Press/Media"
+    },
+    {
+      "level": 6,
+      "text": "Activate Group"
+    },
+    {
+      "level": 6,
+      "text": "Contact"
+    }
+  ],
+  "landmarks": {
+    "nav": "Home About Coaching Books Speaking Media Blog",
+    "footer": "About Speaking ResourcesBlog CoachingBusiness Executive Press/MediaPress Kit Activate GroupFind a Coach Become a Coach ContactBookings Media Interviews ©2026 Howard M. Shore - All rights reserved."
+  },
+  "contentText": "Who Are You Today? by Howard M. Shore, Date: May 05, 2020 When one of my clients asked what they should be doing right now to “look better” in the eyes of their prospective customers, I recorded this video so that everyone could hear my reply. “Looking good” it’s not about doing one grand gesture, patting yourself on the back, and going to watch some TV. You need to actually be a resource to your clients and community at this time. Adobe and Loom are giving completely free access to their software to allow creators and teachers to develop distance learning content. Planet Fitness has migrated all of their various in-person classes to online streaming so that customers can still workout with their favorite instructors. You may not have a resource to give, but perhaps you have the ability to pivot. Nordstrom’s furniture manufacturing division stopped making couches and started making masks for several weeks. Distilleries around the country shifted from making alcohol to making hand sanitizer. Do you have a process in place that you can reimagine to serve your community? People are watching us closer than ever. They want to know, “when the chips are down, can we count on you?”",
+  "contentBlocks": [
+    {
+      "tag": "h2",
+      "text": "Who Are You Today? by Howard M. Shore, Date: May 05, 2020"
+    },
+    {
+      "tag": "p",
+      "text": "When one of my clients asked what they should be doing right now to “look better” in the eyes of their prospective customers, I recorded this video so that everyone could hear my reply."
+    },
+    {
+      "tag": "p",
+      "text": "“Looking good” it’s not about doing one grand gesture, patting yourself on the back, and going to watch some TV. You need to actually be a resource to your clients and community at this time."
+    },
+    {
+      "tag": "p",
+      "text": "Adobe and Loom are giving completely free access to their software to allow creators and teachers to develop distance learning content. Planet Fitness has migrated all of their various in-person classes to online streaming so that customers can still workout with their favorite instructors."
+    },
+    {
+      "tag": "p",
+      "text": "You may not have a resource to give, but perhaps you have the ability to pivot. Nordstrom’s furniture manufacturing division stopped making couches and started making masks for several weeks. Distilleries around the country shifted from making alcohol to making hand sanitizer. Do you have a process in place that you can reimagine to serve your community?"
+    },
+    {
+      "tag": "h3",
+      "text": "People are watching us closer than ever. They want to know, “when the chips are down, can we count on you?”"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "Home",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/about/",
+      "text": "About",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/coaching/",
+      "text": "Coaching",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/books/",
+      "text": "Books",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/speaking/",
+      "text": "Speaking",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/media/",
+      "text": "Media",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/blog/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/blog/strategy/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/business-coaching/",
+      "text": "Business",
+      "internal": false
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/executive-coaching/",
+      "text": "Executive",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/media",
+      "text": "Press Kit",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/",
+      "text": "",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    }
+  ],
+  "assets": [
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoTag-1.png",
+      "localPath": "/assets/shared/9df0652b-HMS-LogoTag-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/05/white-line-e1591758783513.png",
+      "localPath": "/pages/who-are-you-today/images/551c4c5e-white-line-e1591758783513.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/04/AGI_Footer-1.svg",
+      "localPath": "/assets/shared/93c9fcbd-AGI_Footer-1.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoFoot-2.png",
+      "localPath": "/assets/shared/822b31ad-HMS-LogoFoot-2.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/themes/howardshore/assets/img/howard-logo.svg",
+      "localPath": "/assets/shared/e98dd92d-howard-logo.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/05/whoareyoutoday.png",
+      "localPath": "/assets/shared/7dffa343-whoareyoutoday.png"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/e5086.css",
+      "localPath": "/assets/shared/65e8eaf8-e5086.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=305",
+      "localPath": "/assets/shared/a8f221b2-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=97",
+      "localPath": "/assets/shared/382a606c-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=879",
+      "localPath": "/assets/shared/3f09c228-font-awesome.min.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/c0368.css",
+      "localPath": "/assets/shared/f2743ca6-c0368.css"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://www.googletagmanager.com/gtag/js?id=UA-172640734-1",
+      "localPath": "/assets/shared/a6473218-js.bin"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/818c0.js",
+      "localPath": "/assets/shared/df56e73a-818c0.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/792e5.js",
+      "localPath": "/assets/shared/a7e432e7-792e5.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/501dc.js",
+      "localPath": "/assets/shared/e38b579c-501dc.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/1f540.js",
+      "localPath": "/assets/shared/23002273-1f540.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/16ee8.js",
+      "localPath": "/assets/shared/7d0120d9-16ee8.js"
+    }
+  ],
+  "localImagesDir": "/pages/who-are-you-today/images"
+}

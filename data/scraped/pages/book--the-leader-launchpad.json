@@ -1,0 +1,423 @@
+{
+  "url": "https://howardmshore.com/book/the-leader-launchpad/",
+  "pathname": "/book/the-leader-launchpad/",
+  "pageSlug": "book--the-leader-launchpad",
+  "crawledAt": "2026-12-09T04:57:29.654Z",
+  "statusCode": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "title": "The Leader Launchpad - Howard M. Shore",
+  "description": "Packed with practical information to: Identify mindsets that are essential to creating a great company Recognize the necessary steps to increase employee engagement Develop a strategy that leads to faster growth and higher profitability Align everyone to fewer priorities that will greatly impact results Ensure the right people are in the right seats and are … Continue reading \"The Leader Launchpad\"",
+  "canonical": "https://howardmshore.com/book/the-leader-launchpad/",
+  "lang": "en",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "openGraph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "The Leader Launchpad - Howard M. Shore",
+    "og:description": "Packed with practical information to: Identify mindsets that are essential to creating a great company Recognize the necessary steps to increase employee engagement Develop a strategy that leads to faster growth and higher profitability Align everyone to fewer priorities that will greatly impact results Ensure the right people are in the right seats and are … Continue reading \"The Leader Launchpad\"",
+    "og:url": "https://howardmshore.com/book/the-leader-launchpad/",
+    "og:site_name": "Howard M. Shore",
+    "og:image": "https://howardmshore.com/wp-content/uploads/2020/09/Leader_Launchpad-1.png",
+    "og:image:width": "700",
+    "og:image:height": "700",
+    "og:image:type": "image/png"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Leader Launchpad"
+    },
+    {
+      "level": 2,
+      "text": "About the Book"
+    },
+    {
+      "level": 4,
+      "text": "Highlights of the Book"
+    },
+    {
+      "level": 6,
+      "text": "Packed with practical information to:"
+    },
+    {
+      "level": 3,
+      "text": "Advanced Praise for The Leader Launchpad"
+    },
+    {
+      "level": 5,
+      "text": "Ron Antevy"
+    },
+    {
+      "level": 5,
+      "text": "Guy Kurlandski"
+    },
+    {
+      "level": 5,
+      "text": "John Ratliff"
+    },
+    {
+      "level": 5,
+      "text": "Cheryl Snapp Conner"
+    },
+    {
+      "level": 5,
+      "text": "R. Victor Giorgini"
+    },
+    {
+      "level": 5,
+      "text": "Aaron Walker"
+    },
+    {
+      "level": 5,
+      "text": "Shannon Byrne Susko"
+    },
+    {
+      "level": 5,
+      "text": "Albert Santalo"
+    },
+    {
+      "level": 5,
+      "text": "Richard Outram"
+    },
+    {
+      "level": 5,
+      "text": "Arthur Levine"
+    },
+    {
+      "level": 5,
+      "text": "Salomon Sredni"
+    },
+    {
+      "level": 5,
+      "text": "Marques Ogden"
+    },
+    {
+      "level": 5,
+      "text": "Andrew Langsam"
+    },
+    {
+      "level": 2,
+      "text": "Book Howard for Your Next Speaking Event"
+    },
+    {
+      "level": 5,
+      "text": "Sign Up for My Valuable Weekly Newsletter"
+    },
+    {
+      "level": 6,
+      "text": "About"
+    },
+    {
+      "level": 6,
+      "text": "Speaking"
+    },
+    {
+      "level": 6,
+      "text": "Resources"
+    },
+    {
+      "level": 6,
+      "text": "Coaching"
+    },
+    {
+      "level": 6,
+      "text": "Press/Media"
+    },
+    {
+      "level": 6,
+      "text": "Activate Group"
+    },
+    {
+      "level": 6,
+      "text": "Contact"
+    }
+  ],
+  "landmarks": {
+    "nav": "Home About Coaching Books Speaking Media Blog",
+    "footer": "About Speaking ResourcesBlog CoachingBusiness Executive Press/MediaPress Kit Activate GroupFind a Coach Become a Coach ContactBookings Media Interviews ©2026 Howard M. Shore - All rights reserved."
+  },
+  "contentText": "Packed with practical information to: Identify mindsets that are essential to creating a great company Recognize the necessary steps to increase employee engagement Develop a strategy that leads to faster growth and higher profitability Align everyone to fewer priorities that will greatly impact results Ensure the right people are in the right seats and are doing the right thing Build a culture of accountability",
+  "contentBlocks": [
+    {
+      "tag": "h6",
+      "text": "Packed with practical information to:"
+    },
+    {
+      "tag": "li",
+      "text": "Identify mindsets that are essential to creating a great company"
+    },
+    {
+      "tag": "li",
+      "text": "Recognize the necessary steps to increase employee engagement"
+    },
+    {
+      "tag": "li",
+      "text": "Develop a strategy that leads to faster growth and higher profitability"
+    },
+    {
+      "tag": "li",
+      "text": "Align everyone to fewer priorities that will greatly impact results"
+    },
+    {
+      "tag": "li",
+      "text": "Ensure the right people are in the right seats and are doing the right thing"
+    },
+    {
+      "tag": "li",
+      "text": "Build a culture of accountability"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "Home",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/about/",
+      "text": "About",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/coaching/",
+      "text": "Coaching",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/books/",
+      "text": "Books",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/speaking/",
+      "text": "Speaking",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/media/",
+      "text": "Media",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/blog/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://geni.us/Leaderlaunchpad",
+      "text": "ORDER NOW",
+      "internal": false
+    },
+    {
+      "href": "https://www.linkedin.com/in/howardshore",
+      "text": "",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/media/",
+      "text": "get in touch",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/blog/strategy/",
+      "text": "Blog",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/business-coaching/",
+      "text": "Business",
+      "internal": false
+    },
+    {
+      "href": "https://activategroupinc.com/coaching/executive-coaching/",
+      "text": "Executive",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/media",
+      "text": "Press Kit",
+      "internal": true
+    },
+    {
+      "href": "https://activategroupinc.com/",
+      "text": "",
+      "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/",
+      "text": "",
+      "internal": true
+    }
+  ],
+  "assets": [
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoTag-1.png",
+      "localPath": "/assets/shared/9df0652b-HMS-LogoTag-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/leader_launch_HC-1.png",
+      "localPath": "/pages/book--the-leader-launchpad/images/26edb668-leader_launch_HC-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Ron-Antevy-scaled-e1591746389907.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/9e123f7a-Ron-Antevy-scaled-e1591746389907.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/guy-kurlandski-e1591746433449.jpeg",
+      "localPath": "/pages/book--the-leader-launchpad/images/a917ac0c-guy-kurlandski-e1591746433449.jpeg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/john-ratliff-e1591746516140.jpeg",
+      "localPath": "/pages/book--the-leader-launchpad/images/905feafe-john-ratliff-e1591746516140.jpeg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/CherylSnappConner.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/b8fff89f-CherylSnappConner.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/r-victor-giorgini.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/982d3639-r-victor-giorgini.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Aaron_Walker-e1591746472175.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/79cc44e1-Aaron_Walker-e1591746472175.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Shannon-Byrne-Susko.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/52f7dc73-Shannon-Byrne-Susko.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Albert-Santalo-e1591745541597.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/83f6d9d9-Albert-Santalo-e1591745541597.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/fpd2q6xwwsgsft17tzennequvb7b-mp3-image.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/553249c6-fpd2q6xwwsgsft17tzennequvb7b-mp3-image.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/arthur-levine.jpg",
+      "localPath": "/assets/shared/d0230ed8-arthur-levine.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Salomon-Sredni.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/ae9676cb-Salomon-Sredni.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Marques-Ogden.jpg",
+      "localPath": "/pages/book--the-leader-launchpad/images/54b6fe89-Marques-Ogden.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/06/Andrew-Langsam.png",
+      "localPath": "/pages/book--the-leader-launchpad/images/319c0a6b-Andrew-Langsam.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/04/AGI_Footer-1.svg",
+      "localPath": "/assets/shared/93c9fcbd-AGI_Footer-1.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/08/HMS-LogoFoot-2.png",
+      "localPath": "/assets/shared/822b31ad-HMS-LogoFoot-2.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/themes/howardshore/assets/img/howard-logo.svg",
+      "localPath": "/assets/shared/e98dd92d-howard-logo.svg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/09/Leader_Launchpad-1.png",
+      "localPath": "/assets/shared/9ccd6655-Leader_Launchpad-1.png"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/themes/howardshore/assets/img/bgi/transparent-bg1.jpg",
+      "localPath": "/assets/shared/ed039678-transparent-bg1.jpg"
+    },
+    {
+      "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/about-banner2.jpg",
+      "localPath": "/assets/shared/3ef5fd81-about-banner2.jpg"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/e5086.css",
+      "localPath": "/assets/shared/65e8eaf8-e5086.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=850",
+      "localPath": "/assets/shared/aa5a833d-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=957",
+      "localPath": "/assets/shared/44723eb9-css.bin"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=769",
+      "localPath": "/assets/shared/471cc54e-font-awesome.min.css"
+    },
+    {
+      "kind": "stylesheet",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/c0368.css",
+      "localPath": "/assets/shared/f2743ca6-c0368.css"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://www.googletagmanager.com/gtag/js?id=UA-172640734-1",
+      "localPath": "/assets/shared/a6473218-js.bin"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/818c0.js",
+      "localPath": "/assets/shared/df56e73a-818c0.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/792e5.js",
+      "localPath": "/assets/shared/a7e432e7-792e5.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/501dc.js",
+      "localPath": "/assets/shared/e38b579c-501dc.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/1f540.js",
+      "localPath": "/assets/shared/23002273-1f540.js"
+    },
+    {
+      "kind": "script",
+      "originalUrl": "https://howardmshore.com/wp-content/cache/minify/16ee8.js",
+      "localPath": "/assets/shared/7d0120d9-16ee8.js"
+    }
+  ],
+  "localImagesDir": "/pages/book--the-leader-launchpad/images"
+}
