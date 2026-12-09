@@ -3,6 +3,7 @@ import { getPageBySlug } from "@/lib/content/load-page";
 import { findAsset, organizationLogos } from "@/lib/content/assets";
 import { getSpeakingTopics } from "@/lib/content/speaking-topics";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
+import { PastSpeakingAppearances } from "@/components/sections/past-speaking-appearances";
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
 import externalLinks from "@/content/site/external-links.json";
 type SpeakingViewProps = {
@@ -55,6 +56,8 @@ export function SpeakingView({ override }: SpeakingViewProps) {
       </section>
 
       <OrgLogoStrip logos={orgLogos} />
+
+      <PastSpeakingAppearances showCta={false} />
 
       <section className="bg-[#faf9f7] px-4 py-16 lg:px-8">
         <div className="mx-auto max-w-6xl">

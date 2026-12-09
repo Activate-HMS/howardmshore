@@ -8,6 +8,7 @@ import { HomeHero } from "@/components/sections/home-hero";
 import { HomeIntroSection } from "@/components/sections/home-intro-section";
 import { HomeBooksShowcase } from "@/components/sections/home-books-showcase";
 import { HomeTrilogySection } from "@/components/sections/home-trilogy-section";
+import { PastSpeakingAppearances } from "@/components/sections/past-speaking-appearances";
 import { SectionReveal } from "@/components/sections/section-reveal";
 import { TestimonialCarousel } from "@/components/ui/testimonial-carousel";
 import { BlogGrid } from "@/components/ui/blog-grid";
@@ -135,11 +136,7 @@ export default function HomePage() {
         </div>
       </SectionReveal>
 
-      <SpeakingAppearancesSection
-        background={images.speakingBackground}
-        event1={images.speakingEvent1}
-        event2={images.speakingEvent2}
-      />
+      <PastSpeakingAppearances />
 
       <SectionReveal className="mx-auto max-w-7xl px-4 py-16 lg:px-8">
         <h2 className="mb-8 text-3xl font-serif">Interview Howard</h2>
@@ -194,39 +191,3 @@ function CoachingImageCards({
   );
 }
 
-function SpeakingAppearancesSection({
-  background,
-  event1,
-  event2,
-}: {
-  background?: string;
-  event1?: string;
-  event2?: string;
-}) {
-  return (
-    <SectionReveal className="relative overflow-hidden border-t border-border">
-      {background && <Image src={background} alt="" fill className="object-cover" sizes="100vw" />}
-      <div className="absolute inset-0 bg-primary/85" />
-      <div className="relative mx-auto max-w-7xl px-4 py-16 text-primary-foreground lg:px-8">
-        <h2 className="mb-8 text-center text-3xl font-serif">Past Speaking Appearances</h2>
-        <div className="mb-8 grid gap-6 sm:grid-cols-2">
-          {event1 && (
-            <div className="relative aspect-video overflow-hidden rounded-xl">
-              <Image src={event1} alt="Podcast - Trust is Everything" fill className="object-cover" sizes="500px" />
-            </div>
-          )}
-          {event2 && (
-            <div className="relative aspect-video overflow-hidden rounded-xl">
-              <Image src={event2} alt="CEO Roundtable and Let People Grow" fill className="object-cover" sizes="500px" />
-            </div>
-          )}
-        </div>
-        <div className="flex justify-center">
-          <Button asChild variant="accent">
-            <Link href="/speaking/">See More on Speaking</Link>
-          </Button>
-        </div>
-      </div>
-    </SectionReveal>
-  );
-}
