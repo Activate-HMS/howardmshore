@@ -72,3 +72,22 @@
 .prose-hms a {
   @apply text-accent underline-offset-4 hover:underline;
 }
+
+.media-player-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: var(--color-accent);
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.media-player-range::-moz-range-thumb {
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: var(--color-accent);
+  border: 2px solid white;
+  cursor: pointer;
+}

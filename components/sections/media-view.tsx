@@ -10,6 +10,8 @@ import externalLinks from "@/content/site/external-links.json";
 import { ContactWithGlobe } from "@/components/ui/contact-with-globe";
 import { MediaPhotographySection } from "@/components/sections/media-photography-section";
 import { getMediaGalleryItems } from "@/lib/content/media-gallery";
+import { MediaInterviewPlayer } from "@/components/ui/media-interview-player";
+import { MediaYoutubeEmbed } from "@/components/ui/media-youtube-embed";
 
 const CERT_LOGOS = [
   "/assets/shared/b54c5ac0-logo1.svg",
@@ -55,22 +57,22 @@ export function MediaView({ page, bios }: MediaViewProps) {
         <div className="relative mx-auto max-w-6xl">
           <h2 className="mb-8 text-center text-3xl font-bold text-primary">Howard in the Media</h2>
 
+          <h3 className="mb-4 text-sm font-bold tracking-wide text-accent uppercase">Listen</h3>
+          <MediaInterviewPlayer
+            className="mb-10"
+            src={PODCAST}
+            title="Podcast — Trust is Everything"
+            subtitle={subtitle}
+          />
+
           <h3 className="mb-4 text-sm font-bold tracking-wide text-accent uppercase">Video</h3>
-          <div className="mb-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="aspect-video overflow-hidden bg-black">
-              <audio controls className="h-full w-full" src={PODCAST}>
-                <track kind="captions" />
-              </audio>
-            </div>
-            {VIDEOS.map((id) => (
-              <div key={id} className="relative aspect-video overflow-hidden bg-black">
-                <iframe
-                  title={`Howard M. Shore video ${id}`}
-                  src={`https://www.youtube.com/embed/${id}`}
-                  className="absolute inset-0 size-full"
-                  allowFullScreen
-                />
-              </div>
+          <div className="mb-12 grid gap-6 sm:grid-cols-2">
+            {VIDEOS.map((id, i) => (
+              <MediaYoutubeEmbed
+                key={id}
+                videoId={id}
+                title={`Howard M. Shore video ${i + 1}`}
+              />
             ))}
           </div>
 

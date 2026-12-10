@@ -1,0 +1,101 @@
+{
+  "title": "Greatness Activator™ Self-Check",
+  "subtitle": "From Don't Be a Hero by Howard M. Shore",
+  "intro": "When you finish, your responses are scored automatically. You'll see a snapshot of where your leadership is closest to activating your team's potential — and where you may still be stepping in as the hero.",
+  "instructions": "These are behaviors, not labels. They shift with the situation, the person, and how much pressure you are under. Answer based on how you actually lead day to day, not how you intend to. It takes about three minutes.",
+  "scale": [
+    { "value": 0, "label": "Rarely true" },
+    { "value": 1, "label": "Sometimes true" },
+    { "value": 2, "label": "Often true" },
+    { "value": 3, "label": "Usually true" },
+    { "value": 4, "label": "Consistently true" }
+  ],
+  "questions": [
+    {
+      "id": "A",
+      "text": "When someone brings me a question, I focus first on helping them think it through rather than giving the answer."
+    },
+    {
+      "id": "B",
+      "text": "I resist jumping in to fix issues my team is capable of resolving on their own."
+    },
+    {
+      "id": "C",
+      "text": "When a project is off track, I clarify expectations and support the owner instead of taking over."
+    },
+    {
+      "id": "D",
+      "text": "I ask questions that help people see their own options before I share mine."
+    },
+    {
+      "id": "E",
+      "text": "I am comfortable letting others make decisions even when I might choose differently."
+    },
+    {
+      "id": "F",
+      "text": "When reviewing work, I give feedback that builds judgment instead of rewriting it myself."
+    },
+    {
+      "id": "G",
+      "text": "I avoid being the default approver for decisions that others should own."
+    },
+    {
+      "id": "H",
+      "text": "I invest time coaching people even when doing it myself would be faster."
+    },
+    {
+      "id": "I",
+      "text": "When mistakes happen, I treat them as learning moments rather than reasons to step in."
+    },
+    {
+      "id": "J",
+      "text": "I delegate outcomes, not just tasks, and let people figure out the how."
+    },
+    {
+      "id": "K",
+      "text": "My team knows what good looks like without needing me in every meeting."
+    },
+    {
+      "id": "L",
+      "text": "I share context and constraints so people can act without checking back constantly."
+    },
+    {
+      "id": "M",
+      "text": "Under pressure, I still slow down enough for others to participate in solutions."
+    },
+    {
+      "id": "N",
+      "text": "I measure my success by how well the team performs when I am not in the room."
+    },
+    {
+      "id": "O",
+      "text": "I actively develop leaders who can carry more of the business without heroics."
+    }
+  ],
+  "bands": [
+    {
+      "min": 0,
+      "max": 39,
+      "title": "Heavy hero reflex",
+      "summary": "Your answers suggest you may be carrying more of the load than the team. The business likely depends on you in ways that limit others' growth — a common pattern for leaders who built success by being the fixer."
+    },
+    {
+      "min": 40,
+      "max": 59,
+      "title": "Mixed signals",
+      "summary": "You activate capability in some moments and step in as the hero in others — especially under pressure. Small shifts in how you respond to questions, drafts, and mistakes can unlock disproportionate team performance."
+    },
+    {
+      "min": 60,
+      "max": 79,
+      "title": "Emerging Greatness Activator",
+      "summary": "You regularly build ownership and judgment in others. Tightening a few remaining habits — where you still rescue, approve, or rewrite — can move your team from dependent on you to performing without heroics."
+    },
+    {
+      "min": 80,
+      "max": 100,
+      "title": "Strong Greatness Activator",
+      "summary": "Your day-to-day leadership consistently grows capability and ownership. Keep pressure-testing where you might still be the bottleneck, and model these behaviors so other leaders on your team do the same."
+    }
+  ]
+}

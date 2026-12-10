@@ -4,6 +4,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import navigation from "@/content/site/navigation.json";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { LinkedInFab } from "@/components/layout/linkedin-fab";
+import { SelfCheckPromoDialog } from "@/components/layout/self-check-promo-dialog";
 import { PersonSchema } from "@/components/seo/json-ld";
 import "./globals.css";
 
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LinkedInFab />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <SelfCheckPromoDialog />
       </body>
     </html>
   );
