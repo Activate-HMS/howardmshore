@@ -15,27 +15,31 @@ type HomeHeroProps = {
 
 export function HomeHero({ headline, heroPhoto, signature }: HomeHeroProps) {
   return (
-    <section className="relative min-h-[70vh] overflow-hidden border-b border-border bg-[#1a1f24] text-white lg:min-h-[520px] xl:min-h-[600px]">
+    <section className="relative min-h-[72vh] overflow-hidden border-b border-border bg-[#1a1f24] text-white max-md:min-h-[min(100dvh,720px)] lg:min-h-[520px] xl:min-h-[600px]">
       <div className="absolute inset-y-0 right-0 w-full sm:w-[85%] md:w-[72%] lg:w-[62%] xl:w-[58%]">
         <Image
           src={heroPhoto}
           alt="Howard M. Shore speaking with microphone"
           fill
-          className="object-cover object-[72%_12%] sm:object-[78%_10%] lg:object-[82%_6%] xl:object-[85%_4%]"
+          className="object-cover object-[50%_6%] max-md:object-[52%_10%] sm:object-[78%_10%] lg:object-[82%_6%] xl:object-[85%_4%]"
           priority
           sizes="(max-width: 1024px) 85vw, 58vw"
         />
       </div>
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#061820] via-[#061820]/75 to-[#061820]/15 lg:from-[#061820]/95 lg:via-[#061820]/55 lg:to-transparent" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#061820] via-[#061820]/75 to-[#061820]/15 max-md:via-[#061820]/45 max-md:to-[#061820]/25 lg:from-[#061820]/95 lg:via-[#061820]/55 lg:to-transparent" />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#061820] via-[#061820]/55 to-transparent md:hidden"
+        aria-hidden
+      />
 
-      <div className="relative mx-auto flex min-h-[70vh] max-w-7xl flex-col justify-center px-4 py-20 lg:min-h-[520px] lg:px-8 xl:min-h-[600px]">
+      <div className="relative mx-auto flex min-h-[72vh] max-w-7xl flex-col justify-center px-4 py-20 max-md:min-h-[min(100dvh,720px)] max-md:justify-end max-md:pb-10 max-md:pt-28 lg:min-h-[520px] lg:px-8 xl:min-h-[600px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="max-w-xl space-y-8"
+          className="max-w-xl space-y-6 max-md:space-y-5"
         >
-          <h1 className="text-3xl leading-tight font-serif text-white! sm:text-4xl lg:text-[2.75rem] [text-shadow:0_2px_18px_rgba(0,0,0,0.55)]">
+          <h1 className="text-2xl leading-snug font-serif text-white! max-md:max-w-[19rem] sm:text-4xl sm:max-w-none lg:text-[2.75rem] [text-shadow:0_2px_18px_rgba(0,0,0,0.55)]">
             {headline}
           </h1>
           {signature && (
