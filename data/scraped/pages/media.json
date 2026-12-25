@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/media/",
   "pathname": "/media/",
   "pageSlug": "media",
-  "crawledAt": "2026-12-09T04:57:24.132Z",
+  "crawledAt": "2026-12-25T09:12:09.402Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Media - Howard M. Shore",
@@ -227,7 +227,7 @@
       "internal": false
     },
     {
-      "href": "https://howardmshore.com/wp-content/uploads/2020/06/HowardMShore-OneSheet.png",
+      "href": "https://howardmshore.com/wp-content/uploads/2026/12/Howard-M-Shore-Speaker-One-Sheet.pdf",
       "text": "Download Media One Sheet",
       "internal": true
     },
@@ -340,18 +340,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=234",
-      "localPath": "/assets/shared/23cbdc33-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=624",
+      "localPath": "/assets/shared/92a7edb7-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=79",
-      "localPath": "/assets/shared/61d94b31-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=377",
+      "localPath": "/assets/shared/9549f905-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=690",
-      "localPath": "/assets/shared/99fa0736-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=867",
+      "localPath": "/assets/shared/f9a966da-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

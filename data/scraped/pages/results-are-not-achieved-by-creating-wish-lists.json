@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/results-are-not-achieved-by-creating-wish-lists/",
   "pathname": "/results-are-not-achieved-by-creating-wish-lists/",
   "pageSlug": "results-are-not-achieved-by-creating-wish-lists",
-  "crawledAt": "2026-12-09T04:59:55.263Z",
+  "crawledAt": "2026-12-25T09:12:23.938Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Results are Not Achieved by Creating Wish Lists - Howard M. Shore",
@@ -357,18 +357,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=723",
-      "localPath": "/assets/shared/fcab2018-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=805",
+      "localPath": "/assets/shared/144cfa9f-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=294",
-      "localPath": "/assets/shared/ad7b33fc-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=877",
+      "localPath": "/assets/shared/cdccae4e-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=942",
-      "localPath": "/assets/shared/2194b50b-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=43",
+      "localPath": "/assets/shared/329a0dbd-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

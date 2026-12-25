@@ -8,6 +8,7 @@ import { ArrowRight, Mail, Mic, Calendar, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import * as SeparatorPrimitive from "@radix-ui/react-separator";
 import { GlobeWireframe } from "@/components/ui/globe-wireframe";
+import { useBookHoward } from "@/components/layout/book-howard-provider";
 
 const smoothEase = [0.25, 0.1, 0.25, 1] as const;
 
@@ -15,6 +16,7 @@ export type ContactLink = {
   icon: LucideIcon;
   label: string;
   href: string;
+  opensBooking?: boolean;
 };
 
 const FormDots = React.forwardRef<
@@ -87,6 +89,8 @@ export function ContactWithGlobe({
   mailSubject = "Website inquiry",
   showCompanyField = false,
 }: ContactWithGlobeProps) {
+  const { openBooking } = useBookHoward();
+
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -154,22 +158,46 @@ export function ContactWithGlobe({
             </div>
 
             <div className="flex flex-col gap-3">
-              {contactLinks.map(({ icon: Icon, label, href }, i) => (
-                <motion.a
-                  key={label}
-                  href={href}
-                  initial={{ opacity: 0, x: -12 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: 0.3 + i * 0.1, ease: smoothEase }}
-                  className="group flex w-fit items-center gap-3 text-sm text-[#555] transition-colors duration-200 hover:text-primary"
-                >
+              {contactLinks.map(({ icon: Icon, label, href, opensBooking }, i) => {
+                const rowClass =
+                  "group flex w-fit items-center gap-3 text-sm text-[#555] transition-colors duration-200 hover:text-primary";
+                const iconBox = (
                   <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-border bg-white transition-all duration-200 group-hover:border-accent/50 group-hover:bg-accent/10">
                     <Icon className="h-3.5 w-3.5 text-primary/70 transition-colors duration-200 group-hover:text-accent" />
                   </div>
-                  {label}
-                </motion.a>
-              ))}
+                );
+                if (opensBooking) {
+                  return (
+                    <motion.button
+                      key={label}
+                      type="button"
+                      initial={{ opacity: 0, x: -12 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: 0.3 + i * 0.1, ease: smoothEase }}
+                      className={cn(rowClass, "text-left")}
+                      onClick={() => openBooking({ inquiryType: "Speaking engagement" })}
+                    >
+                      {iconBox}
+                      {label}
+                    </motion.button>
+                  );
+                }
+                return (
+                  <motion.a
+                    key={label}
+                    href={href}
+                    initial={{ opacity: 0, x: -12 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: 0.3 + i * 0.1, ease: smoothEase }}
+                    className={rowClass}
+                  >
+                    {iconBox}
+                    {label}
+                  </motion.a>
+                );
+              })}
             </div>
 
             <div className="relative h-52 overflow-hidden">

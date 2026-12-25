@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/speaking/",
   "pathname": "/speaking/",
   "pageSlug": "speaking",
-  "crawledAt": "2026-12-09T04:57:23.407Z",
+  "crawledAt": "2026-12-25T09:12:08.919Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Speaking - Howard M. Shore",
@@ -126,6 +126,26 @@
       "internal": false
     },
     {
+      "href": "https://howardmshore.com/wp-content/uploads/2026/12/Howard-M-Shore-Speaker-One-Sheet.pdf",
+      "text": "DOWNLOAD ONE SHEET",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/wp-content/uploads/2026/12/Howard-M-Shore-Speaker-One-Sheet.pdf",
+      "text": "DOWNLOAD ONE SHEET",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/wp-content/uploads/2026/12/Howard-M-Shore-Speaker-One-Sheet.pdf",
+      "text": "DOWNLOAD ONE SHEET",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/wp-content/uploads/2026/12/Howard-M-Shore-Speaker-One-Sheet.pdf",
+      "text": "DOWNLOAD ONE SHEET",
+      "internal": true
+    },
+    {
       "href": "https://howardmshore.com/blog/strategy/",
       "text": "Blog",
       "internal": true
@@ -219,18 +239,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=131",
-      "localPath": "/assets/shared/72d43f0c-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=67",
+      "localPath": "/assets/shared/812a5f68-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=578",
-      "localPath": "/assets/shared/4e123c24-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=221",
+      "localPath": "/assets/shared/9d8ec4d8-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=719",
-      "localPath": "/assets/shared/129827b6-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=887",
+      "localPath": "/assets/shared/2f9c62d0-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

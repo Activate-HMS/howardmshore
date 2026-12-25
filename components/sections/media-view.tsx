@@ -20,7 +20,6 @@ const CERT_LOGOS = [
 
 const VIDEOS = ["d5rX7DDwmfY", "PZ-dnMUNltw"] as const;
 const PODCAST = "https://howardmshore.com/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3";
-const ONE_SHEET = "https://howardmshore.com/wp-content/uploads/2020/06/HowardMShore-OneSheet.png";
 
 type BioSlot = { id: string; label: string; placeholder: string };
 
@@ -76,7 +75,7 @@ export function MediaView({ page, bios }: MediaViewProps) {
             ))}
           </div>
 
-          <MotionDownload href={ONE_SHEET} />
+          <MotionDownload href={externalLinks.speakerOneSheet} />
         </div>
       </section>
 
@@ -99,6 +98,7 @@ export function MediaView({ page, bios }: MediaViewProps) {
             icon: Calendar,
             label: "Speaking bookings",
             href: externalLinks.booking,
+            opensBooking: true,
           },
         ]}
       />

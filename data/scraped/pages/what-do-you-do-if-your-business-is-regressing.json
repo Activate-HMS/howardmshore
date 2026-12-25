@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/what-do-you-do-if-your-business-is-regressing/",
   "pathname": "/what-do-you-do-if-your-business-is-regressing/",
   "pageSlug": "what-do-you-do-if-your-business-is-regressing",
-  "crawledAt": "2026-12-09T04:59:53.149Z",
+  "crawledAt": "2026-12-25T09:12:22.468Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "What Do You Do If Your Business Is Regressing? % - Howard M. Shore",
@@ -347,18 +347,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=611",
-      "localPath": "/assets/shared/9ed14a2b-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=31",
+      "localPath": "/assets/shared/fb3cb7fe-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=511",
-      "localPath": "/assets/shared/4c6d4919-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=95",
+      "localPath": "/assets/shared/084eb94d-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=471",
-      "localPath": "/assets/shared/d43f07dd-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=142",
+      "localPath": "/assets/shared/9b3dc530-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

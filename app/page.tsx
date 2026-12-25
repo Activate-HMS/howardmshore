@@ -7,6 +7,7 @@ import { getAllPostMetas } from "@/lib/blog/get-posts";
 import { HomeHero } from "@/components/sections/home-hero";
 import { HomeIntroSection } from "@/components/sections/home-intro-section";
 import { HomeBooksShowcase } from "@/components/sections/home-books-showcase";
+import { LEAKY_BOOK } from "@/lib/content/book-copy";
 import { HomeTrilogySection } from "@/components/sections/home-trilogy-section";
 import { PastSpeakingAppearances } from "@/components/sections/past-speaking-appearances";
 import { SectionReveal } from "@/components/sections/section-reveal";
@@ -33,7 +34,9 @@ export const metadata: Metadata = {
 export default function HomePage() {
   const home = getHomeSections();
   const { images } = home;
-  const posts = getAllPostMetas().slice(0, 3);
+  // Same three articles the live homepage features, in the same order.
+  const allPosts = getAllPostMetas();
+  const posts = images.blogFeatured.flatMap((f) => allPosts.find((p) => p.slug === f.slug) ?? []);
   const agi = homeSections?.sections.replaceUnlockBlock;
 
   const blogPosts = posts.map((p) => {
@@ -50,7 +53,7 @@ export default function HomePage() {
     <>
       <HomeHero
         headline={home.headline}
-        heroPhoto={images.heroPhoto ?? "/pages/index/images/528f46f0-SHAY2717-Edit-scaled.jpg"}
+        heroPhoto={images.heroPhoto ?? "/pages/index/images/41b709d5-SHAY2717-Edit-scaled-e1797299689553.jpg"}
         signature={images.signature}
       />
 
@@ -64,41 +67,46 @@ export default function HomePage() {
         education={home.education}
       />
 
-      {images.leaderLaunchpad && (
-        <SectionReveal>
-          <HomeBooksShowcase
-            intro={home.launchpadIntro}
-            bullets={home.launchpadBullets}
-            items={[
-              {
-                title: "The Leader Launchpad",
-                detail: "Five steps to fuel your business",
-                src: images.leaderLaunchpad,
-                href: externalLinks.leaderLaunchpadAmazon,
-                tint: "#bc8e1e",
-                imageFit: "contain",
-              },
-              {
-                title: "Leaky Bucket",
-                detail: "Find the leaks costing you growth",
-                src: "/assets/shared/f267abd5-book1.png",
-                href: "/book/your-business-is-a-leaky-bucket/",
-                tint: "#084f61",
-                imageFit: "contain",
-              },
-              {
-                title: "Don't Be a Hero",
-                detail: "Coming February 2027",
-                src: images.dontBeAHeroCover,
-                alt: "Don't Be a Hero book cover — Howard M. Shore",
-                href: externalLinks.dontBeAHeroNotify,
-                tint: "#2f4b7c",
-                imageFit: "contain",
-              },
-            ]}
-          />
-        </SectionReveal>
-      )}
+      <SectionReveal>
+        <HomeBooksShowcase
+          items={[
+            {
+              title: "Don't Be a Hero",
+              detail: "Coming February 2027",
+              src: images.dontBeAHeroCover,
+              alt: "Don't Be a Hero book cover — Howard M. Shore",
+              href: "/book/dont-be-a-hero/",
+              tint: "#2f4b7c",
+              imageFit: "contain",
+              intro: home.dontBeAHero.intro,
+              bullets: home.dontBeAHero.bullets,
+              cta: { label: "Pre-Order Now", href: externalLinks.dontBeAHeroPreorder, external: true },
+            },
+            {
+              title: "The Leader Launchpad",
+              detail: "Five steps to fuel your business",
+              src: images.leaderLaunchpad,
+              href: externalLinks.leaderLaunchpadAmazon,
+              tint: "#bc8e1e",
+              imageFit: "contain",
+              intro: home.launchpad.intro,
+              bullets: home.launchpad.bullets,
+              cta: { label: "Order Now", href: externalLinks.leaderLaunchpadAmazon, external: true },
+            },
+            {
+              title: "Leaky Bucket",
+              detail: "Find the leaks costing you growth",
+              src: "/assets/shared/f267abd5-book1.png",
+              href: "/book/your-business-is-a-leaky-bucket/",
+              tint: "#084f61",
+              imageFit: "contain",
+              intro: LEAKY_BOOK.intro,
+              bullets: LEAKY_BOOK.bullets,
+              cta: { label: "Order Now", href: "/book/your-business-is-a-leaky-bucket/" },
+            },
+          ]}
+        />
+      </SectionReveal>
 
       <SectionReveal>
         <HomeTrilogySection

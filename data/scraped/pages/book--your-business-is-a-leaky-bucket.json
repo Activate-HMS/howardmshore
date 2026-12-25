@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
   "pathname": "/book/your-business-is-a-leaky-bucket/",
   "pageSlug": "book--your-business-is-a-leaky-bucket",
-  "crawledAt": "2026-12-09T04:57:28.905Z",
+  "crawledAt": "2026-12-25T09:12:12.429Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Your Business is a Leaky Bucket - Howard M. Shore",
@@ -313,18 +313,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=627",
-      "localPath": "/assets/shared/f6accc6d-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=93",
+      "localPath": "/assets/shared/81eafd16-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=419",
-      "localPath": "/assets/shared/19a873cf-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=270",
+      "localPath": "/assets/shared/6e334d56-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=120",
-      "localPath": "/assets/shared/d5823f01-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=15",
+      "localPath": "/assets/shared/18f2058f-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

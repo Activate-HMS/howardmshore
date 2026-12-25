@@ -14,7 +14,8 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import { BookHowardDialog } from "@/components/layout/book-howard-dialog";
+import { useBookHoward } from "@/components/layout/book-howard-provider";
+import { BookHowardHeaderButton } from "@/components/layout/book-howard-trigger";
 
 const LOGO = "/assets/shared/9df0652b-HMS-LogoTag-1.png";
 
@@ -23,16 +24,15 @@ type NavLink = { label: string; href: string };
 export function SiteHeader({ links = [] }: { links?: NavLink[] }) {
   const pathname = usePathname();
   const [open, setOpen] = React.useState(false);
-  const [bookingOpen, setBookingOpen] = React.useState(false);
+  const { openBooking } = useBookHoward();
 
-  function openBooking() {
+  function onBookHoward() {
     setOpen(false);
-    setBookingOpen(true);
+    openBooking();
   }
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white">
-      <BookHowardDialog open={bookingOpen} onOpenChange={setBookingOpen} />
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 lg:px-8">
         <Link href="/" className="flex shrink-0 items-center gap-2">
           <Image src={LOGO} alt="Howard M. Shore" width={200} height={48} className="h-10 w-auto" />
@@ -60,9 +60,7 @@ export function SiteHeader({ links = [] }: { links?: NavLink[] }) {
         </nav>
 
         <div className="hidden lg:block">
-          <Button type="button" size="sm" variant="accent" onClick={() => setBookingOpen(true)}>
-            Book Howard <ArrowRight className="size-4" />
-          </Button>
+          <BookHowardHeaderButton />
         </div>
 
         <Sheet open={open} onOpenChange={setOpen}>
@@ -96,7 +94,7 @@ export function SiteHeader({ links = [] }: { links?: NavLink[] }) {
               ))}
             </nav>
             <div className="mt-auto border-t border-border pt-6">
-              <Button type="button" className="w-full" variant="accent" onClick={openBooking}>
+              <Button type="button" className="w-full" variant="accent" onClick={onBookHoward}>
                 Book Howard <ArrowRight className="size-4" />
               </Button>
             </div>

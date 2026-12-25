@@ -1,5 +1,12 @@
 "use client";
 
+/**
+ * PARKED: not rendered anywhere. The live Self-Check uses the embedded Zoho survey
+ * (self-check-survey.tsx) because no official Zoho API was found for submitting responses from a custom UI.
+ * To bring this back, render <SelfCheckWizard /> in app/greatness-activator-self-check/page.tsx and
+ * set SELF_CHECK_WEBHOOK_URL; without it, submissions are not saved.
+ */
+
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";

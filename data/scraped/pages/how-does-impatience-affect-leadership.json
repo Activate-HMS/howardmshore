@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/how-does-impatience-affect-leadership/",
   "pathname": "/how-does-impatience-affect-leadership/",
   "pageSlug": "how-does-impatience-affect-leadership",
-  "crawledAt": "2026-12-09T04:57:25.956Z",
+  "crawledAt": "2026-12-25T09:12:26.875Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "How Does Impatience Affect Leadership? - Howard M. Shore",
@@ -217,18 +217,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=412",
-      "localPath": "/assets/shared/7d06d546-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=337",
+      "localPath": "/assets/shared/4a6e8a58-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=508",
-      "localPath": "/assets/shared/6e473914-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=396",
+      "localPath": "/assets/shared/6940b38a-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=556",
-      "localPath": "/assets/shared/4fc9f033-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=954",
+      "localPath": "/assets/shared/a057d980-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SelfCheckWizard } from "@/components/self-check/self-check-wizard";
+import { SelfCheckSurvey } from "@/components/self-check/self-check-survey";
 
 export const metadata: Metadata = {
   title: "Greatness Activator Self-Check",
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function GreatnessActivatorSelfCheckPage() {
-  return <SelfCheckWizard />;
+  return <SelfCheckSurvey />;
 }

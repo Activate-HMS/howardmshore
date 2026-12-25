@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/the-10-steps-to-acquire-top-talent/",
   "pathname": "/the-10-steps-to-acquire-top-talent/",
   "pageSlug": "the-10-steps-to-acquire-top-talent",
-  "crawledAt": "2026-12-09T04:57:26.661Z",
+  "crawledAt": "2026-12-25T09:12:25.914Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "The 10 Steps to Acquire Top Talent - Howard M. Shore",
@@ -273,18 +273,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=588",
-      "localPath": "/assets/shared/5c1d2b2e-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=697",
+      "localPath": "/assets/shared/3d1d718d-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=940",
-      "localPath": "/assets/shared/f7daa2e0-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=895",
+      "localPath": "/assets/shared/34f0485c-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=26",
-      "localPath": "/assets/shared/0a67d3d6-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=797",
+      "localPath": "/assets/shared/4e8d8be1-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -46,8 +46,9 @@ export function getHomeImageMap(page: PageDocument) {
     heroBanner: findAsset(page, "bgi/banner2"),
     signature: findAsset(page, "sign-mark"),
     meetHoward: findAsset(page, "HMS-2689"),
-    leaderLaunchpad: findAsset(page, "leader_launch_HC"),
-    dontBeAHeroCover: "/assets/shared/dont-be-a-hero-cover.jpg",
+    leaderLaunchpad:
+      findAsset(page, "leader_launch_HC") ?? "/pages/index/images/8e43adc8-leader_launch_HC-e1591375909325b.png",
+    dontBeAHeroCover: findAsset(page, "Dont-Be-A-Hero-2x") ?? "/assets/shared/dont-be-a-hero-cover.jpg",
     trilogy: findAsset(page, "hand-key-img"),
     selfCheckBg: findAsset(page, "transparent-bg1"),
     coachingBusiness: findAsset(page, "btn-bg1"),
@@ -57,12 +58,15 @@ export function getHomeImageMap(page: PageDocument) {
     speakingEvent1: findAsset(page, "StevenDouglas_40years"),
     speakingEvent2: findAsset(page, "12-Mavens.jpg"),
     blogFeatured: [
-      { slug: "how-does-impatience-affect-leadership", src: findAsset(page, "young-businessman") },
-      { slug: "the-10-steps-to-acquire-top-talent", src: findAsset(page, "business_career_and_placement") },
-      { slug: "are-you-sending-mixed-motivational-messages", src: findAsset(page, "mixed-messages.jpg") },
+      { slug: "hero-leader-or-greatness-activator", src: findAsset(page, "Dont-be-a-Hero.jpg") },
+      {
+        slug: "how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero",
+        src: findAsset(page, "Depositphotos_85659644"),
+      },
+      { slug: "leader-as-coach", src: findAsset(page, "Depositphotos_179980568") },
     ],
     testimonialAvatars: [
-      findAsset(page, "testimonial-author1"),
+      findAsset(page, "testimonial-author1") ?? "/assets/shared/c1e3564f-testimonial-author1.jpg",
       findAsset(page, "SylviaAlvarez"),
       findAsset(page, "IMG_1664"),
       findAsset(page, "Richard_Outram"),

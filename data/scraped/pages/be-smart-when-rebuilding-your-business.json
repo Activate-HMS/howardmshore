@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/be-smart-when-rebuilding-your-business/",
   "pathname": "/be-smart-when-rebuilding-your-business/",
   "pageSlug": "be-smart-when-rebuilding-your-business",
-  "crawledAt": "2026-12-09T04:59:52.455Z",
+  "crawledAt": "2026-12-25T09:12:21.970Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Be Smart When Rebuilding Your Business - Howard M. Shore",
@@ -365,18 +365,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=965",
-      "localPath": "/assets/shared/3252f710-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=54",
+      "localPath": "/assets/shared/fea08aa5-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=268",
-      "localPath": "/assets/shared/7d0fd563-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=323",
+      "localPath": "/assets/shared/44bed468-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=789",
-      "localPath": "/assets/shared/2c279957-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=135",
+      "localPath": "/assets/shared/6a6eb7fb-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/who-are-you-today/",
   "pathname": "/who-are-you-today/",
   "pageSlug": "who-are-you-today",
-  "crawledAt": "2026-12-09T05:00:00.906Z",
+  "crawledAt": "2026-12-25T09:12:29.304Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Who Are You Today? - Howard M. Shore",
@@ -206,18 +206,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=305",
-      "localPath": "/assets/shared/a8f221b2-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=95",
+      "localPath": "/assets/shared/2c0ac736-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=97",
-      "localPath": "/assets/shared/382a606c-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=974",
+      "localPath": "/assets/shared/8ae50a40-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=879",
-      "localPath": "/assets/shared/3f09c228-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=78",
+      "localPath": "/assets/shared/79a5a9b4-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

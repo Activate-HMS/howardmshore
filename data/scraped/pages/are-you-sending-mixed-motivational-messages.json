@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/are-you-sending-mixed-motivational-messages/",
   "pathname": "/are-you-sending-mixed-motivational-messages/",
   "pageSlug": "are-you-sending-mixed-motivational-messages",
-  "crawledAt": "2026-12-09T04:57:27.405Z",
+  "crawledAt": "2026-12-25T09:12:27.364Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Are You Sending Mixed Motivational Messages? - Howard M. Shore",
@@ -209,18 +209,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=472",
-      "localPath": "/assets/shared/f2b2bcae-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=885",
+      "localPath": "/assets/shared/2cf7653d-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=565",
-      "localPath": "/assets/shared/e4751d37-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=222",
+      "localPath": "/assets/shared/a24badcd-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=268",
-      "localPath": "/assets/shared/325142ee-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=387",
+      "localPath": "/assets/shared/dfc38d5b-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

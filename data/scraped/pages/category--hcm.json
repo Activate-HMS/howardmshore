@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/category/hcm/",
   "pathname": "/category/hcm/",
   "pageSlug": "category--hcm",
-  "crawledAt": "2026-12-09T04:59:58.081Z",
+  "crawledAt": "2026-12-25T09:12:26.389Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Human Capital Management Archives - Howard M. Shore",
@@ -142,28 +142,28 @@
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/increase-business-success-by-identifying-growth-accelerators/",
-      "text": "Increase Business Success by Identifying Growth Accelerators",
+      "href": "https://howardmshore.com/greatness-activator-self-check/",
+      "text": "Hero Leader or Greatness Activator™? Take the Self-Check and Find Out",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/what-type-of-ceo-are-you/",
-      "text": "What Type of CEO Are You?",
+      "href": "https://howardmshore.com/coaching-high-performers/",
+      "text": "Coaching High Performers: Don’t Judge Them on the Last Game",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/three-leadership-mindsets-for-rocket-launchers/",
-      "text": "Three Leadership Mindsets for Rocket Launchers",
+      "href": "https://howardmshore.com/when-control-replaces-trust/",
+      "text": "When Control Replaces Trust, Your Best People Leave",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/is-your-business-taking-you-on-the-ride-of-your-life/",
-      "text": "Is Your Business Taking You on the Ride of Your Life?",
+      "href": "https://howardmshore.com/leader-as-coach/",
+      "text": "The Leader as Coach: How Everyday Problems Grow Your People",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/3-2-1-liftoff/",
-      "text": "3-2-1—Liftoff!",
+      "href": "https://howardmshore.com/how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero/",
+      "text": "How to Stop Being the Bottleneck: Lessons From a Recovering Hero",
       "internal": true
     },
     {
@@ -280,18 +280,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=448",
-      "localPath": "/assets/shared/80a596c5-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=406",
+      "localPath": "/assets/shared/89d9f3d0-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=447",
-      "localPath": "/assets/shared/e43b8142-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=144",
+      "localPath": "/assets/shared/42a76a85-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=571",
-      "localPath": "/assets/shared/22e74e14-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=938",
+      "localPath": "/assets/shared/5d42ba3e-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

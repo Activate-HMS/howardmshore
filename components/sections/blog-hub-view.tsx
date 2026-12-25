@@ -12,6 +12,10 @@ export const BLOG_CATEGORY_LINKS = [
   { label: "Accountability", href: "/category/accountability/" },
   { label: "Human Capital Management", href: "/category/hcm/" },
   { label: "Leadership Development", href: "/category/leadership/" },
+  { label: "Build the Organizational System", href: "/category/build-the-organizational-system/" },
+  { label: "Confront the Leadership Reality", href: "/category/confront-the-leadership-reality/" },
+  { label: "Create the Conditions for Greatness", href: "/category/create-the-conditions-for-greatness/" },
+  { label: "Make Greatness Sustainable", href: "/category/make-greatness-sustainable/" },
 ] as const;
 
 type Props = {

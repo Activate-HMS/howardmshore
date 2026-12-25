@@ -1,0 +1,23 @@
+# Inline links for blog articles, restored during `npm run content:sync`
+# (the scrape keeps article text but drops its links).
+# Keyed by post slug. The first occurrence of `text` in the article becomes a link.
+hero-leader-or-greatness-activator:
+  - { text: "Don’t Be a Hero", href: "/book/dont-be-a-hero/" }
+  - { text: "take the Greatness Activator™ Self-Check here", href: "/greatness-activator-self-check/" }
+  - { text: "pre-order your copy here", href: "https://a.co/d/08TM08CX" }
+  - { text: "keynote topics and booking details on my speaking page", href: "/speaking/" }
+  - { text: "media page", href: "/media/" }
+  - { text: "executive coaching", href: "https://activategroupinc.com/executive-coaching/" }
+coaching-high-performers:
+  - { text: "give them more", href: "https://activategroupinc.com/blog/develop-top-performers/" }
+  - { text: "sign up on the book page", href: "https://activategroupinc.com/dont-be-a-hero-book/" }
+how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero:
+  - { text: "Don’t Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance", href: "https://a.co/d/08TM08CX" }
+  - { text: "available for pre-order now", href: "https://a.co/d/08TM08CX" }
+  - { text: "speak with your group", href: "/speaking/" }
+  - { text: "press kit here", href: "/media/" }
+leader-as-coach:
+  - { text: "Flourish Forum", href: "https://mike-maddock.com/" }
+  - { text: "sign up for release updates or pre-order", href: "https://activategroupinc.com/dont-be-a-hero-book/" }
+when-control-replaces-trust:
+  - { text: "Join the release list or pre-order", href: "https://activategroupinc.com/dont-be-a-hero-book/" }

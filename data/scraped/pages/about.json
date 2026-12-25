@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/about/",
   "pathname": "/about/",
   "pageSlug": "about",
-  "crawledAt": "2026-12-09T04:57:21.113Z",
+  "crawledAt": "2026-12-25T09:12:07.452Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "About - Howard M. Shore",
@@ -323,18 +323,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=983",
-      "localPath": "/assets/shared/5a2aad09-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=800",
+      "localPath": "/assets/shared/b85ec90e-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=502",
-      "localPath": "/assets/shared/5525a302-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=695",
+      "localPath": "/assets/shared/4bf6ee05-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=377",
-      "localPath": "/assets/shared/0d64322d-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=263",
+      "localPath": "/assets/shared/13c8036c-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

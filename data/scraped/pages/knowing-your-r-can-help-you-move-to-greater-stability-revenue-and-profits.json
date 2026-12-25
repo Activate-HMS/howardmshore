@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits/",
   "pathname": "/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits/",
   "pageSlug": "knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits",
-  "crawledAt": "2026-12-09T04:59:53.843Z",
+  "crawledAt": "2026-12-25T09:12:22.963Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Knowing Your “R” Can Help You Move to Greater Stability, Revenue, and Profits - Howard M. Shore",
@@ -413,18 +413,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=6",
-      "localPath": "/assets/shared/b0198b68-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=504",
+      "localPath": "/assets/shared/4f2bb11b-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=189",
-      "localPath": "/assets/shared/62207f6d-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=706",
+      "localPath": "/assets/shared/18a26369-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=945",
-      "localPath": "/assets/shared/f7e4d60a-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=858",
+      "localPath": "/assets/shared/d11659a1-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -1,0 +1,9 @@
+export const LEAKY_BOOK = {
+  intro:
+    "Using the metaphor of a “Leaky Bucket,” Howard M. Shore addresses the 15 most common issues in people, strategy, and execution — and how to ignite growth in your leadership team.",
+  bullets: [
+    "The 15 most common issues in the areas of people, strategy, and execution that drain energy, direction and profitability from every business",
+    "How to effect change and ignite growth in the leadership team in order to achieve an organization's full potential",
+    "How to give clear and purposeful direction, develop a stronger, invigorated leadership team, maximize your growth and revenue, and reduce workplace drama.",
+  ],
+};

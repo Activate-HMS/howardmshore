@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/three-leadership-mindsets-for-rocket-launchers/",
   "pathname": "/three-leadership-mindsets-for-rocket-launchers/",
   "pageSlug": "three-leadership-mindsets-for-rocket-launchers",
-  "crawledAt": "2026-12-09T04:59:48.204Z",
+  "crawledAt": "2026-12-25T09:12:18.816Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Three Leadership Mindsets for Rocket Launchers - Howard M. Shore",
@@ -382,18 +382,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=155",
-      "localPath": "/assets/shared/bf72a1e6-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=767",
+      "localPath": "/assets/shared/eb0c4aad-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=499",
-      "localPath": "/assets/shared/6cd20d5b-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=7.2",
+      "localPath": "/assets/shared/c101cae4-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=797",
-      "localPath": "/assets/shared/4e8d8be1-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=737",
+      "localPath": "/assets/shared/2f7f42c1-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

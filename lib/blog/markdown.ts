@@ -30,14 +30,25 @@ export function markdownToHtml(md: string): string {
         html.push("<ul>");
         inList = true;
       }
-      html.push(`<li>${escapeHtml(trimmed.slice(2))}</li>`);
+      html.push(`<li>${inlineHtml(trimmed.slice(2))}</li>`);
     } else {
       closeList();
-      html.push(`<p>${escapeHtml(trimmed)}</p>`);
+      html.push(`<p>${inlineHtml(trimmed)}</p>`);
     }
   }
   closeList();
   return html.join("\n");
+}
+
+/** Escapes text, then renders [label](href) links (http(s) and site-relative only). */
+function inlineHtml(s: string): string {
+  return escapeHtml(s).replace(
+    /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g,
+    (_, label: string, href: string) =>
+      href.startsWith("/")
+        ? `<a href="${href}">${label}</a>`
+        : `<a href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>`,
+  );
 }
 
 function escapeHtml(s: string): string {

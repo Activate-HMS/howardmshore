@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import externalLinks from "@/content/site/external-links.json";
+import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
 import { NewsletterForm } from "@/components/sections/newsletter-form";
 
 const CTA_BG = "/assets/shared/3ef5fd81-about-banner2.jpg";
@@ -22,12 +22,9 @@ export function JoinNewsletterSection({ background = CTA_BG }: { background?: st
               Book Howard for Your Next Speaking Event
             </h2>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href={externalLinks.booking}
-                className="inline-flex h-10 items-center rounded-full bg-white px-6 text-xs font-bold tracking-wide text-[#1c1c1c] uppercase"
-              >
+              <BookHowardTrigger variant="white-pill" inquiryType="Speaking engagement">
                 Book now
-              </a>
+              </BookHowardTrigger>
               <Link
                 href="/media/"
                 className="inline-flex h-10 items-center rounded-full border border-white px-6 text-xs font-bold tracking-wide text-white uppercase hover:bg-white/10"

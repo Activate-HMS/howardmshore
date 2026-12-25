@@ -11,6 +11,19 @@ const ROUTES_OUT = path.join(ROOT, "content/generated/routes.json");
 
 const STATIC_SLUGS = new Set(["about", "coaching", "books", "speaking", "media", "blog"]);
 
+/**
+ * Live-site pages whose URL is already used by a custom route here.
+ * The self-check article shares its URL with our in-house quiz, so it gets its own slug.
+ */
+const SLUG_OVERRIDES: Record<string, string> = {
+  "greatness-activator-self-check": "hero-leader-or-greatness-activator",
+};
+
+/** Matches the scraped article heading: "Title by Howard M. Shore, Date: Nov 17, 2026" */
+const BYLINE_RE = /^(.*?) by Howard M\. Shore, Date:\s*([A-Za-z]+ \d{1,2}, \d{4})/;
+
+type ArticleLink = { text: string; href: string };
+
 type ManifestPage = {
   slug: string;
   pathname: string;
@@ -23,6 +36,35 @@ function loadGlobalReplacements(): Record<string, string> {
   if (!fs.existsSync(p)) return {};
   const doc = YAML.parse(fs.readFileSync(p, "utf8")) as { replacements?: Record<string, string> };
   return doc.replacements ?? {};
+}
+
+function loadArticleLinks(): Record<string, ArticleLink[]> {
+  const p = path.join(ROOT, "content/overrides/article-links.yaml");
+  if (!fs.existsSync(p)) return {};
+  return (YAML.parse(fs.readFileSync(p, "utf8")) as Record<string, ArticleLink[]> | null) ?? {};
+}
+
+/** Turns the first body occurrence of each link's text into a markdown link. */
+function withArticleLinks(
+  slug: string,
+  blocks: { tag: string; text: string }[],
+  links: ArticleLink[],
+): { tag: string; text: string }[] {
+  const out = blocks.map((b) => ({ ...b }));
+  for (const { text, href } of links) {
+    const block = out.find((b) => !/^h[1-6]$/.test(b.tag) && b.text.includes(text));
+    if (!block) {
+      console.warn(`article-links.yaml: "${text}" not found in ${slug}`);
+      continue;
+    }
+    block.text = block.text.replace(text, () => `[${text}](${href})`);
+  }
+  return out;
+}
+
+function toIsoDate(label: string): string | undefined {
+  const t = Date.parse(`${label} UTC`);
+  return Number.isNaN(t) ? undefined : new Date(t).toISOString().split("T")[0];
 }
 
 function applyReplacements(text: string, replacements: Record<string, string>): string {
@@ -97,13 +139,16 @@ function main() {
     pages: ManifestPage[];
   };
   const replacements = loadGlobalReplacements();
+  const articleLinks = loadArticleLinks();
 
   fs.mkdirSync(GENERATED_DIR, { recursive: true });
   fs.mkdirSync(path.dirname(ROUTES_OUT), { recursive: true });
 
   const routes: import("@/lib/content/types").RouteEntry[] = [];
 
-  for (const entry of manifest.pages) {
+  for (const page of manifest.pages) {
+    const slugOverride = SLUG_OVERRIDES[page.slug];
+    const entry = slugOverride ? { ...page, slug: slugOverride, pathname: `/${slugOverride}/` } : page;
     const routeType = classifyRoute(entry.pathname, entry.slug);
     if (routeType === "skip") continue;
 
@@ -129,11 +174,16 @@ function main() {
       ? applyReplacements(raw.contentText, replacements)
       : undefined;
 
+    // Assets that failed to download have no localPath.
+    const assets = (raw.assets ?? []).filter((a) => a.localPath);
+
     const doc = {
       ...raw,
       contentBlocks,
       contentText,
-      assets: raw.assets ?? [],
+      pathname: entry.pathname,
+      pageSlug: entry.slug,
+      assets,
       routeType,
     };
 
@@ -155,14 +205,17 @@ function main() {
       const postDir = path.join(BLOG_DIR, postSlug);
       fs.mkdirSync(postDir, { recursive: true });
 
-      const title = applyReplacements(raw.title.replace(/ - Howard M\. Shore$/, ""), replacements);
-      const featured = postFeaturedFromAssets(raw.assets ?? [], entry.slug);
+      const seoTitle = applyReplacements(raw.title.replace(/ - Howard M\. Shore$/, ""), replacements);
+      const byline = contentBlocks[0]?.text.match(BYLINE_RE);
+      const title = byline?.[1] ?? seoTitle;
+      const featured = postFeaturedFromAssets(assets, entry.slug);
       const meta = {
         slug: postSlug,
         title,
         excerpt: excerptFromBlocks(contentBlocks),
         status: "published" as const,
         publishedAt:
+          (byline && toIsoDate(byline[2])) ??
           (raw as { crawledAt?: string }).crawledAt?.split("T")[0] ?? "2021-01-01",
         updatedAt: new Date().toISOString().split("T")[0],
         categories: [],
@@ -172,13 +225,13 @@ function main() {
           : undefined,
         author: { name: "Howard M. Shore", title: "Founder, CEO & President" },
         seo: {
-          title: `${title} | Howard M. Shore`,
-          description: excerptFromBlocks(contentBlocks),
+          title: `${seoTitle} | Howard M. Shore`,
+          description: raw.description || excerptFromBlocks(contentBlocks),
         },
       };
 
       fs.writeFileSync(path.join(postDir, "meta.json"), JSON.stringify(meta, null, 2), "utf8");
-      fs.writeFileSync(path.join(postDir, "index.mdx"), blocksToMarkdown(contentBlocks), "utf8");
+      fs.writeFileSync(path.join(postDir, "index.mdx"), blocksToMarkdown(withArticleLinks(postSlug, contentBlocks, articleLinks[postSlug] ?? [])), "utf8");
     }
   }
 

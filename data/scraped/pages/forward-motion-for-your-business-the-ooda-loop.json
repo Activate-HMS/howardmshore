@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/forward-motion-for-your-business-the-ooda-loop/",
   "pathname": "/forward-motion-for-your-business-the-ooda-loop/",
   "pageSlug": "forward-motion-for-your-business-the-ooda-loop",
-  "crawledAt": "2026-12-09T05:00:01.649Z",
+  "crawledAt": "2026-12-25T09:12:29.797Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Forward Motion for your Business: The OODA Loop - Howard M. Shore",
@@ -197,18 +197,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=484",
-      "localPath": "/assets/shared/244aba02-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=32",
+      "localPath": "/assets/shared/ee4a7283-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=378",
-      "localPath": "/assets/shared/bbfd69dc-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=971",
+      "localPath": "/assets/shared/fd79734e-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=306",
-      "localPath": "/assets/shared/0d22ad7c-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=462",
+      "localPath": "/assets/shared/25651c2b-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

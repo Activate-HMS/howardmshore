@@ -2,7 +2,7 @@
   "site": {
     "seed": "https://howardmshore.com/",
     "origin": "https://howardmshore.com",
-    "scrapedAt": "2026-12-09T05:01:14.802Z",
+    "scrapedAt": "2026-12-25T09:16:08.322Z",
     "options": {
       "url": "https://howardmshore.com/",
       "maxPages": 500,
@@ -14,12 +14,12 @@
       "saveHtml": false,
       "waitMs": 2000
     },
-    "jobId": "d9785c36-b727-4de0-94d9-16508759524a"
+    "jobId": "83867f70-543f-4e29-be8d-68379a748e97"
   },
   "stats": {
-    "pages": 50,
-    "images": 203,
-    "bytesDownloaded": 67606280,
+    "pages": 49,
+    "images": 214,
+    "bytesDownloaded": 71265552,
     "errors": 0
   },
   "pages": [
@@ -29,62 +29,6 @@
       "title": "Howard M. Shore",
       "localImagesDir": "/pages/index/images",
       "jsonPath": "data/scraped/pages/index.json"
-    },
-    {
-      "slug": "post-sitemap-xml",
-      "pathname": "/post-sitemap.xml",
-      "title": "/post-sitemap.xml",
-      "localImagesDir": "/pages/post-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/post-sitemap-xml.json"
-    },
-    {
-      "slug": "page-sitemap-xml",
-      "pathname": "/page-sitemap.xml",
-      "title": "/page-sitemap.xml",
-      "localImagesDir": "/pages/page-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/page-sitemap-xml.json"
-    },
-    {
-      "slug": "testimonial-sitemap-xml",
-      "pathname": "/testimonial-sitemap.xml",
-      "title": "/testimonial-sitemap.xml",
-      "localImagesDir": "/pages/testimonial-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/testimonial-sitemap-xml.json"
-    },
-    {
-      "slug": "book-sitemap-xml",
-      "pathname": "/book-sitemap.xml",
-      "title": "/book-sitemap.xml",
-      "localImagesDir": "/pages/book-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/book-sitemap-xml.json"
-    },
-    {
-      "slug": "speak-sitemap-xml",
-      "pathname": "/speak-sitemap.xml",
-      "title": "/speak-sitemap.xml",
-      "localImagesDir": "/pages/speak-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/speak-sitemap-xml.json"
-    },
-    {
-      "slug": "photo-sitemap-xml",
-      "pathname": "/photo-sitemap.xml",
-      "title": "/photo-sitemap.xml",
-      "localImagesDir": "/pages/photo-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/photo-sitemap-xml.json"
-    },
-    {
-      "slug": "video-sitemap-xml",
-      "pathname": "/video-sitemap.xml",
-      "title": "/video-sitemap.xml",
-      "localImagesDir": "/pages/video-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/video-sitemap-xml.json"
-    },
-    {
-      "slug": "category-sitemap-xml",
-      "pathname": "/category-sitemap.xml",
-      "title": "/category-sitemap.xml",
-      "localImagesDir": "/pages/category-sitemap-xml/images",
-      "jsonPath": "data/scraped/pages/category-sitemap-xml.json"
     },
     {
       "slug": "about",
@@ -129,25 +73,25 @@
       "jsonPath": "data/scraped/pages/blog.json"
     },
     {
-      "slug": "how-does-impatience-affect-leadership",
-      "pathname": "/how-does-impatience-affect-leadership/",
-      "title": "How Does Impatience Affect Leadership? - Howard M. Shore",
-      "localImagesDir": "/pages/how-does-impatience-affect-leadership/images",
-      "jsonPath": "data/scraped/pages/how-does-impatience-affect-leadership.json"
+      "slug": "greatness-activator-self-check",
+      "pathname": "/greatness-activator-self-check/",
+      "title": "Hero Leader or Greatness Activator™? Take the Self-Check - Howard M. Shore",
+      "localImagesDir": "/pages/greatness-activator-self-check/images",
+      "jsonPath": "data/scraped/pages/greatness-activator-self-check.json"
     },
     {
-      "slug": "the-10-steps-to-acquire-top-talent",
-      "pathname": "/the-10-steps-to-acquire-top-talent/",
-      "title": "The 10 Steps to Acquire Top Talent - Howard M. Shore",
-      "localImagesDir": "/pages/the-10-steps-to-acquire-top-talent/images",
-      "jsonPath": "data/scraped/pages/the-10-steps-to-acquire-top-talent.json"
+      "slug": "how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero",
+      "pathname": "/how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero/",
+      "title": "How to Stop Being the Bottleneck: Lessons From a Former Hero - Howard M. Shore",
+      "localImagesDir": "/pages/how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero/images",
+      "jsonPath": "data/scraped/pages/how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero.json"
     },
     {
-      "slug": "are-you-sending-mixed-motivational-messages",
-      "pathname": "/are-you-sending-mixed-motivational-messages/",
-      "title": "Are You Sending Mixed Motivational Messages? - Howard M. Shore",
-      "localImagesDir": "/pages/are-you-sending-mixed-motivational-messages/images",
-      "jsonPath": "data/scraped/pages/are-you-sending-mixed-motivational-messages.json"
+      "slug": "leader-as-coach",
+      "pathname": "/leader-as-coach/",
+      "title": "Leader as Coach: Turn Everyday Problems Into Growth - Howard M. Shore",
+      "localImagesDir": "/pages/leader-as-coach/images",
+      "jsonPath": "data/scraped/pages/leader-as-coach.json"
     },
     {
       "slug": "blog--strategy",
@@ -171,25 +115,60 @@
       "jsonPath": "data/scraped/pages/book--the-leader-launchpad.json"
     },
     {
-      "slug": "wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf",
-      "pathname": "/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf",
-      "title": "/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf",
-      "localImagesDir": "/pages/wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf/images",
-      "jsonPath": "data/scraped/pages/wp-content--uploads--2026--09--50-ways-to-improve-cash-brochure-hms-print-v2026-3-pdf.json"
+      "slug": "book--dont-be-a-hero",
+      "pathname": "/book/dont-be-a-hero/",
+      "title": "Don't Be A Hero - Howard M. Shore",
+      "localImagesDir": "/pages/book--dont-be-a-hero/images",
+      "jsonPath": "data/scraped/pages/book--dont-be-a-hero.json"
     },
     {
-      "slug": "wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3",
-      "pathname": "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3",
-      "title": "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3",
-      "localImagesDir": "/pages/wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3/images",
-      "jsonPath": "data/scraped/pages/wp-content--uploads--2020--03--fpd2q6xwwsgsft17tzennequvb7b-mp3.json"
+      "slug": "category--confront-the-leadership-reality",
+      "pathname": "/category/confront-the-leadership-reality/",
+      "title": "Confront the Leadership Reality Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--confront-the-leadership-reality/images",
+      "jsonPath": "data/scraped/pages/category--confront-the-leadership-reality.json"
     },
     {
-      "slug": "wp-content--uploads--2020--06--howardmshore-onesheet-png",
-      "pathname": "/wp-content/uploads/2020/06/HowardMShore-OneSheet.png",
-      "title": "/wp-content/uploads/2020/06/HowardMShore-OneSheet.png",
-      "localImagesDir": "/pages/wp-content--uploads--2020--06--howardmshore-onesheet-png/images",
-      "jsonPath": "data/scraped/pages/wp-content--uploads--2020--06--howardmshore-onesheet-png.json"
+      "slug": "category--leadership",
+      "pathname": "/category/leadership/",
+      "title": "Leadership Development Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--leadership/images",
+      "jsonPath": "data/scraped/pages/category--leadership.json"
+    },
+    {
+      "slug": "coaching-high-performers",
+      "pathname": "/coaching-high-performers/",
+      "title": "Coaching High Performers: Don’t Judge the Last Game - Howard M. Shore",
+      "localImagesDir": "/pages/coaching-high-performers/images",
+      "jsonPath": "data/scraped/pages/coaching-high-performers.json"
+    },
+    {
+      "slug": "category--make-greatness-sustainable",
+      "pathname": "/category/make-greatness-sustainable/",
+      "title": "Make Greatness Sustainable Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--make-greatness-sustainable/images",
+      "jsonPath": "data/scraped/pages/category--make-greatness-sustainable.json"
+    },
+    {
+      "slug": "when-control-replaces-trust",
+      "pathname": "/when-control-replaces-trust/",
+      "title": "When Control Replaces Trust: Why Your Best People Leave - Howard M. Shore",
+      "localImagesDir": "/pages/when-control-replaces-trust/images",
+      "jsonPath": "data/scraped/pages/when-control-replaces-trust.json"
+    },
+    {
+      "slug": "category--build-the-organizational-system",
+      "pathname": "/category/build-the-organizational-system/",
+      "title": "Build the Organizational System Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--build-the-organizational-system/images",
+      "jsonPath": "data/scraped/pages/category--build-the-organizational-system.json"
+    },
+    {
+      "slug": "category--create-the-conditions-for-greatness",
+      "pathname": "/category/create-the-conditions-for-greatness/",
+      "title": "Create the Conditions for Greatness Archives - Howard M. Shore",
+      "localImagesDir": "/pages/category--create-the-conditions-for-greatness/images",
+      "jsonPath": "data/scraped/pages/category--create-the-conditions-for-greatness.json"
     },
     {
       "slug": "increase-business-success-by-identifying-growth-accelerators",
@@ -211,13 +190,6 @@
       "title": "Accountability Archives - Howard M. Shore",
       "localImagesDir": "/pages/category--accountability/images",
       "jsonPath": "data/scraped/pages/category--accountability.json"
-    },
-    {
-      "slug": "category--leadership",
-      "pathname": "/category/leadership/",
-      "title": "Leadership Development Archives - Howard M. Shore",
-      "localImagesDir": "/pages/category--leadership/images",
-      "jsonPath": "data/scraped/pages/category--leadership.json"
     },
     {
       "slug": "three-leadership-mindsets-for-rocket-launchers",
@@ -318,11 +290,32 @@
       "jsonPath": "data/scraped/pages/does-your-brand-promise-matter.json"
     },
     {
+      "slug": "the-10-steps-to-acquire-top-talent",
+      "pathname": "/the-10-steps-to-acquire-top-talent/",
+      "title": "The 10 Steps to Acquire Top Talent - Howard M. Shore",
+      "localImagesDir": "/pages/the-10-steps-to-acquire-top-talent/images",
+      "jsonPath": "data/scraped/pages/the-10-steps-to-acquire-top-talent.json"
+    },
+    {
       "slug": "category--hcm",
       "pathname": "/category/hcm/",
       "title": "Human Capital Management Archives - Howard M. Shore",
       "localImagesDir": "/pages/category--hcm/images",
       "jsonPath": "data/scraped/pages/category--hcm.json"
+    },
+    {
+      "slug": "how-does-impatience-affect-leadership",
+      "pathname": "/how-does-impatience-affect-leadership/",
+      "title": "How Does Impatience Affect Leadership? - Howard M. Shore",
+      "localImagesDir": "/pages/how-does-impatience-affect-leadership/images",
+      "jsonPath": "data/scraped/pages/how-does-impatience-affect-leadership.json"
+    },
+    {
+      "slug": "are-you-sending-mixed-motivational-messages",
+      "pathname": "/are-you-sending-mixed-motivational-messages/",
+      "title": "Are You Sending Mixed Motivational Messages? - Howard M. Shore",
+      "localImagesDir": "/pages/are-you-sending-mixed-motivational-messages/images",
+      "jsonPath": "data/scraped/pages/are-you-sending-mixed-motivational-messages.json"
     },
     {
       "slug": "how-to-increase-accountability",
@@ -360,18 +353,18 @@
       "jsonPath": "data/scraped/pages/forward-motion-for-your-business-the-ooda-loop.json"
     },
     {
-      "slug": "category--accountability--page--2",
-      "pathname": "/category/accountability/page/2/",
-      "title": "Accountability Archives - Page 2 of 2 - Howard M. Shore",
-      "localImagesDir": "/pages/category--accountability--page--2/images",
-      "jsonPath": "data/scraped/pages/category--accountability--page--2.json"
-    },
-    {
       "slug": "category--leadership--page--2",
       "pathname": "/category/leadership/page/2/",
       "title": "Leadership Development Archives - Page 2 of 2 - Howard M. Shore",
       "localImagesDir": "/pages/category--leadership--page--2/images",
       "jsonPath": "data/scraped/pages/category--leadership--page--2.json"
+    },
+    {
+      "slug": "category--accountability--page--2",
+      "pathname": "/category/accountability/page/2/",
+      "title": "Accountability Archives - Page 2 of 2 - Howard M. Shore",
+      "localImagesDir": "/pages/category--accountability--page--2/images",
+      "jsonPath": "data/scraped/pages/category--accountability--page--2.json"
     }
   ],
   "errors": []

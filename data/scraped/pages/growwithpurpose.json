@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/growwithpurpose/",
   "pathname": "/growwithpurpose/",
   "pageSlug": "growwithpurpose",
-  "crawledAt": "2026-12-09T04:59:56.669Z",
+  "crawledAt": "2026-12-25T09:12:24.930Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Grow with Purpose: A Better Alternative to Grow or Die - Howard M. Shore",
@@ -313,18 +313,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=986",
-      "localPath": "/assets/shared/5d737360-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=984",
+      "localPath": "/assets/shared/2275211b-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=721",
-      "localPath": "/assets/shared/7e5c825c-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=575",
+      "localPath": "/assets/shared/8b458885-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=98",
-      "localPath": "/assets/shared/d4126cde-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=412",
+      "localPath": "/assets/shared/4991e758-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

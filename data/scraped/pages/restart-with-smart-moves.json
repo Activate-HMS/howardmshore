@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/restart-with-smart-moves/",
   "pathname": "/restart-with-smart-moves/",
   "pageSlug": "restart-with-smart-moves",
-  "crawledAt": "2026-12-09T04:59:51.772Z",
+  "crawledAt": "2026-12-25T09:12:21.471Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Restart with Smart Moves - Howard M. Shore",
@@ -314,18 +314,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=388",
-      "localPath": "/assets/shared/44285a70-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=173",
+      "localPath": "/assets/shared/6e6d833f-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=868",
-      "localPath": "/assets/shared/b153639a-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=898",
+      "localPath": "/assets/shared/dfb5956d-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=369",
-      "localPath": "/assets/shared/d33d2ce7-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=333",
+      "localPath": "/assets/shared/0db46cf0-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

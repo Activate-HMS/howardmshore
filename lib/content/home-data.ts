@@ -2,6 +2,20 @@ import { getPageBySlug, blocksAfterHeading } from "@/lib/content/load-page";
 import { getHomeImageMap } from "@/lib/content/assets";
 import { getKeynoteTopics } from "@/lib/content/speaking-topics";
 
+/** No longer on the live homepage, which now features Don't Be a Hero; kept for the books carousel. */
+const LAUNCHPAD_COPY = {
+  intro:
+    "The Leader Launchpad helps you develop a strategy that breaks down the barriers which slow your business growth. Howard provides the roadmap to navigate the five critical areas affecting the operations of each and every corporate organization to set you and your company up for short-term and long-term success.",
+  bullets: [
+    "Identify leadership mindsets essential to going from ‘good to great’",
+    "Master employee engagement",
+    "Drive more cash flow and higher profitability",
+    "Align your team’s priorities for superior impact",
+    "Ensure ‘right people, right seats, doing the right things’",
+    "Build a culture of accountability and sustainable success",
+  ],
+};
+
 export function getHomeSections() {
   const page = getPageBySlug("index");
   if (!page) throw new Error("Run npm run content:sync — index page missing");
@@ -9,7 +23,8 @@ export function getHomeSections() {
   const images = getHomeImageMap(page);
   const meetBlocks = blocksAfterHeading(page.contentBlocks, "Meet Howard");
   const highlightsBlocks = blocksAfterHeading(page.contentBlocks, "Professional Highlights");
-  const launchpadBlocks = blocksAfterHeading(page.contentBlocks, "The Leader Launchpad");
+  const heroBookBlocks = blocksAfterHeading(page.contentBlocks, "Don't Be A Hero");
+  const heroBookParagraphs = heroBookBlocks.filter((b) => b.tag === "p").map((b) => b.text);
   const trilogyBlocks = blocksAfterHeading(
     page.contentBlocks,
     "The Leadership Trilogy: Problem. Method. Obstruction.",
@@ -70,8 +85,13 @@ export function getHomeSections() {
       '"My passion is helping you find more growth and freedom in your business!"',
     meetParagraphs: meetBlocks.filter((b) => b.tag === "p").map((b) => b.text),
     highlightParagraphs: highlightsBlocks.filter((b) => b.tag === "p").map((b) => b.text),
-    launchpadBullets: launchpadBlocks.filter((b) => b.tag === "li").map((b) => b.text),
-    launchpadIntro: launchpadBlocks.find((b) => b.tag === "p")?.text ?? "",
+    launchpad: LAUNCHPAD_COPY,
+    // Scraped order: subtitle, intro, "Packed with…", bullets, closing line
+    dontBeAHero: {
+      subtitle: heroBookParagraphs[0] ?? "",
+      intro: heroBookParagraphs[1] ?? "",
+      bullets: heroBookBlocks.filter((b) => b.tag === "li").map((b) => b.text),
+    },
     trilogyParagraphs: trilogyBlocks.filter((b) => b.tag === "p").map((b) => b.text),
     selfCheckCopy: selfCheckBlocks.find((b) => b.tag === "p")?.text ?? "",
     credentials: blocksAfterHeading(page.contentBlocks, "Credentials")

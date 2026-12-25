@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/of-course-you-can-do-better/",
   "pathname": "/of-course-you-can-do-better/",
   "pageSlug": "of-course-you-can-do-better",
-  "crawledAt": "2026-12-09T04:59:55.958Z",
+  "crawledAt": "2026-12-25T09:12:24.421Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Of Course You Can Do Better - Howard M. Shore",
@@ -305,18 +305,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=282",
-      "localPath": "/assets/shared/970215c1-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=95",
+      "localPath": "/assets/shared/2c0ac736-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=145",
-      "localPath": "/assets/shared/d9126b56-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=451",
+      "localPath": "/assets/shared/10726fa1-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=12",
-      "localPath": "/assets/shared/845b3439-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=780",
+      "localPath": "/assets/shared/3891f11e-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

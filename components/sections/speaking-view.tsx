@@ -5,7 +5,7 @@ import { getSpeakingTopics } from "@/lib/content/speaking-topics";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
 import { PastSpeakingAppearances } from "@/components/sections/past-speaking-appearances";
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
-import externalLinks from "@/content/site/external-links.json";
+import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
 type SpeakingViewProps = {
   override: {
     organizationsSection: { title: string; placeholder: string };
@@ -46,12 +46,13 @@ export function SpeakingView({ override }: SpeakingViewProps) {
             Howard leaves his audience with a plan of action so they can see the potential of their organization before
             they even leave the room.
           </p>
-          <a
-            href={externalLinks.booking}
-            className="mt-8 inline-flex h-10 w-fit items-center rounded-full bg-accent px-8 text-xs font-bold tracking-wide text-white uppercase"
+          <BookHowardTrigger
+            variant="accent-pill"
+            className="mt-8 w-fit"
+            inquiryType="Speaking engagement"
           >
             Book Howard
-          </a>
+          </BookHowardTrigger>
         </div>
       </section>
 

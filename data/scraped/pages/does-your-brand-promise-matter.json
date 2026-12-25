@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/does-your-brand-promise-matter/",
   "pathname": "/does-your-brand-promise-matter/",
   "pageSlug": "does-your-brand-promise-matter",
-  "crawledAt": "2026-12-09T04:59:57.373Z",
+  "crawledAt": "2026-12-25T09:12:25.419Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Does Your Brand Promise Matter? - Howard M. Shore",
@@ -383,18 +383,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=81",
-      "localPath": "/assets/shared/7d58d5c3-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=865",
+      "localPath": "/assets/shared/e60370b7-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=523",
-      "localPath": "/assets/shared/bb919f9c-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=11",
+      "localPath": "/assets/shared/c08e6a36-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=848",
-      "localPath": "/assets/shared/4f0fa88d-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=437",
+      "localPath": "/assets/shared/5d824197-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -21,7 +21,7 @@ export function HomeHero({ headline, heroPhoto, signature }: HomeHeroProps) {
           src={heroPhoto}
           alt="Howard M. Shore speaking with microphone"
           fill
-          className="object-cover object-[50%_6%] max-md:object-[52%_10%] sm:object-[78%_10%] lg:object-[82%_6%] xl:object-[85%_4%]"
+          className="object-cover object-[50%_6%] max-md:object-[78%_10%] sm:object-[78%_10%] lg:object-[82%_6%] xl:object-[85%_4%]"
           priority
           sizes="(max-width: 1024px) 85vw, 58vw"
         />

@@ -4,24 +4,20 @@ import Link from "next/link";
 import { useState } from "react";
 import { MatchboxCarousel, type MatchboxItem } from "@/components/ui/matchbox-carousel";
 import { Button } from "@/components/ui/button";
-import externalLinks from "@/content/site/external-links.json";
 
-type Props = {
+export type ShowcaseBook = MatchboxItem & {
   intro: string;
   bullets: string[];
-  items: MatchboxItem[];
+  cta: { label: string; href: string; external?: boolean };
 };
 
-const BOOK_CTAS: Record<number, { label: string; href: string; external?: boolean }> = {
-  0: { label: "Order Now", href: externalLinks.leaderLaunchpadAmazon, external: true },
-  1: { label: "Order Now", href: "/book/your-business-is-a-leaky-bucket/" },
-  2: { label: "Keep me updated", href: externalLinks.dontBeAHeroNotify, external: true },
+type Props = {
+  items: ShowcaseBook[];
 };
 
-export function HomeBooksShowcase({ intro, bullets, items }: Props) {
+export function HomeBooksShowcase({ items }: Props) {
   const [index, setIndex] = useState(0);
-  const cta = BOOK_CTAS[index] ?? BOOK_CTAS[0];
-  const active = items[index];
+  const active = items[index] ?? items[0];
 
   return (
     <section className="border-y border-border bg-[#f7f8f9]">
@@ -29,14 +25,14 @@ export function HomeBooksShowcase({ intro, bullets, items }: Props) {
         <div className="lg:col-span-4 xl:col-span-4">
           <p className="text-xs font-bold tracking-[0.2em] text-accent uppercase">Howard&apos;s Books</p>
           <h2 className="mt-2 text-3xl font-serif text-primary md:text-4xl">
-            {active?.title ?? "The Leader Launchpad"}
+            {active.title}
           </h2>
-          {active?.detail && (
+          {active.detail && (
             <p className="mt-2 text-sm font-medium text-muted-foreground">{active.detail}</p>
           )}
-          <p className="mt-5 text-[15px] leading-7 text-[#243038]">{intro}</p>
+          <p className="mt-5 text-[15px] leading-7 text-[#243038]">{active.intro}</p>
           <ul className="mt-5 space-y-2 text-sm leading-6 text-[#243038]">
-            {bullets.slice(0, 5).map((b) => (
+            {active.bullets.map((b) => (
               <li key={b.slice(0, 40)} className="flex gap-2">
                 <span className="text-accent" aria-hidden>
                   •
@@ -45,7 +41,7 @@ export function HomeBooksShowcase({ intro, bullets, items }: Props) {
               </li>
             ))}
           </ul>
-          <MotionSafeCta cta={cta} />
+          <MotionSafeCta cta={active.cta} />
           <p className="mt-4 text-xs text-muted-foreground">
             Slide or use arrows to explore the Leadership Trilogy — covers open in the tray.
           </p>

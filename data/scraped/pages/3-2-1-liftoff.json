@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/3-2-1-liftoff/",
   "pathname": "/3-2-1-liftoff/",
   "pageSlug": "3-2-1-liftoff",
-  "crawledAt": "2026-12-09T04:59:49.625Z",
+  "crawledAt": "2026-12-25T09:12:19.982Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "3-2-1—Liftoff! - Howard M. Shore",
@@ -306,18 +306,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=666",
-      "localPath": "/assets/shared/2b5a8703-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=321",
+      "localPath": "/assets/shared/6e5b4c9c-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=839",
-      "localPath": "/assets/shared/694db3ba-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=183",
+      "localPath": "/assets/shared/2e56aa6a-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=342",
-      "localPath": "/assets/shared/884785f0-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=944",
+      "localPath": "/assets/shared/50cc3da5-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

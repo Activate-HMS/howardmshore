@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/how-to-get-a-strong-start-when-resuming-after-a-hiccup/",
   "pathname": "/how-to-get-a-strong-start-when-resuming-after-a-hiccup/",
   "pageSlug": "how-to-get-a-strong-start-when-resuming-after-a-hiccup",
-  "crawledAt": "2026-12-09T04:59:51.071Z",
+  "crawledAt": "2026-12-25T09:12:20.976Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "How to Get a Strong Start When Resuming After a Hiccup - Howard M. Shore",
@@ -356,18 +356,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=173",
-      "localPath": "/assets/shared/6e6d833f-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=674",
+      "localPath": "/assets/shared/b4f52c90-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=716",
-      "localPath": "/assets/shared/f2e60d46-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=85",
+      "localPath": "/assets/shared/4c82dd2b-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=345",
-      "localPath": "/assets/shared/9eba673c-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=693",
+      "localPath": "/assets/shared/1774f1db-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

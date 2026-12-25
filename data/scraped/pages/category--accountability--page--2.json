@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/category/accountability/page/2/",
   "pathname": "/category/accountability/page/2/",
   "pageSlug": "category--accountability--page--2",
-  "crawledAt": "2026-12-09T05:00:02.416Z",
+  "crawledAt": "2026-12-25T09:12:30.788Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Accountability Archives - Page 2 of 2 - Howard M. Shore",
@@ -300,28 +300,28 @@
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/increase-business-success-by-identifying-growth-accelerators/",
-      "text": "Increase Business Success by Identifying Growth Accelerators",
+      "href": "https://howardmshore.com/greatness-activator-self-check/",
+      "text": "Hero Leader or Greatness Activator™? Take the Self-Check and Find Out",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/what-type-of-ceo-are-you/",
-      "text": "What Type of CEO Are You?",
+      "href": "https://howardmshore.com/coaching-high-performers/",
+      "text": "Coaching High Performers: Don’t Judge Them on the Last Game",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/three-leadership-mindsets-for-rocket-launchers/",
-      "text": "Three Leadership Mindsets for Rocket Launchers",
+      "href": "https://howardmshore.com/when-control-replaces-trust/",
+      "text": "When Control Replaces Trust, Your Best People Leave",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/is-your-business-taking-you-on-the-ride-of-your-life/",
-      "text": "Is Your Business Taking You on the Ride of Your Life?",
+      "href": "https://howardmshore.com/leader-as-coach/",
+      "text": "The Leader as Coach: How Everyday Problems Grow Your People",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/3-2-1-liftoff/",
-      "text": "3-2-1—Liftoff!",
+      "href": "https://howardmshore.com/how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero/",
+      "text": "How to Stop Being the Bottleneck: Lessons From a Recovering Hero",
       "internal": true
     },
     {
@@ -478,18 +478,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=368",
-      "localPath": "/assets/shared/f8dbba9c-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=862",
+      "localPath": "/assets/shared/edeb5abd-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=439",
-      "localPath": "/assets/shared/11f16b00-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=447",
+      "localPath": "/assets/shared/e43b8142-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=828",
-      "localPath": "/assets/shared/11b0c02e-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=259",
+      "localPath": "/assets/shared/361d513f-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

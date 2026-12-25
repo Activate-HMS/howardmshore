@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/books/",
   "pathname": "/books/",
   "pageSlug": "books",
-  "crawledAt": "2026-12-09T04:57:22.623Z",
+  "crawledAt": "2026-12-25T09:12:08.432Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "Books - Howard M. Shore",
@@ -27,6 +27,10 @@
     {
       "level": 2,
       "text": "Howard’s Books"
+    },
+    {
+      "level": 4,
+      "text": "Don’t Be A Hero"
     },
     {
       "level": 4,
@@ -144,17 +148,17 @@
       "internal": false
     },
     {
-      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
+      "href": "https://howardmshore.com/book/dont-be-a-hero/",
       "text": "Read Reviews",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
+      "href": "https://howardmshore.com/book/dont-be-a-hero/",
       "text": "Get Free Chapter",
       "internal": true
     },
     {
-      "href": "https://howardmshore.com/book/the-leader-launchpad/",
+      "href": "https://howardmshore.com/book/your-business-is-a-leaky-bucket/",
       "text": "Read Reviews",
       "internal": true
     },
@@ -162,6 +166,16 @@
       "href": "https://geni.us/Leaderlaunchpad",
       "text": "Order Now",
       "internal": false
+    },
+    {
+      "href": "https://howardmshore.com/book/the-leader-launchpad/",
+      "text": "Read Reviews",
+      "internal": true
+    },
+    {
+      "href": "https://howardmshore.com/book/the-leader-launchpad/",
+      "text": "Get Free Chapter",
+      "internal": true
     },
     {
       "href": "https://howardmshore.com/blog/strategy/",
@@ -237,6 +251,11 @@
     },
     {
       "kind": "image",
+      "originalUrl": "https://howardmshore.com/wp-content/uploads/2026/12/Dont-Be-A-Hero-2x.png",
+      "localPath": "/assets/shared/fc498303-Dont-Be-A-Hero-2x.png"
+    },
+    {
+      "kind": "image",
       "originalUrl": "https://howardmshore.com/wp-content/uploads/2020/03/book1.png",
       "localPath": "/assets/shared/f267abd5-book1.png"
     },
@@ -292,18 +311,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=168",
-      "localPath": "/assets/shared/0cdd47fe-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=79",
+      "localPath": "/assets/shared/d31ec71a-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=385",
-      "localPath": "/assets/shared/c284e967-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=750",
+      "localPath": "/assets/shared/388aecef-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=978",
-      "localPath": "/assets/shared/03ccb61e-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=115",
+      "localPath": "/assets/shared/14346b4c-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

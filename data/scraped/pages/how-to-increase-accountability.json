@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/how-to-increase-accountability/",
   "pathname": "/how-to-increase-accountability/",
   "pageSlug": "how-to-increase-accountability",
-  "crawledAt": "2026-12-09T04:59:58.802Z",
+  "crawledAt": "2026-12-25T09:12:27.850Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "How to Increase Accountability - Howard M. Shore",
@@ -297,18 +297,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=548",
-      "localPath": "/assets/shared/5f7a271a-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=242",
+      "localPath": "/assets/shared/dd1736d3-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=428",
-      "localPath": "/assets/shared/68d07662-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=302",
+      "localPath": "/assets/shared/eb9cf056-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=792",
-      "localPath": "/assets/shared/481db125-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=622",
+      "localPath": "/assets/shared/4f1a9415-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

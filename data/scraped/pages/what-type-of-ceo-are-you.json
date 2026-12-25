@@ -2,7 +2,7 @@
   "url": "https://howardmshore.com/what-type-of-ceo-are-you/",
   "pathname": "/what-type-of-ceo-are-you/",
   "pageSlug": "what-type-of-ceo-are-you",
-  "crawledAt": "2026-12-09T04:59:48.935Z",
+  "crawledAt": "2026-12-25T09:12:19.323Z",
   "statusCode": 200,
   "contentType": "text/html; charset=UTF-8",
   "title": "What Type of CEO Are You? - Howard M. Shore",
@@ -323,7 +323,7 @@
     {
       "kind": "image",
       "originalUrl": "https://howardmshore.com/wp-content/uploads/2021/03/Depositphotos_179980568_s-2019.jpg",
-      "localPath": "/pages/what-type-of-ceo-are-you/images/a3e84b3d-Depositphotos_179980568_s-2019.jpg"
+      "localPath": "/assets/shared/a3e84b3d-Depositphotos_179980568_s-2019.jpg"
     },
     {
       "kind": "image",
@@ -367,18 +367,18 @@
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=837",
-      "localPath": "/assets/shared/a65b69e7-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap&ver=842",
+      "localPath": "/assets/shared/fd536953-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=377",
-      "localPath": "/assets/shared/9549f905-css.bin"
+      "originalUrl": "https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700,800&display=swap&ver=687",
+      "localPath": "/assets/shared/8c74e4c0-css.bin"
     },
     {
       "kind": "stylesheet",
-      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=574",
-      "localPath": "/assets/shared/9baa0b78-font-awesome.min.css"
+      "originalUrl": "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=848",
+      "localPath": "/assets/shared/4f0fa88d-font-awesome.min.css"
     },
     {
       "kind": "stylesheet",

@@ -5,18 +5,13 @@ import { getPageBySlug } from "@/lib/content/load-page";
 import { findAsset, organizationLogos } from "@/lib/content/assets";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
+import { LEAKY_BOOK } from "@/lib/content/book-copy";
 import externalLinks from "@/content/site/external-links.json";
 
 const STORES = [
   "/assets/shared/b219943b-store1.svg",
   "/assets/shared/c9bc04b9-store3.svg",
   "/assets/shared/4a0dda24-store5.svg",
-];
-
-const LEAKY_BULLETS = [
-  "The 15 most common issues in the areas of people, strategy, and execution that drain energy, direction and profitability from every business",
-  "How to effect change and ignite growth in the leadership team in order to achieve an organization's full potential",
-  "How to give clear and purposeful direction, develop a stronger, invigorated leadership team, maximize your growth and revenue, and reduce workplace drama.",
 ];
 
 const LAUNCHPAD_BULLETS = [
@@ -28,11 +23,11 @@ const LAUNCHPAD_BULLETS = [
   "Build a culture of accountability",
 ];
 
-const DONT_BE_A_HERO = {
-  title: "Don't Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance",
-  description: "The next evolution of leadership — become a Greatness Activator.",
-  date: "February 23, 2027",
-};
+const DONT_BE_A_HERO_BULLETS = [
+  "Why the habits that built your success (solving, deciding, rescuing) eventually become the ceiling on your company's growth",
+  "How to go from Hero Leader to Greatness Activator through trust, clarity, conversations, coaching and culture",
+  "How to build a team that thinks, decides and performs at a higher level without waiting on you",
+];
 
 function Stars() {
   return (
@@ -49,6 +44,7 @@ export function BooksView() {
   const hero = page ? findAsset(page, "IMAGE-019") : undefined;
   const leakyCover = page ? findAsset(page, "book1.png") : undefined;
   const launchpadCover = page ? findAsset(page, "Leader_Launchpad-1") : undefined;
+  const heroBookCover = page ? findAsset(page, "Dont-Be-A-Hero-2x") : undefined;
   const booksBg = page?.assets.find((a) => a.originalUrl.includes("transparent-bg"))?.localPath;
   const orgLogos = page
     ? [...organizationLogos(page), findAsset(page, "12-Mavens")].filter((s): s is string => Boolean(s))
@@ -102,8 +98,8 @@ export function BooksView() {
               cover={leakyCover}
               href="/book/your-business-is-a-leaky-bucket/"
               lead="Inside you'll learn:"
-              bullets={LEAKY_BULLETS}
-              extra="Using the metaphor of a “Leaky Bucket,” Howard M. Shore addresses the 15 most common issues in people, strategy, and execution — and how to ignite growth in your leadership team."
+              bullets={LEAKY_BOOK.bullets}
+              extra={LEAKY_BOOK.intro}
             />
             <BookBlock
               title="The Leader Launchpad"
@@ -114,17 +110,18 @@ export function BooksView() {
               extra="Sooner or later, all business owners find themselves working too much “in” the business rather than “on” the business. The Leader Launchpad gives leaders strategies to break through invisible barriers."
             />
           </div>
-          <article className="mx-auto mt-8 max-w-2xl border border-primary bg-white/95 p-6 text-center">
-            <h3 className="text-xl font-bold text-primary">{DONT_BE_A_HERO.title}</h3>
-            <p className="mt-2 text-sm font-semibold text-accent">Arrives {DONT_BE_A_HERO.date}</p>
-            <p className="mt-3 text-sm text-muted-foreground">{DONT_BE_A_HERO.description}</p>
-            <a
-              href={externalLinks.dontBeAHeroNotify}
-              className="mt-5 inline-flex h-10 items-center rounded-full bg-accent px-6 text-xs font-bold tracking-wide text-white uppercase"
-            >
-              Keep me updated
-            </a>
-          </article>
+          <div className="mx-auto mt-6 max-w-3xl">
+            <BookBlock
+              title="Don't Be a Hero"
+              edition="Arrives February 23, 2027"
+              cover={heroBookCover}
+              href="/book/dont-be-a-hero/"
+              lead="Inside you'll learn:"
+              bullets={DONT_BE_A_HERO_BULLETS}
+              extra="Don't Be a Hero shows how the habits that made you successful can quietly limit everyone around you."
+              preorderHref={externalLinks.dontBeAHeroPreorder}
+            />
+          </div>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-8">
             {STORES.map((src) => (
               <Image key={src} src={src} alt="" width={140} height={40} className="h-8 w-auto object-contain" />
@@ -146,6 +143,7 @@ function BookBlock({
   lead,
   bullets,
   extra,
+  preorderHref,
 }: {
   title: string;
   edition?: string;
@@ -154,6 +152,8 @@ function BookBlock({
   lead: string;
   bullets: string[];
   extra: string;
+  /** Set for forthcoming books: shows a pre-order button and hides the ratings. */
+  preorderHref?: string;
 }) {
   return (
     <article className="border border-primary bg-white/90 p-6">
@@ -171,12 +171,16 @@ function BookBlock({
           )}
           <div className="mt-3 space-y-1 text-center sm:text-left">
             {edition && <p className="text-xs font-semibold tracking-wide uppercase">{edition}</p>}
-            <div className="flex justify-center sm:justify-start">
-              <Stars />
-            </div>
-            <Link href={`${href}#readreview`} className="text-sm font-semibold text-accent underline">
-              Read Reviews
-            </Link>
+            {!preorderHref && (
+              <>
+                <div className="flex justify-center sm:justify-start">
+                  <Stars />
+                </div>
+                <Link href={`${href}#readreview`} className="text-sm font-semibold text-accent underline">
+                  Read Reviews
+                </Link>
+              </>
+            )}
           </div>
         </div>
         <div>
@@ -193,6 +197,18 @@ function BookBlock({
           <Link href={href} className="mt-3 inline-block text-sm font-bold text-primary underline">
             View book →
           </Link>
+          {preorderHref && (
+            <div className="mt-4">
+              <a
+                href={preorderHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-10 items-center rounded-full bg-accent px-6 text-xs font-bold tracking-wide text-white uppercase"
+              >
+                Pre-Order Now
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </article>

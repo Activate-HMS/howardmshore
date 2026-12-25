@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans, Source_Serif_4 } from "next/font/google";
+import { BookHowardProvider } from "@/components/layout/book-howard-provider";
 import { SiteHeader } from "@/components/layout/site-header";
 import navigation from "@/content/site/navigation.json";
 import { SiteFooter } from "@/components/layout/site-footer";
@@ -33,11 +34,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className={`${dmSans.variable} ${sourceSerif.variable} min-h-screen flex flex-col`}>
         <PersonSchema />
-        <SiteHeader links={navigation.links} />
-        <LinkedInFab />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
-        <SelfCheckPromoDialog />
+        <BookHowardProvider>
+          <SiteHeader links={navigation.links} />
+          <LinkedInFab />
+          <main className="flex-1">{children}</main>
+          <SiteFooter />
+          <SelfCheckPromoDialog />
+        </BookHowardProvider>
       </body>
     </html>
   );
