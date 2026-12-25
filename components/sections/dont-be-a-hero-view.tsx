@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { DONT_BE_A_HERO_BOOK } from "@/lib/content/book-copy";
 import externalLinks from "@/content/site/external-links.json";
 import type { PageDocument } from "@/lib/content/types";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
@@ -25,9 +26,17 @@ export function DontBeAHeroView({ page }: { page: PageDocument }) {
             <p className="text-xs font-bold tracking-[0.2em] text-accent uppercase">Arrives February 23, 2027</p>
             <h1 className="mt-3 text-4xl font-bold text-[#c7e6e1]! md:text-5xl">Don&apos;t Be a Hero</h1>
             <p className="mt-3 text-lg font-medium text-white/95">
-              How Leaders Step Back and Unlock Extraordinary Performance
+              {DONT_BE_A_HERO_BOOK.subtitle}
             </p>
+            <p className="mt-5 text-[15px] leading-7 text-white/90">{DONT_BE_A_HERO_BOOK.intro}</p>
             {page.description && <p className="mt-5 text-[15px] leading-7 text-white/90">{page.description}</p>}
+            <ul className="mt-5 flex flex-wrap gap-2 text-sm font-semibold text-[#c7e6e1]">
+              {DONT_BE_A_HERO_BOOK.promises.map((p) => (
+                <li key={p} className="rounded-full border border-white/25 px-4 py-1.5">
+                  {p}
+                </li>
+              ))}
+            </ul>
             <h2 className="mt-7 text-base font-bold text-white!">{lead}</h2>
             <ul className="mt-3 space-y-3 text-[15px] leading-7 text-white/90">
               {bullets.map((b) => (

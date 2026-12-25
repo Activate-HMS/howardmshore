@@ -45,12 +45,14 @@ export function TestimonialCarousel({
   const count = testimonials.length;
   const index = Math.min(active, count - 1);
   const snug = fit === "snug";
+  // Longer quotes stay up longer: roughly 18 characters per second.
+  const seconds = Math.max(interval, (testimonials[index]?.quote.length ?? 0) / 18);
 
   useEffect(() => {
     if (!autoplay || paused || count < 2) return;
-    const id = window.setTimeout(() => setActive((i) => (i + 1) % count), interval * 1000);
+    const id = window.setTimeout(() => setActive((i) => (i + 1) % count), seconds * 1000);
     return () => window.clearTimeout(id);
-  }, [autoplay, paused, interval, count, active]);
+  }, [autoplay, paused, seconds, count, active]);
 
   const step = (by: number) => setActive((i) => (Math.min(i, count - 1) + by + count) % count);
 
@@ -156,7 +158,12 @@ export function TestimonialCarousel({
                   snug ? "self-start" : "justify-end",
                 )}
               >
-                <blockquote className="max-w-none text-pretty text-xl leading-relaxed font-serif sm:text-2xl">
+                <blockquote
+                  className={cn(
+                    "max-w-none text-pretty leading-relaxed font-serif",
+                    t.quote.length > 320 ? "text-base sm:text-lg" : "text-xl sm:text-2xl",
+                  )}
+                >
                   {t.quote}
                 </blockquote>
                 <figcaption className="flex items-center gap-3">

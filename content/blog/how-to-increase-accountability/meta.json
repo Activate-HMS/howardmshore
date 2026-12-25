@@ -4,8 +4,10 @@
   "excerpt": "This post is a bit long, but it addresses a topic I am frequently being asked to provide feedback on now that workforces have become remote: accountability.",
   "status": "published",
   "publishedAt": "2020-06-01",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2021-10-08",
+  "categories": [
+    "Accountability"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/6c3746b4-accountability.jpeg",
@@ -16,7 +18,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "How to Increase Accountability | Howard M. Shore",
+    "title": "How to Increase Accountability - Howard M. Shore",
     "description": "This post is a bit long, but it addresses a topic I am frequently being asked to provide feedback on now that workforces have become remote: accountability."
   }
 }

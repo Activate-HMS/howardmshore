@@ -4,8 +4,11 @@
   "excerpt": "When Dr. George Land published his seminal work on transformation theory in 1973, he set in motion a line of thinking that would completely transform American business. In its earliest stages, Land’s ",
   "status": "published",
   "publishedAt": "2020-09-08",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2020-09-08",
+  "categories": [
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/growwithpurpose/images/dd9a41c8-Depositphotos_63118063_l-2015.jpg",
@@ -16,7 +19,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Grow with Purpose: A Better Alternative to Grow or Die | Howard M. Shore",
+    "title": "Grow with Purpose: A Better Alternative to Grow or Die - Howard M. Shore",
     "description": "When Dr. George Land published his seminal work on transformation theory in 1973, he set in motion a line of thinking that would completely transform"
   }
 }

@@ -4,8 +4,12 @@
   "excerpt": "Do you feel like an astronaut right now—on the ride of your business life? Unlike so many this past year, your business is soaring to new heights. The question now is—how do you keep it soaring?",
   "status": "published",
   "publishedAt": "2020-11-16",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2021-03-03",
+  "categories": [
+    "All Blogs",
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/is-your-business-taking-you-on-the-ride-of-your-life/images/4408d0fb-Depositphotos_11882186_l-2015-300x200.jpg",
@@ -16,7 +20,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Is Your Business Taking You on the Ride of Your Life? | Howard M. Shore",
+    "title": "Is Your Business Taking You on the Ride of Your Life? - Howard M. Shore",
     "description": "Do you feel like an astronaut right now—on the ride of your business life? Unlike so many this past year, your business is soaring to new heights. The question now is—how do you keep it soaring?"
   }
 }

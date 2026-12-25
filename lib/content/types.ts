@@ -57,4 +57,8 @@ export type BlogPostMeta = {
   author: { name: string; title: string };
   seo: SeoMeta;
   relatedSlugs?: string[];
+  /** Written or edited in the admin area, so its own SEO fields are used. */
+  managed?: boolean;
+  /** Has been public before, so republishing keeps the original date. */
+  everPublished?: boolean;
 };

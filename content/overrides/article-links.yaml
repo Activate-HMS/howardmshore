@@ -1,7 +1,7 @@
 # Inline links for blog articles, restored during `npm run content:sync`
 # (the scrape keeps article text but drops its links).
 # Keyed by post slug. The first occurrence of `text` in the article becomes a link.
-hero-leader-or-greatness-activator:
+greatness-activator-self-check:
   - { text: "Don’t Be a Hero", href: "/book/dont-be-a-hero/" }
   - { text: "take the Greatness Activator™ Self-Check here", href: "/greatness-activator-self-check/" }
   - { text: "pre-order your copy here", href: "https://a.co/d/08TM08CX" }

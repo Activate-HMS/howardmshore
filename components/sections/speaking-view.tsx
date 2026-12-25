@@ -40,7 +40,8 @@ export function SpeakingView({ override }: SpeakingViewProps) {
             Howard M. Shore speaks to CEOs, leadership teams, and industry audiences about why growing companies get
             stuck, and what leaders must change to break through. The author of{" "}
             <em>The Leader Launchpad</em>, a USA Today and Wall Street Journal bestseller, and{" "}
-            <em>Your Business Is a Leaky Bucket</em>, Howard brings practical tools audiences can use the next morning.
+            <em>Your Business Is a Leaky Bucket</em>, Howard brings practical tools audiences can use the next
+            morning, delivered with the straight talk of someone who has built and run a business himself.
           </p>
           <p className="mt-4 text-[15px] leading-7 text-white/95">
             Howard leaves his audience with a plan of action so they can see the potential of their organization before

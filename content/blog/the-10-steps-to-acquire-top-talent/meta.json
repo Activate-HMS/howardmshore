@@ -4,8 +4,10 @@
   "excerpt": "There are three challenges I consistently see plaguing employers during the hiring process:",
   "status": "published",
   "publishedAt": "2020-06-22",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2020-09-02",
+  "categories": [
+    "Human Capital Management"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/4e237529-rsz_business_career_and_placement_concept_image_from_b_h7jtrlu.jpg",
@@ -16,7 +18,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "The 10 Steps to Acquire Top Talent | Howard M. Shore",
+    "title": "The 10 Steps to Acquire Top Talent - Howard M. Shore",
     "description": "Stop making hiring harder than it needs to be. Here's an easy-to-follow, ten-step guide."
   }
 }

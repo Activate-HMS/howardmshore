@@ -4,8 +4,10 @@
   "excerpt": "Not long ago, an executive I coach told me about a tense situation two of his leaders had brought him. A colleague was close to burning out and had blown up at work, and they wanted to know how to han",
   "status": "published",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2026-12-15",
+  "categories": [
+    "Create the Conditions for Greatness"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/a3e84b3d-Depositphotos_179980568_s-2019.jpg",
@@ -16,7 +18,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Leader as Coach: Turn Everyday Problems Into Growth | Howard M. Shore",
+    "title": "Leader as Coach: Turn Everyday Problems Into Growth - Howard M. Shore",
     "description": "A leader as coach treats every problem someone brings as a chance to grow them. Answers rarely stick, four steps to coach instead of answer."
   }
 }

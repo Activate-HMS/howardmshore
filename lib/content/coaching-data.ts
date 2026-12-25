@@ -58,10 +58,10 @@ const READ_POSTS = [
 const VIDEOS = ["Yl0wT-ci9NY", "5g9bgssdpaE", "Z42bMMsXxtc"] as const;
 
 const PDF_50_WAYS =
-  "https://howardmshore.com/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf";
+  "/wp-content/uploads/2026/09/50-Ways-To-Improve-Cash_Brochure_HMS_print-v2026-3.pdf";
 
 const PODCAST =
-  "https://howardmshore.com/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3";
+  "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3";
 
 export function getCoachingPageData() {
   const page = getPageBySlug("coaching");
@@ -166,7 +166,7 @@ export function getCoachingPageData() {
       tagline: "Results matter – so much so that Howard guarantees them.",
       paragraphs: storyParagraphs,
     },
-    testimonials: home.testimonials.slice(0, 5),
+    testimonials: home.testimonials,
     ctaBackground: findAsset(page, "about-banner2") ?? "/assets/shared/3ef5fd81-about-banner2.jpg",
     coachingTiles: indexImages
       ? {

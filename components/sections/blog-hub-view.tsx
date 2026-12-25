@@ -49,7 +49,7 @@ export function BlogHubView({ pageSlug, activeCategoryHref }: Props) {
             )}
           </div>
           <div className="absolute top-1/2 left-4 z-10 max-w-md -translate-y-1/2 bg-primary px-6 py-8 text-white shadow-lg md:left-8 md:px-10 md:py-10 lg:left-12">
-            <h2 className="text-3xl font-normal text-white! md:text-4xl">Howard&apos;s Blog</h2>
+            <h1 className="text-3xl font-normal text-white! md:text-4xl">Howard&apos;s Blog</h1>
             <p className="mt-3 text-sm font-light leading-relaxed text-white/95 md:text-base">
               {subtitle}
             </p>

@@ -4,8 +4,11 @@
   "excerpt": "In my 30 years working with CEOs and executive teams, I’ve found five phases that a company is typically in. And while years like this one certainly seem to exacerbate some of the issues companies are",
   "status": "published",
   "publishedAt": "2020-10-12",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2020-10-13",
+  "categories": [
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/knowing-your-r-can-help-you-move-to-greater-stability-revenue-and-profits/images/b9762f27-Depositphotos_81503714_l-2015.jpg",
@@ -16,7 +19,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Knowing Your “R” Can Help You Move to Greater Stability, Revenue, and Profits | Howard M. Shore",
+    "title": "Knowing Your “R” Can Help You Move to Greater Stability, Revenue, and Profits - Howard M. Shore",
     "description": "In my 30 years working with CEOs and executive teams, I’ve found five phases that a company is typically in. And while years like this one certainly seem"
   }
 }

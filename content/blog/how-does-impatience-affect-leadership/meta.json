@@ -4,8 +4,10 @@
   "excerpt": "If you know yourself to be impatient, you may also have some other leadership traits that are holding you back as a leader and having severe consequences to your organization.",
   "status": "published",
   "publishedAt": "2020-06-15",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2020-06-23",
+  "categories": [
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/d02a7b55-rsz_young-businessman-is-pointing-to-a-mistake-in-a-pa-pgmxre8.jpg",
@@ -16,7 +18,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "How Does Impatience Affect Leadership? | Howard M. Shore",
+    "title": "How Does Impatience Affect Leadership? - Howard M. Shore",
     "description": "If you know yourself to be impatient, you may have some other leadership traits that are holding you back as a leader."
   }
 }

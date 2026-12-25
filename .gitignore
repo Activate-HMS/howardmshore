@@ -9,3 +9,4 @@ content/generated
 data/scraped/pages/wp-content--uploads--*.json
 *.log
 .DS_Store
+*.tsbuildinfo

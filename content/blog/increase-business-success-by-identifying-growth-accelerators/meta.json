@@ -4,8 +4,12 @@
   "excerpt": "Are you willing to do what it takes to launch your company to the next level? In my last blog, we placed your company in front of a mirror to determine if you had the leadership mindset to become a ro",
   "status": "published",
   "publishedAt": "2021-02-22",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2021-03-03",
+  "categories": [
+    "All Blogs",
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/increase-business-success-by-identifying-growth-accelerators/images/1fb4a301-Depositphotos_52469815_s-2019-300x200.jpg",
@@ -16,7 +20,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Increase Business Success by Identifying Growth Accelerators | Howard M. Shore",
+    "title": "Increase Business Success by Identifying Growth Accelerators - Howard M. Shore",
     "description": "Are you willing to do what it takes to launch your company to the next level? In my last blog, we placed your company in front of a mirror to determine if you had the leadership mindset to become a ro"
   }
 }

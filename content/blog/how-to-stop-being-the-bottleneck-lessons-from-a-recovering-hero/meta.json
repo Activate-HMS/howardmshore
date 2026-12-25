@@ -4,8 +4,11 @@
   "excerpt": "I bought my first company when I was 18 and sold it at 21 for five times what I paid. From the outside it looked like a success, and in many ways it was. Looking back, though, I made more than a few l",
   "status": "published",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2026-12-12",
+  "categories": [
+    "Confront the Leadership Reality",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/6e63151d-Depositphotos_85659644_l-2015.jpg",
@@ -16,7 +19,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "How to Stop Being the Bottleneck: Lessons From a Former Hero | Howard M. Shore",
+    "title": "How to Stop Being the Bottleneck: Lessons From a Former Hero - Howard M. Shore",
     "description": "You don’t stop being the bottleneck by working harder or delegating more. Here is what a leader who learned it the hard way changes in the moments that matter."
   }
 }

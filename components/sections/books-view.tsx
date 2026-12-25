@@ -5,7 +5,8 @@ import { getPageBySlug } from "@/lib/content/load-page";
 import { findAsset, organizationLogos } from "@/lib/content/assets";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
-import { LEAKY_BOOK } from "@/lib/content/book-copy";
+import { BOOK_PAGES } from "@/components/sections/book-detail-view";
+import { DONT_BE_A_HERO_BOOK, LEAKY_BOOK } from "@/lib/content/book-copy";
 import externalLinks from "@/content/site/external-links.json";
 
 const STORES = [
@@ -99,7 +100,7 @@ export function BooksView() {
               href="/book/your-business-is-a-leaky-bucket/"
               lead="Inside you'll learn:"
               bullets={LEAKY_BOOK.bullets}
-              extra={LEAKY_BOOK.intro}
+              extra={BOOK_PAGES["your-business-is-a-leaky-bucket"].about[0]}
             />
             <BookBlock
               title="The Leader Launchpad"
@@ -107,7 +108,7 @@ export function BooksView() {
               href="/book/the-leader-launchpad/"
               lead="Packed with practical information to:"
               bullets={LAUNCHPAD_BULLETS}
-              extra="Sooner or later, all business owners find themselves working too much “in” the business rather than “on” the business. The Leader Launchpad gives leaders strategies to break through invisible barriers."
+              extra={BOOK_PAGES["the-leader-launchpad"].about[0]}
             />
           </div>
           <div className="mx-auto mt-6 max-w-3xl">
@@ -118,7 +119,7 @@ export function BooksView() {
               href="/book/dont-be-a-hero/"
               lead="Inside you'll learn:"
               bullets={DONT_BE_A_HERO_BULLETS}
-              extra="Don't Be a Hero shows how the habits that made you successful can quietly limit everyone around you."
+              extra={`${DONT_BE_A_HERO_BOOK.subtitle}. ${DONT_BE_A_HERO_BOOK.intro}`}
               preorderHref={externalLinks.dontBeAHeroPreorder}
             />
           </div>

@@ -1,29 +1,26 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getAllPostMetas } from "@/lib/blog/get-posts";
-import { getPostDisplayDate, displayDateSortKey } from "@/lib/blog/post-display-date";
+import type { BlogPostMeta } from "@/lib/content/types";
+import { formatPostDate } from "@/lib/blog/post-display-date";
 
 function excerptTeaser(text: string, max = 160) {
   const clean = text.replace(/\s+/g, " ").trim();
   if (clean.length <= max) return clean;
-  return `${clean.slice(0, max).trim()}...`;
+  return `${clean.slice(0, max).replace(/\s+\S*$/, "")}...`;
 }
 
-export function BlogArchiveList() {
-  const posts = getAllPostMetas()
-    .map((meta) => ({
+/** Article cards, newest first. Lists every article unless `posts` is given. */
+export async function BlogArchiveList({ posts: given }: { posts?: BlogPostMeta[] }) {
+  const posts = (given ?? (await getAllPostMetas())).map((meta) => ({
       slug: meta.slug,
       href: `/${meta.slug}/`,
       title: meta.title,
-      excerpt: excerptTeaser(meta.excerpt),
+      excerpt: excerptTeaser((meta.managed && meta.excerpt) || meta.seo.description || meta.excerpt),
       coverImage: meta.featuredImage?.src,
       author: meta.author.name,
-      displayDate: getPostDisplayDate(meta.slug) ?? meta.publishedAt,
-    }))
-    .sort(
-      (a, b) =>
-        displayDateSortKey(b.slug, b.displayDate) - displayDateSortKey(a.slug, a.displayDate),
-    );
+      date: meta.publishedAt,
+    }));
 
   return (
     <section className="bg-white py-10 md:py-14">
@@ -58,7 +55,7 @@ export function BlogArchiveList() {
                 <span className="mx-1.5" aria-hidden>
                   ·
                 </span>
-                <time dateTime={post.displayDate}>{post.displayDate}</time>
+                <time dateTime={post.date}>{formatPostDate(post.date)}</time>
               </p>
               {post.excerpt && (
                 <p className="mt-3 text-sm leading-relaxed text-[#444]">{post.excerpt}</p>

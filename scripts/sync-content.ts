@@ -11,16 +11,11 @@ const ROUTES_OUT = path.join(ROOT, "content/generated/routes.json");
 
 const STATIC_SLUGS = new Set(["about", "coaching", "books", "speaking", "media", "blog"]);
 
-/**
- * Live-site pages whose URL is already used by a custom route here.
- * The self-check article shares its URL with our in-house quiz, so it gets its own slug.
- */
-const SLUG_OVERRIDES: Record<string, string> = {
-  "greatness-activator-self-check": "hero-leader-or-greatness-activator",
-};
-
 /** Matches the scraped article heading: "Title by Howard M. Shore, Date: Nov 17, 2026" */
 const BYLINE_RE = /^(.*?) by Howard M\. Shore, Date:\s*([A-Za-z]+ \d{1,2}, \d{4})/;
+
+/** Publish/update dates and categories recorded from the live site. */
+type ArticleDates = { published: string; modified: string; sections: string[] };
 
 type ArticleLink = { text: string; href: string };
 
@@ -140,15 +135,16 @@ function main() {
   };
   const replacements = loadGlobalReplacements();
   const articleLinks = loadArticleLinks();
+  const articleDates = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "content/site/article-dates.json"), "utf8"),
+  ) as Record<string, ArticleDates>;
 
   fs.mkdirSync(GENERATED_DIR, { recursive: true });
   fs.mkdirSync(path.dirname(ROUTES_OUT), { recursive: true });
 
   const routes: import("@/lib/content/types").RouteEntry[] = [];
 
-  for (const page of manifest.pages) {
-    const slugOverride = SLUG_OVERRIDES[page.slug];
-    const entry = slugOverride ? { ...page, slug: slugOverride, pathname: `/${slugOverride}/` } : page;
+  for (const entry of manifest.pages) {
     const routeType = classifyRoute(entry.pathname, entry.slug);
     if (routeType === "skip") continue;
 
@@ -209,29 +205,35 @@ function main() {
       const byline = contentBlocks[0]?.text.match(BYLINE_RE);
       const title = byline?.[1] ?? seoTitle;
       const featured = postFeaturedFromAssets(assets, entry.slug);
+      const dates = articleDates[postSlug];
+      const publishedAt =
+        (byline && toIsoDate(byline[2])) ??
+        dates?.published.split("T")[0] ??
+        (raw as { crawledAt?: string }).crawledAt?.split("T")[0] ??
+        "2021-01-01";
+      // The page template shows the title and date, so the scraped byline heading is not repeated in the body.
+      const body = byline ? contentBlocks.slice(1) : contentBlocks;
       const meta = {
         slug: postSlug,
         title,
         excerpt: excerptFromBlocks(contentBlocks),
         status: "published" as const,
-        publishedAt:
-          (byline && toIsoDate(byline[2])) ??
-          (raw as { crawledAt?: string }).crawledAt?.split("T")[0] ?? "2021-01-01",
-        updatedAt: new Date().toISOString().split("T")[0],
-        categories: [],
+        publishedAt,
+        updatedAt: dates?.modified.split("T")[0] ?? publishedAt,
+        categories: dates?.sections ?? [],
         tags: [],
         featuredImage: featured
           ? { src: featured.src, alt: `Illustration for ${title} — Howard M. Shore` }
           : undefined,
         author: { name: "Howard M. Shore", title: "Founder, CEO & President" },
         seo: {
-          title: `${seoTitle} | Howard M. Shore`,
+          title: `${seoTitle} - Howard M. Shore`,
           description: raw.description || excerptFromBlocks(contentBlocks),
         },
       };
 
       fs.writeFileSync(path.join(postDir, "meta.json"), JSON.stringify(meta, null, 2), "utf8");
-      fs.writeFileSync(path.join(postDir, "index.mdx"), blocksToMarkdown(withArticleLinks(postSlug, contentBlocks, articleLinks[postSlug] ?? [])), "utf8");
+      fs.writeFileSync(path.join(postDir, "index.mdx"), blocksToMarkdown(withArticleLinks(postSlug, body, articleLinks[postSlug] ?? [])), "utf8");
     }
   }
 

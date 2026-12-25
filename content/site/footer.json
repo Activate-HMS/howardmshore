@@ -10,7 +10,7 @@
     },
     {
       "title": "Resources",
-      "links": [{ "label": "Blog", "href": "/blog/" }]
+      "links": [{ "label": "Blog", "href": "/blog/" }, { "label": "Book Tools & Downloads", "href": "/tools/downloads/" }]
     },
     {
       "title": "Coaching",

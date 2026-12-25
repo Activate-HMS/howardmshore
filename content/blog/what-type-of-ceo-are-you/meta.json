@@ -4,8 +4,12 @@
   "excerpt": "Are you worried that, while your business may appear to be doing well, there may be trouble looming somewhere?",
   "status": "published",
   "publishedAt": "2021-01-25",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2021-03-03",
+  "categories": [
+    "All Blogs",
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/what-type-of-ceo-are-you/images/6c76ee2d-Depositphotos_179980568_s-2019-300x124.jpg",
@@ -16,7 +20,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "What Type of CEO Are You? | Howard M. Shore",
+    "title": "What Type of CEO Are You? - Howard M. Shore",
     "description": "Are you worried that, while your business may appear to be doing well, there may be trouble looming somewhere?"
   }
 }

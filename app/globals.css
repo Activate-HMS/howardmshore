@@ -91,3 +91,19 @@
   border: 2px solid white;
   cursor: pointer;
 }
+
+.prose-hms ol {
+  @apply mb-4 list-decimal pl-6 space-y-1;
+}
+
+.prose-hms h4 {
+  @apply mt-6 mb-2 text-xl font-serif;
+}
+
+.prose-hms blockquote {
+  @apply my-6 border-l-4 border-accent pl-5 text-lg italic;
+}
+
+.prose-hms img {
+  @apply my-6 h-auto max-w-full;
+}

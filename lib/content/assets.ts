@@ -58,7 +58,7 @@ export function getHomeImageMap(page: PageDocument) {
     speakingEvent1: findAsset(page, "StevenDouglas_40years"),
     speakingEvent2: findAsset(page, "12-Mavens.jpg"),
     blogFeatured: [
-      { slug: "hero-leader-or-greatness-activator", src: findAsset(page, "Dont-be-a-Hero.jpg") },
+      { slug: "greatness-activator-self-check", src: findAsset(page, "Dont-be-a-Hero.jpg") },
       {
         slug: "how-to-stop-being-the-bottleneck-lessons-from-a-recovering-hero",
         src: findAsset(page, "Depositphotos_85659644"),

@@ -4,8 +4,11 @@
   "excerpt": "Do you ever have days when you feel like you’re doing your best, but it just doesn’t seem to be good enough? You’re not able to achieve all that you’d set out to—or need to. I’m here to say that we al",
   "status": "published",
   "publishedAt": "2020-09-14",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2020-09-14",
+  "categories": [
+    "Accountability",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/pages/of-course-you-can-do-better/images/140e5f24-Depositphotos_14451743_l-2015.jpg",
@@ -16,7 +19,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Of Course You Can Do Better | Howard M. Shore",
+    "title": "Of Course You Can Do Better - Howard M. Shore",
     "description": "Do you ever have days when you feel like you’re doing your best, but it just doesn’t seem to be good enough? You’re not able to achieve all that you’d set"
   }
 }

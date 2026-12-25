@@ -4,8 +4,11 @@
   "excerpt": "A leader I coach at a mid-market company was reviewing his team’s performance, and he had put one of his strongest people in the “not there yet” column. For a couple of quarters in a row, she had clea",
   "status": "published",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2026-12-12",
+  "categories": [
+    "Make Greatness Sustainable",
+    "Leadership Development"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/f49fc140-Depositphotos_6841768_l-2015.jpg",
@@ -16,7 +19,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Coaching High Performers: Don’t Judge the Last Game | Howard M. Shore",
+    "title": "Coaching High Performers: Don’t Judge the Last Game - Howard M. Shore",
     "description": "When a strong performer struggles in a new role, most leaders judge the last result. Coaching high performers means looking at the whole record instead."
   }
 }

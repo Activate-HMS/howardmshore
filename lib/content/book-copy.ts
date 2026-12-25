@@ -7,3 +7,14 @@ export const LEAKY_BOOK = {
     "How to give clear and purposeful direction, develop a stronger, invigorated leadership team, maximize your growth and revenue, and reduce workplace drama.",
   ],
 };
+
+export const DONT_BE_A_HERO_BOOK = {
+  subtitle: "How Leaders Step Back and Unlock Extraordinary Performance",
+  intro:
+    "The habits that made you successful can end up limiting your team. Howard shows you how to become a Greatness Activator who builds people that think, decide and perform without you.",
+  promises: [
+    "Replace control with trust and ownership",
+    "Turn everyday problems into coaching moments",
+    "Build a culture that doesn’t depend on you",
+  ],
+};

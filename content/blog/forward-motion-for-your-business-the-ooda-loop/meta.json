@@ -4,8 +4,10 @@
   "excerpt": "Are you familiar with the OODA loop?",
   "status": "published",
   "publishedAt": "2020-05-01",
-  "updatedAt": "2026-12-25",
-  "categories": [],
+  "updatedAt": "2021-10-08",
+  "categories": [
+    "Strategy"
+  ],
   "tags": [],
   "featuredImage": {
     "src": "/assets/shared/1eaac0f6-ooda.png",
@@ -16,7 +18,7 @@
     "title": "Founder, CEO & President"
   },
   "seo": {
-    "title": "Forward Motion for your Business: The OODA Loop | Howard M. Shore",
+    "title": "Forward Motion for your Business: The OODA Loop - Howard M. Shore",
     "description": "Are you familiar with the OODA loop?"
   }
 }
