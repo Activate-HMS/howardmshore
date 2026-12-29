@@ -27,7 +27,7 @@ export function MediaPhotographySection({ items }: MediaPhotographySectionProps)
         </header>
 
         <Gallery>
-          <GalleryGrid className="gap-4 sm:gap-5">
+          <GalleryGrid>
             {items.map((item) => (
               <GalleryImage
                 key={item.id}

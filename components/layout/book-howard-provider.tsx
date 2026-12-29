@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { BookHowardDialog, type BookingInquiryType } from "@/components/layout/book-howard-dialog";
+import { BookHowardDialog } from "@/components/layout/book-howard-dialog";
+import type { BookingInquiryType } from "@/lib/booking";
 
 type BookHowardContextValue = {
   open: boolean;

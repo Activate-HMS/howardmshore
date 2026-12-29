@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PageHeading, Panel } from "@/components/admin/ui";
 import { requireUser } from "@/lib/admin/auth";
-import { listUsers } from "@/lib/admin/store";
+import { listBookingRequests, listUsers } from "@/lib/admin/store";
 import { getAllPostMetasForAdmin } from "@/lib/blog/get-posts";
 import { formatPostDate } from "@/lib/blog/post-display-date";
 import type { BlogPostMeta } from "@/lib/content/types";
@@ -12,10 +12,11 @@ export const metadata: Metadata = { title: "Dashboard" };
 
 export default async function DashboardPage() {
   const user = await requireUser();
-  const [posts, users] = await Promise.all([getAllPostMetasForAdmin(), listUsers()]);
+  const [posts, users, requests] = await Promise.all([getAllPostMetasForAdmin(), listUsers(), listBookingRequests()]);
   const published = posts.filter((p) => p.status === "published");
   const drafts = posts.filter((p) => p.status === "draft");
   const stats = [
+    { label: "New requests", value: requests.filter((r) => !r.handledAt).length, href: "/admin/requests/" },
     { label: "Published posts", value: published.length, href: "/admin/posts/" },
     { label: "Drafts", value: drafts.length, href: "/admin/posts/?show=draft" },
     { label: "Users", value: users.length, href: "/admin/users/" },
@@ -28,7 +29,7 @@ export default async function DashboardPage() {
           <Link href="/admin/posts/new/">New post</Link>
         </Button>
       </PageHeading>
-      <div className="grid gap-4 sm:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map((s) => (
           <Link key={s.label} href={s.href} className="rounded-lg border border-border bg-white p-5 hover:border-primary">
             <span className="block text-3xl font-semibold text-primary">{s.value}</span>

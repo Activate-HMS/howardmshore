@@ -7,18 +7,20 @@ import { redirect } from "next/navigation";
 import { endSession, hashPassword, MIN_PASSWORD, requireUser, SETUP_ALLOWED, startSession, verifyPassword } from "@/lib/admin/auth";
 import { isReservedSlug } from "@/lib/admin/slug";
 import {
-  allowLoginAttempt,
-  clearLoginAttempts,
+  allowAttempt,
+  clearAttempts,
   createUser,
+  deleteBookingRequest,
   deleteStoredPost,
   deleteUser,
   findUserByEmail,
   savePost,
   saveImage,
   StoreError,
+  updateBookingRequest,
   updateUser,
 } from "@/lib/admin/store";
-import { CATEGORIES } from "@/lib/blog/categories";
+import { POST_CATEGORIES } from "@/lib/blog/categories";
 import { getImportedPost, getPostForAdmin, SLUG_RE } from "@/lib/blog/get-posts";
 import { markdownToText } from "@/lib/blog/markdown";
 
@@ -44,7 +46,7 @@ export async function login(_: FormState, form: FormData): Promise<FormState> {
   const ip = (await headers()).get("x-forwarded-for")?.split(",")[0] ?? "";
   const key = createHash("sha256").update(`${ip}|${email}`).digest("hex");
   // Counted before the slow password check, so parallel guesses can't slip past the limit.
-  if (!(await allowLoginAttempt(key))) {
+  if (!(await allowAttempt(key))) {
     return { error: "Too many attempts. Please wait 15 minutes and try again." };
   }
 
@@ -52,7 +54,7 @@ export async function login(_: FormState, form: FormData): Promise<FormState> {
   if (!(await verifyPassword(secret(form, "password"), user?.passwordHash)) || !user) {
     return { error: "Wrong email or password." };
   }
-  await clearLoginAttempts(key);
+  await clearAttempts(key);
   await startSession(await updateUser(user.id, { lastLoginAt: new Date().toISOString() }));
   redirect("/admin/");
 }
@@ -121,6 +123,26 @@ export async function removeUser(id: string): Promise<FormState> {
   });
 }
 
+// Booking requests
+
+export async function setBookingHandled(id: string, handled: boolean): Promise<FormState> {
+  await requireUser();
+  return attempt(async () => {
+    await updateBookingRequest(id, handled);
+    revalidatePath("/admin/requests");
+    return {};
+  });
+}
+
+export async function removeBookingRequest(id: string): Promise<FormState> {
+  await requireUser();
+  return attempt(async () => {
+    await deleteBookingRequest(id);
+    revalidatePath("/admin/requests");
+    return {};
+  });
+}
+
 // Posts
 
 export type PostInput = {
@@ -173,7 +195,7 @@ export async function savePostAction(
     const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
     const firstPublish = status === "published" && !before?.meta.everPublished && !getImportedPost(slug);
     const plain = markdownToText(body).replace(/\s+/g, " ");
-    const allowed = Object.values(CATEGORIES);
+    const allowed = POST_CATEGORIES;
 
     await savePost(
       {

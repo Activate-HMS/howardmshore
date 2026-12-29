@@ -109,7 +109,6 @@ export function getCoachingPageData() {
       subtitle:
         page.contentBlocks.find((b) => b.tag === "h5")?.text ??
         "Expert advice and insight for entrepreneurs and leadership teams looking to propel their companies to the next level of success!",
-      banner: findAsset(page, "coaching-banner"),
     },
     orgLogos,
     grow: {

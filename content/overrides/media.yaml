@@ -1,16 +1,48 @@
+# Bios supplied by the client on December 29, 2026. Word for word: do not edit without their OK.
+# Format: blank line = new paragraph, "- " = bullet, *text* = italic.
 bios:
   - id: "short"
     label: "Short bio"
-    placeholder: "Paste short bio copy when provided."
+    text: |
+      Howard M. Shore is an author, keynote speaker, and the Founder and CEO of Activate Group, Inc., a Miami-based firm that works side-by-side with CEOs and their leadership teams to accelerate growth. He is the bestselling author of *The Leader Launchpad* and *Your Business Is a Leaky Bucket*. His third book, *Don't Be a Hero*, publishes February 23, 2027.
   - id: "medium"
     label: "Medium bio"
-    placeholder: "Paste medium bio copy when provided."
+    text: |
+      Howard M. Shore, known as "the Resultant," is an author, keynote speaker, and the Founder and CEO of Activate Group, Inc., a Miami-based coaching and consulting firm. He and his team work side-by-side with CEOs and their leadership teams to accelerate growth, and have helped clients create more than $2 billion in documented value.
+
+      Howard is the author of *The Leader Launchpad*, a USA Today and Wall Street Journal bestseller, and *Your Business Is a Leaky Bucket*, an Amazon bestseller. His third book, *Don't Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance*, publishes February 23, 2027.
+
+      He built and sold his first business by age 21, then led change at Ryder System, KPMG, and AutoNation. Howard is a Certified Public Accountant, a Metronomics Coach, and one of the first Certified Scaling Up Coaches. He has been married for more than 30 years and has two sons.
   - id: "long"
     label: "Long bio"
-    placeholder: "Paste long bio copy when provided."
+    text: |
+      Howard M. Shore helps CEOs and their leadership teams accelerate growth. He is an author, keynote speaker, and the Founder and CEO of Activate Group, Inc., a Miami-based coaching and consulting firm. Known as "the Resultant," he goes beyond coaching to drive measurable change.
+
+      Howard built and sold his first business by age 21. He went on to lead change at Ryder System, KPMG, and AutoNation, and helped turn around a floral importer. He founded Activate Group more than 20 years ago.
+
+      Since then, he and his team have helped clients create more than $2 billion in documented value. One of them tripled its revenue in three years and reached 25% net profit in an industry that averages about 5%.
+
+      His books tell one story: see the leaks, build the system, and get yourself out of the way.
+
+      - *Your Business Is a Leaky Bucket*, an Amazon bestseller
+      - *The Leader Launchpad*, a USA Today, Wall Street Journal, Amazon, and Barnes & Noble bestseller
+      - *Don't Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance*, publishing February 23, 2027
+
+      Howard has spoken for EO, YPO, Vistage, Scaling Up, the CFO Leadership Council, and industry conferences including the Restoration Industry Association, FranConnect, and the International Carwash Association.
+
+      In 2008, he became one of the first Certified Scaling Up Coaches. He is also a Metronomics Coach and Certified Public Accountant, and holds certifications as an Executive Coach, Behavioral Analyst, Values Analyst, and Attributes Index Analyst. He earned his MBA from Florida International University and completed certificate courses at Harvard Law School and the University of Chicago.
+
+      Howard has been married for more than 30 years, and family is his foundation: his wife, two sons, parents, brothers, and extended family. He is an avid traveler and enjoys everything Miami has to offer. He has also lifted weights since he was thirteen, and believes the consistency that works in the gym is what separates good from extraordinary in business.
   - id: "speaker"
     label: "Speaker bio"
-    placeholder: "Paste speaker bio copy when provided."
+    text: |
+      Howard M. Shore speaks to CEOs and leadership teams about what it takes to grow a company without having to carry it themselves. His message comes down to three moves: see the leaks, build the system, and get yourself out of the way.
+
+      He speaks from experience. Howard built and sold his first business by age 21, led change at Ryder System, KPMG, and AutoNation, and founded Activate Group, Inc. more than 20 years ago. Known as "the Resultant," he and his team have helped clients create more than $2 billion in documented value.
+
+      Howard has spoken for EO, YPO, Vistage, Scaling Up, the CFO Leadership Council, the Restoration Industry Association, FranConnect, and the International Carwash Association. He is a regular speaker at EO and YPO forums.
+
+      He is the author of the USA Today and Wall Street Journal bestseller *The Leader Launchpad* and the Amazon bestseller *Your Business Is a Leaky Bucket*. His third book, *Don't Be a Hero: How Leaders Step Back and Unlock Extraordinary Performance*, publishes February 23, 2027.
 pressKitHref: "/media/"
 seo:
   description: "Media resources, bios, and headshots for Howard M. Shore — author, keynote speaker, and CEO coach."

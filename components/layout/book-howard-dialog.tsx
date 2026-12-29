@@ -4,17 +4,8 @@ import { type FormEvent, useEffect, useId, useState } from "react";
 import { ArrowRight, Calendar, CheckCircle2, Mail, Mic2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { BOOKING_LIMITS, INQUIRY_TYPES, type BookingField, type BookingInquiryType } from "@/lib/booking";
 import { cn } from "@/lib/utils";
-
-export const INQUIRY_TYPES = [
-  { value: "Speaking engagement", label: "Speaking engagement" },
-  { value: "Executive / team coaching", label: "Executive or team coaching" },
-  { value: "Workshop / facilitation", label: "Workshop or facilitation" },
-  { value: "Podcast or media interview", label: "Podcast or media interview" },
-  { value: "General inquiry", label: "General inquiry" },
-] as const;
-
-export type BookingInquiryType = (typeof INQUIRY_TYPES)[number]["value"];
 
 const EMAIL = "info@howardmshore.com";
 
@@ -35,13 +26,11 @@ export function BookHowardDialog({
   onClosed,
 }: BookHowardDialogProps) {
   const formId = useId();
-  const [status, setStatus] = useState<"idle" | "submitting" | "success">("idle");
+  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [inquiryType, setInquiryType] = useState<string>(INQUIRY_TYPES[0].value);
 
   useEffect(() => {
-    if (open && defaultInquiryType) {
-      setInquiryType(defaultInquiryType);
-    }
+    if (open) setInquiryType(defaultInquiryType ?? INQUIRY_TYPES[0].value);
   }, [open, defaultInquiryType]);
 
   useEffect(() => {
@@ -57,46 +46,17 @@ export function BookHowardDialog({
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setStatus("submitting");
-    const data = new FormData(event.currentTarget);
-
-    const payload = {
-      firstName: String(data.get("firstName") ?? "").trim(),
-      lastName: String(data.get("lastName") ?? "").trim(),
-      email: String(data.get("email") ?? "").trim(),
-      phone: String(data.get("phone") ?? "").trim(),
-      organization: String(data.get("organization") ?? "").trim(),
-      inquiryType: String(data.get("inquiryType") ?? "").trim(),
-      timeframe: String(data.get("timeframe") ?? "").trim(),
-      message: String(data.get("message") ?? "").trim(),
-    };
-
+    const body = JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)));
     try {
-      const res = await fetch("/api/booking/submit", {
+      const res = await fetch("/api/booking/submit/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        body,
       });
-      if (!res.ok) throw new Error("request failed");
-      setStatus("success");
-      return;
+      setStatus(res.ok ? "success" : "error");
     } catch {
-      /* fallback */
+      setStatus("error");
     }
-
-    const lines = [
-      `Name: ${payload.firstName} ${payload.lastName}`,
-      `Email: ${payload.email}`,
-      payload.phone ? `Phone: ${payload.phone}` : "",
-      payload.organization ? `Organization: ${payload.organization}` : "",
-      `Inquiry type: ${payload.inquiryType}`,
-      payload.timeframe ? `Preferred timeframe: ${payload.timeframe}` : "",
-      "",
-      payload.message,
-    ].filter(Boolean);
-    const body = encodeURIComponent(lines.join("\n"));
-    const subject = encodeURIComponent(`Booking request: ${payload.inquiryType}`);
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
-    setStatus("success");
   }
 
   return (
@@ -209,11 +169,27 @@ export function BookHowardDialog({
                     id={`${formId}-message`}
                     name="message"
                     required
+                    maxLength={BOOKING_LIMITS.message}
                     rows={4}
                     placeholder="Tell us about your audience, goals, location, or what you'd like to discuss with Howard…"
                     className={cn(inputClass, "resize-none")}
                   />
                 </div>
+
+                {/* Bots fill this in; people never see it. */}
+                <div className="hidden" aria-hidden>
+                  <input name="website" tabIndex={-1} autoComplete="off" aria-label="Leave empty" />
+                </div>
+
+                {status === "error" && (
+                  <p role="alert" className="mt-5 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-800">
+                    Sorry, your request could not be sent. Please try again, or email{" "}
+                    <a href={`mailto:${EMAIL}`} className="font-semibold underline">
+                      {EMAIL}
+                    </a>
+                    .
+                  </p>
+                )}
 
                 <div className="mt-6 flex flex-col gap-3 border-t border-border pt-5 sm:flex-row sm:items-center sm:justify-between">
                   <p className="text-xs leading-relaxed text-muted-foreground">
@@ -246,7 +222,7 @@ function Field({
   placeholder,
 }: {
   label: string;
-  name: string;
+  name: BookingField;
   type?: string;
   required?: boolean;
   placeholder?: string;
@@ -263,6 +239,7 @@ function Field({
         name={name}
         type={type}
         required={required}
+        maxLength={BOOKING_LIMITS[name]}
         placeholder={placeholder}
         className={inputClass}
       />

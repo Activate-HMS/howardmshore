@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { PostEditor } from "@/components/admin/post-editor";
 import { requireUser } from "@/lib/admin/auth";
 import { getStoredPost } from "@/lib/admin/store";
-import { CATEGORIES } from "@/lib/blog/categories";
+import { POST_CATEGORIES } from "@/lib/blog/categories";
 import { getImportedPost, getPostForAdmin } from "@/lib/blog/get-posts";
 import { postSeo } from "@/lib/blog/post-metadata";
 import { SITE_NAME } from "@/lib/seo";
@@ -26,7 +26,7 @@ export default async function EditPostPage({ params }: { params: Promise<{ slug:
   return (
     <PostEditor
       key={slug}
-      categories={Object.values(CATEGORIES)}
+      categories={POST_CATEGORIES}
       post={{
         slug,
         status: meta.status,

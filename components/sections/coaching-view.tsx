@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import externalLinks from "@/content/site/external-links.json";
 import { getCoachingPageData } from "@/lib/content/coaching-data";
+import { BannerPhoto } from "@/components/sections/banner-photo";
 import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
 import { NewsletterForm } from "@/components/sections/newsletter-form";
 import { TestimonialCarousel } from "@/components/ui/testimonial-carousel";
@@ -11,20 +12,10 @@ export function CoachingView() {
 
   return (
     <>
-      <section className="relative min-h-[460px] overflow-hidden bg-[#0c2a33] text-white md:min-h-[520px]">
-        {data.hero.banner && (
-          <Image
-            src={data.hero.banner}
-            alt="Howard M. Shore coaching"
-            fill
-            priority
-            className="object-cover object-[88%_12%]"
-            sizes="100vw"
-          />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061820]/88 via-[#061820]/45 to-transparent" />
-        <div className="relative mx-auto flex min-h-[460px] max-w-7xl items-center px-4 py-16 md:min-h-[520px] lg:px-8">
-          <div className="max-w-xl space-y-5">
+      <section className="relative overflow-hidden bg-[#101a20] text-white">
+        <BannerPhoto src="/assets/photos/howard-m-shore-open-hand.jpg" alt="Howard M. Shore" />
+        <div className="relative mx-auto flex max-w-7xl items-center px-4 pt-4 pb-12 md:min-h-[520px] md:py-16 lg:px-8">
+          <div className="max-w-md space-y-5 lg:max-w-lg xl:max-w-xl">
             <h1 className="text-4xl font-bold text-[#c7e6e1]! md:text-5xl [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
               {data.hero.title}
             </h1>
@@ -285,7 +276,7 @@ export function CoachingView() {
               href="/book/the-leader-launchpad/"
               className="inline-flex h-10 items-center rounded-full bg-primary px-6 text-xs font-bold tracking-wide text-white uppercase"
             >
-              Free Chapter
+              Book Detail
             </Link>
           </div>
           {data.book.cover && (

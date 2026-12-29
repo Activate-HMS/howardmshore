@@ -65,7 +65,7 @@ export function GalleryGrid({
   return (
     <div
       className={cn(
-        "columns-1 gap-4 space-y-0 sm:columns-2 sm:gap-5 md:columns-3 lg:columns-4",
+        "grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4",
         className,
       )}
     >
@@ -74,12 +74,11 @@ export function GalleryGrid({
   );
 }
 
-export type GalleryTileSize = "auto" | "tall" | "wide" | "compact";
+export type GalleryTileSize = "portrait" | "wide";
 
-const TILE_FRAME: Record<Exclude<GalleryTileSize, "auto">, string> = {
-  tall: "aspect-[3/4] w-full sm:aspect-[4/5]",
-  wide: "aspect-[16/10] w-full",
-  compact: "aspect-[5/3] w-full max-h-[11rem] sm:max-h-[9.5rem]",
+const TILE_FRAME: Record<GalleryTileSize, string> = {
+  portrait: "aspect-[4/5]",
+  wide: "col-span-2 aspect-[16/9]",
 };
 
 export function GalleryImage({
@@ -87,7 +86,7 @@ export function GalleryImage({
   alt,
   id,
   className,
-  tile = "auto",
+  tile = "portrait",
   objectPosition = "50% 20%",
 }: {
   src: string;
@@ -95,21 +94,19 @@ export function GalleryImage({
   id: string;
   className?: string;
   tile?: GalleryTileSize;
-  /** Used when tile crops the thumbnail (e.g. portrait from a wide photo). */
+  /** Which part stays visible when the tile crops the photo. */
   objectPosition?: string;
 }) {
   const context = React.useContext(GalleryContext);
   if (!context) throw new Error("GalleryImage must be used within a Gallery");
-
-  const framed = tile !== "auto";
 
   return (
     <motion.div
       whileHover="hover"
       whileTap="tap"
       className={cn(
-        "relative mb-4 cursor-zoom-in break-inside-avoid overflow-hidden rounded-2xl sm:mb-5",
-        framed && TILE_FRAME[tile],
+        "relative cursor-zoom-in overflow-hidden rounded-2xl",
+        TILE_FRAME[tile],
         className,
       )}
       onClick={() => context.setSelectedImage({ id, src, alt })}
@@ -118,11 +115,8 @@ export function GalleryImage({
         layoutId={`image-${id}`}
         src={src}
         alt={alt || "Gallery image"}
-        className={cn(
-          "rounded-2xl object-cover",
-          framed ? "h-full w-full" : "h-auto w-full",
-        )}
-        style={framed ? { objectPosition } : undefined}
+        className="h-full w-full rounded-2xl object-cover"
+        style={{ objectPosition }}
         variants={{
           hover: { scale: 0.98 },
           tap: { scale: 0.95 },

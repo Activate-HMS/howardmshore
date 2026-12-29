@@ -2,10 +2,11 @@ import "server-only";
 import http from "http";
 import https from "https";
 import { cache } from "react";
+import type { BookingInput } from "@/lib/booking";
 import type { BlogPostMeta } from "@/lib/content/types";
 
 /**
- * Where the admin area keeps accounts, posts and images: Supabase (tables in supabase/migrations).
+ * Where the admin area keeps accounts, posts, images and booking requests: Supabase (tables in supabase/migrations).
  * Nothing else in the project talks to it. Without the two settings below the admin area is off
  * and the site shows only the articles in content/blog.
  */
@@ -145,9 +146,9 @@ export async function deleteUser(id: string) {
   if (UUID.test(id)) await call("admin_delete_user", { p_id: id });
 }
 
-/** Counts a sign-in attempt; false once there have been too many. */
-export const allowLoginAttempt = (key: string) => call<boolean>("admin_login_attempt", { p_key: key });
-export const clearLoginAttempts = (key: string) =>
+/** Counts a try under `key` (sign-ins, booking form); false after 5 within 15 minutes. */
+export const allowAttempt = (key: string) => call<boolean>("admin_login_attempt", { p_key: key });
+export const clearAttempts = (key: string) =>
   rest("DELETE", `admin_login_attempts?key=eq.${encodeURIComponent(key)}`);
 
 // Posts
@@ -167,6 +168,39 @@ export const savePost = (post: StoredPost, previousSlug: string | null) =>
 
 export const deleteStoredPost = (slug: string) =>
   rest("DELETE", `blog_posts?slug=eq.${encodeURIComponent(slug)}`);
+
+// Booking requests
+
+export type BookingRequest = BookingInput & { id: string; createdAt: string; handledAt: string | null };
+
+const BOOKING_COLUMNS =
+  "id,email,phone,organization,timeframe,message,firstName:first_name,lastName:last_name," +
+  "inquiryType:inquiry_type,createdAt:created_at,handledAt:handled_at";
+
+export const saveBookingRequest = (b: BookingInput) =>
+  rest("POST", "booking_requests", {
+    first_name: b.firstName,
+    last_name: b.lastName,
+    email: b.email,
+    phone: b.phone,
+    organization: b.organization,
+    inquiry_type: b.inquiryType,
+    timeframe: b.timeframe,
+    message: b.message,
+  });
+
+export const listBookingRequests = () =>
+  rest<BookingRequest[]>("GET", `booking_requests?select=${BOOKING_COLUMNS}&order=created_at.desc`);
+
+export async function updateBookingRequest(id: string, handled: boolean) {
+  if (UUID.test(id)) {
+    await rest("PATCH", `booking_requests?id=eq.${id}`, { handled_at: handled ? new Date().toISOString() : null });
+  }
+}
+
+export async function deleteBookingRequest(id: string) {
+  if (UUID.test(id)) await rest("DELETE", `booking_requests?id=eq.${id}`);
+}
 
 // Images
 

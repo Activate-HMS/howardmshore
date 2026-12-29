@@ -1,6 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
+import type { BookingInquiryType } from "@/lib/booking";
 import footer from "@/content/site/footer.json";
+
+/** `booking` links open the Book Howard form with that option chosen. */
+type FooterLink = { label: string } & ({ booking: BookingInquiryType } | { href: string; external?: boolean });
+const columns = footer.columns as { title: string; links: FooterLink[] }[];
 
 export function SiteFooter() {
   return (
@@ -16,7 +22,7 @@ export function SiteFooter() {
           />
         </div>
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:grid-cols-7">
-          {footer.columns.map((col) => (
+          {columns.map((col) => (
             <div key={col.title}>
               <h6 className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary-foreground/70">
                 {col.title}
@@ -24,7 +30,14 @@ export function SiteFooter() {
               <ul className="space-y-2 text-sm">
                 {col.links.map((link) => (
                   <li key={link.label}>
-                    {"external" in link && link.external ? (
+                    {"booking" in link ? (
+                      <BookHowardTrigger
+                        inquiryType={link.booking}
+                        className="cursor-pointer text-left text-primary-foreground/85 hover:text-accent"
+                      >
+                        {link.label}
+                      </BookHowardTrigger>
+                    ) : link.external ? (
                       <a
                         href={link.href}
                         className="text-primary-foreground/85 hover:text-accent"

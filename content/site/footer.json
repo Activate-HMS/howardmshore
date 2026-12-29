@@ -28,14 +28,14 @@
       "title": "Activate Group",
       "links": [
         { "label": "Find a Coach", "href": "https://activategroupinc.com/contact/", "external": true },
-        { "label": "Become a Coach", "href": "https://activategroupinc.com/become-a-coach/", "external": true }
+        { "label": "Become a Coach", "booking": "Become a coach" }
       ]
     },
     {
       "title": "Contact",
       "links": [
-        { "label": "Bookings", "href": "mailto:info@howardmshore.com?subject=Speaking%20Booking", "external": true },
-        { "label": "Media Interviews", "href": "mailto:info@howardmshore.com?subject=Media%20Interview", "external": true }
+        { "label": "Bookings", "booking": "Speaking engagement" },
+        { "label": "Media Interviews", "booking": "Podcast or media interview" }
       ]
     }
   ],

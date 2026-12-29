@@ -16,6 +16,7 @@ import { SectionReveal } from "@/components/sections/section-reveal";
 import { TestimonialCarousel } from "@/components/ui/testimonial-carousel";
 import { BlogGrid } from "@/components/ui/blog-grid";
 import { Button } from "@/components/ui/button";
+import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
 import { Card } from "@/components/ui/card";
 import externalLinks from "@/content/site/external-links.json";
 
@@ -161,9 +162,9 @@ export default async function HomePage() {
           ))}
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild>
-            <a href={externalLinks.booking}>Book now</a>
-          </Button>
+          <BookHowardTrigger variant="button" inquiryType="Speaking engagement">
+            Book now
+          </BookHowardTrigger>
           <Button asChild variant="outline">
             <Link href="/media/">Media Kit</Link>
           </Button>

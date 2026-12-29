@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { FileText, LayoutDashboard, Users } from "lucide-react";
+import { CalendarCheck, FileText, LayoutDashboard, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
   { href: "/admin/", label: "Dashboard", icon: LayoutDashboard },
   { href: "/admin/posts/", label: "Blog posts", icon: FileText },
+  { href: "/admin/requests/", label: "Requests", icon: CalendarCheck },
   { href: "/admin/users/", label: "Users", icon: Users },
 ];
 

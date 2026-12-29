@@ -8,6 +8,7 @@ import { ArrowRight, Mail, Mic, Calendar, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import * as SeparatorPrimitive from "@radix-ui/react-separator";
 import { GlobeWireframe } from "@/components/ui/globe-wireframe";
+import type { BookingInquiryType } from "@/lib/booking";
 import { useBookHoward } from "@/components/layout/book-howard-provider";
 
 const smoothEase = [0.25, 0.1, 0.25, 1] as const;
@@ -15,8 +16,9 @@ const smoothEase = [0.25, 0.1, 0.25, 1] as const;
 export type ContactLink = {
   icon: LucideIcon;
   label: string;
-  href: string;
-  opensBooking?: boolean;
+  href?: string;
+  /** Opens the Book Howard form with this option chosen, instead of following `href`. */
+  booking?: BookingInquiryType;
 };
 
 const FormDots = React.forwardRef<
@@ -68,16 +70,8 @@ export type ContactWithGlobeProps = {
 
 const DEFAULT_LINKS: ContactLink[] = [
   { icon: Mail, label: "info@howardmshore.com", href: "mailto:info@howardmshore.com" },
-  {
-    icon: Mic,
-    label: "Media interview requests",
-    href: "mailto:info@howardmshore.com?subject=Media%20Interview",
-  },
-  {
-    icon: Calendar,
-    label: "Speaking bookings",
-    href: "mailto:info@howardmshore.com?subject=Speaking%20Booking",
-  },
+  { icon: Mic, label: "Media interview requests", booking: "Podcast or media interview" },
+  { icon: Calendar, label: "Speaking bookings", booking: "Speaking engagement" },
 ];
 
 export function ContactWithGlobe({
@@ -158,7 +152,7 @@ export function ContactWithGlobe({
             </div>
 
             <div className="flex flex-col gap-3">
-              {contactLinks.map(({ icon: Icon, label, href, opensBooking }, i) => {
+              {contactLinks.map(({ icon: Icon, label, href, booking }, i) => {
                 const rowClass =
                   "group flex w-fit items-center gap-3 text-sm text-[#555] transition-colors duration-200 hover:text-primary";
                 const iconBox = (
@@ -166,7 +160,7 @@ export function ContactWithGlobe({
                     <Icon className="h-3.5 w-3.5 text-primary/70 transition-colors duration-200 group-hover:text-accent" />
                   </div>
                 );
-                if (opensBooking) {
+                if (booking) {
                   return (
                     <motion.button
                       key={label}
@@ -175,8 +169,8 @@ export function ContactWithGlobe({
                       whileInView={{ opacity: 1, x: 0 }}
                       viewport={{ once: true }}
                       transition={{ duration: 0.5, delay: 0.3 + i * 0.1, ease: smoothEase }}
-                      className={cn(rowClass, "text-left")}
-                      onClick={() => openBooking({ inquiryType: "Speaking engagement" })}
+                      className={cn(rowClass, "cursor-pointer text-left")}
+                      onClick={() => openBooking({ inquiryType: booking })}
                     >
                       {iconBox}
                       {label}

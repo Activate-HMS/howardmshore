@@ -66,7 +66,6 @@ export function getHomeImageMap(page: PageDocument) {
       { slug: "leader-as-coach", src: findAsset(page, "Depositphotos_179980568") },
     ],
     testimonialAvatars: [
-      findAsset(page, "testimonial-author1") ?? "/assets/shared/c1e3564f-testimonial-author1.jpg",
       findAsset(page, "SylviaAlvarez"),
       findAsset(page, "IMG_1664"),
       findAsset(page, "Richard_Outram"),

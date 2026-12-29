@@ -24,12 +24,6 @@ const LAUNCHPAD_BULLETS = [
   "Build a culture of accountability",
 ];
 
-const DONT_BE_A_HERO_BULLETS = [
-  "Why the habits that built your success (solving, deciding, rescuing) eventually become the ceiling on your company's growth",
-  "How to go from Hero Leader to Greatness Activator through trust, clarity, conversations, coaching and culture",
-  "How to build a team that thinks, decides and performs at a higher level without waiting on you",
-];
-
 function Stars() {
   return (
     <div className="flex justify-center gap-0.5 text-accent" aria-label="5 stars">
@@ -114,11 +108,11 @@ export function BooksView() {
           <div className="mx-auto mt-6 max-w-3xl">
             <BookBlock
               title="Don't Be a Hero"
-              edition="Arrives February 23, 2027"
+              edition={DONT_BE_A_HERO_BOOK.release}
               cover={heroBookCover}
               href="/book/dont-be-a-hero/"
               lead="Inside you'll learn:"
-              bullets={DONT_BE_A_HERO_BULLETS}
+              bullets={DONT_BE_A_HERO_BOOK.bullets}
               extra={`${DONT_BE_A_HERO_BOOK.subtitle}. ${DONT_BE_A_HERO_BOOK.intro}`}
               preorderHref={externalLinks.dontBeAHeroPreorder}
             />

@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Star } from "lucide-react";
 import { BookHowardTrigger } from "@/components/layout/book-howard-trigger";
+import externalLinks from "@/content/site/external-links.json";
+import { DONT_BE_A_HERO_BOOK } from "@/lib/content/book-copy";
 import { NewsletterForm } from "@/components/sections/newsletter-form";
 
 const BANNER =
@@ -59,7 +61,18 @@ const TESTIMONIALS = [
   },
 ];
 
-const BOOKS = [
+type Book = {
+  title: string;
+  cover: string;
+  edition: string;
+  href: string;
+  lead: string;
+  points: string[];
+  /** Set for forthcoming books: shows a pre-order button instead of ratings and reviews. */
+  preorderHref?: string;
+};
+
+const BOOKS: Book[] = [
   {
     title: "Your Business is a Leaky Bucket",
     cover: "/assets/shared/f267abd5-book1.png",
@@ -86,6 +99,15 @@ const BOOKS = [
       "Ensure the right people are in the right seats and are doing the right thing",
       "Build a culture of accountability",
     ],
+  },
+  {
+    title: "Don’t Be a Hero",
+    cover: "/assets/shared/fc498303-Dont-Be-A-Hero-2x.png",
+    edition: DONT_BE_A_HERO_BOOK.release,
+    href: "/book/dont-be-a-hero/",
+    lead: "Inside you’ll learn:",
+    points: DONT_BE_A_HERO_BOOK.bullets,
+    preorderHref: externalLinks.dontBeAHeroPreorder,
   },
 ];
 
@@ -218,7 +240,7 @@ export function AboutView() {
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {BOOKS.map((book) => (
-              <article key={book.title} className="border border-primary bg-white/90 p-6">
+              <article key={book.title} className="border border-primary bg-white/90 p-6 lg:last:col-span-2 lg:last:mx-auto lg:last:max-w-3xl">
                 <h3 className="mb-4 text-2xl font-bold text-[#1c1c1c]">{book.title}</h3>
                 <div className="flex flex-col gap-5 sm:flex-row">
                   <div className="shrink-0 sm:w-36">
@@ -231,12 +253,16 @@ export function AboutView() {
                     />
                     <div className="mt-3 space-y-1 text-center sm:text-left">
                       {book.edition && <p className="text-xs font-semibold tracking-wide uppercase">{book.edition}</p>}
-                      <div className="flex justify-center sm:justify-start">
-                        <Stars />
-                      </div>
-                      <Link href={book.href} className="text-sm font-semibold text-accent underline">
-                        Read Reviews
-                      </Link>
+                      {!book.preorderHref && (
+                        <>
+                          <div className="flex justify-center sm:justify-start">
+                            <Stars />
+                          </div>
+                          <Link href={book.href} className="text-sm font-semibold text-accent underline">
+                            Read Reviews
+                          </Link>
+                        </>
+                      )}
                     </div>
                   </div>
                   <div>
@@ -249,6 +275,21 @@ export function AboutView() {
                         </li>
                       ))}
                     </ul>
+                    {book.preorderHref && (
+                      <>
+                        <Link href={book.href} className="mt-3 inline-block text-sm font-bold text-primary underline">
+                          View book →
+                        </Link>
+                        <a
+                          href={book.preorderHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-4 flex h-10 w-fit items-center rounded-full bg-accent px-6 text-xs font-bold tracking-wide text-white uppercase"
+                        >
+                          Pre-Order Now
+                        </a>
+                      </>
+                    )}
                   </div>
                 </div>
               </article>

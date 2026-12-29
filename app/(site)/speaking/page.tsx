@@ -7,7 +7,7 @@ import { SpeakingView } from "@/components/sections/speaking-view";
 type SpeakingOverride = {
   seo: { description: string };
   removeParagraphsContaining: string[];
-  organizationsSection: { title: string; placeholder: string };
+  organizationsSection: { title: string };
   mediaKitHref: string;
 };
 

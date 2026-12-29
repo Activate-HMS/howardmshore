@@ -12,6 +12,7 @@ const PAGES: Record<string, string> = {
   "/blog/planning": "/blog/",
   "/blog/stewardship": "/blog/",
   "/book": "/books/",
+  "/dont-be-a-hero": "/book/dont-be-a-hero/",
   "/shop": "/books/",
   "/tools": DOWNLOADS,
   "/tools-2": DOWNLOADS,
@@ -32,5 +33,9 @@ const PAGES: Record<string, string> = {
 
 export function legacyRedirects() {
   const all = { ...PAGES, ...(legacyMedia as Record<string, string>) };
-  return Object.entries(all).map(([source, destination]) => ({ source, destination, statusCode: 301 as const }));
+  return [
+    ...Object.entries(all).map(([source, destination]) => ({ source, destination, statusCode: 301 as const })),
+    // Printed in the new book. Temporary: remove once this address has its own landing page.
+    { source: "/dontbeahero", destination: "/book/dont-be-a-hero/", statusCode: 302 as const },
+  ];
 }

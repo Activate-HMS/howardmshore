@@ -10,3 +10,5 @@ data/scraped/pages/wp-content--uploads--*.json
 *.log
 .DS_Store
 *.tsbuildinfo
+# Originals received from the client (large; web copies are in public/assets/photos)
+client-files

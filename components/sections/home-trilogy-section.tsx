@@ -33,6 +33,7 @@ function formatParagraph(text: string) {
 }
 
 export function HomeTrilogySection({ paragraphs, selfCheckCopy, backgroundImage }: Props) {
+  // The scraped line still says "KEEP ME UPDATED"; it is shown below as a pre-order link.
   const footerLine = paragraphs.find((p) => /KEEP ME UPDATED/i.test(p));
   const body = paragraphs.filter((p) => p !== footerLine);
 
@@ -76,10 +77,12 @@ export function HomeTrilogySection({ paragraphs, selfCheckCopy, backgroundImage 
                 <em>
                   Arrives February 2027 –{" "}
                   <a
-                    href={externalLinks.dontBeAHeroNotify}
+                    href={externalLinks.dontBeAHeroPreorder}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="font-semibold text-[#1a5fb4] not-italic underline-offset-2 hover:underline"
                   >
-                    KEEP ME UPDATED
+                    PRE-ORDER
                   </a>
                 </em>
               </p>

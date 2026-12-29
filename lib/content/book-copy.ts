@@ -12,6 +12,12 @@ export const DONT_BE_A_HERO_BOOK = {
   subtitle: "How Leaders Step Back and Unlock Extraordinary Performance",
   intro:
     "The habits that made you successful can end up limiting your team. Howard shows you how to become a Greatness Activator who builds people that think, decide and perform without you.",
+  release: "Arrives February 23, 2027",
+  bullets: [
+    "Why the habits that built your success (solving, deciding, rescuing) eventually become the ceiling on your company's growth",
+    "How to go from Hero Leader to Greatness Activator through trust, clarity, conversations, coaching and culture",
+    "How to build a team that thinks, decides and performs at a higher level without waiting on you",
+  ],
   promises: [
     "Replace control with trust and ownership",
     "Turn everyday problems into coaching moments",

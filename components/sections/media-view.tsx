@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { Calendar, Mail, Mic } from "lucide-react";
 import { findAsset } from "@/lib/content/assets";
 import type { PageDocument } from "@/lib/content/types";
 import { JoinNewsletterSection } from "@/components/sections/join-newsletter-section";
@@ -21,11 +20,11 @@ const CERT_LOGOS = [
 const VIDEOS = ["d5rX7DDwmfY", "PZ-dnMUNltw"] as const;
 const PODCAST = "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3";
 
-type BioSlot = { id: string; label: string; placeholder: string };
+type Bio = { id: string; label: string; html: string };
 
 type MediaViewProps = {
   page: PageDocument;
-  bios: BioSlot[];
+  bios: Bio[];
 };
 
 export function MediaView({ page, bios }: MediaViewProps) {
@@ -38,14 +37,14 @@ export function MediaView({ page, bios }: MediaViewProps) {
 
   return (
     <>
-      <section className="relative min-h-[420px] overflow-hidden bg-[#0c2a33] text-white md:min-h-[480px]">
+      <section className="relative min-h-[560px] overflow-hidden bg-[#0c2a33] text-white md:min-h-[480px]">
         {hero && (
-          <Image src={hero} alt="" fill priority className="object-cover object-[70%_20%]" sizes="100vw" />
+          <Image src={hero} alt="" fill priority className="object-cover object-[57%_0%]" sizes="100vw" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061820]/88 via-[#061820]/45 to-transparent" />
-        <div className="relative mx-auto flex min-h-[420px] max-w-3xl flex-col justify-center px-4 py-16 md:min-h-[480px] lg:px-8">
-          <h1 className="text-3xl font-bold text-[#c7e6e1]! md:text-4xl">Listen to Howard&apos;s Latest Interview</h1>
-          <p className="mt-5 text-lg leading-snug text-[#c7e6e1]">{subtitle}</p>
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061820] via-[#061820]/70 via-40% to-transparent to-65% md:bg-gradient-to-r md:from-[#061820]/88 md:via-[#061820]/45 md:via-50% md:to-transparent md:to-100%" />
+        <div className="relative mx-auto flex min-h-[560px] max-w-7xl flex-col justify-end px-4 pb-8 md:justify-center md:py-16 md:min-h-[480px] lg:px-8">
+          <h1 className="max-w-sm text-3xl font-bold text-[#c7e6e1]! md:text-4xl lg:max-w-md">Listen to Howard&apos;s Latest Interview</h1>
+          <p className="mt-5 max-w-sm text-lg lg:max-w-md leading-snug text-[#c7e6e1]">{subtitle}</p>
         </div>
       </section>
 
@@ -81,36 +80,19 @@ export function MediaView({ page, bios }: MediaViewProps) {
 
       <MediaPhotographySection items={galleryItems} />
 
-      <ContactWithGlobe
-        mailSubject="Media inquiry"
-        contactLinks={[
-          {
-            icon: Mail,
-            label: "info@howardmshore.com",
-            href: "mailto:info@howardmshore.com",
-          },
-          {
-            icon: Mic,
-            label: "Media interview requests",
-            href: externalLinks.mediaInterview,
-          },
-          {
-            icon: Calendar,
-            label: "Speaking bookings",
-            href: externalLinks.booking,
-            opensBooking: true,
-          },
-        ]}
-      />
+      <ContactWithGlobe mailSubject="Media inquiry" />
 
       <section className="bg-white px-4 py-12 lg:px-8">
         <div className="mx-auto max-w-6xl">
-          <h2 className="mb-6 text-center text-xl font-bold text-primary">Media bios</h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="mb-6 text-center text-3xl font-bold text-primary">Media bios</h2>
+          <div className="grid items-start gap-6 lg:grid-cols-2">
             {bios.map((bio) => (
-              <div key={bio.id} className="border border-border bg-[#faf9f7] p-5">
-                <h3 className="font-bold text-primary">{bio.label}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{bio.placeholder}</p>
+              <div key={bio.id} className="border border-border bg-[#faf9f7] p-6 md:p-8">
+                <h3 className="text-xl font-bold text-primary">{bio.label}</h3>
+                <div
+                  className="mt-3 space-y-3 text-[15px] leading-7 text-[#243038] [&_li]:ml-5 [&_li]:list-disc [&_ul]:space-y-1"
+                  dangerouslySetInnerHTML={{ __html: bio.html }}
+                />
               </div>
             ))}
           </div>

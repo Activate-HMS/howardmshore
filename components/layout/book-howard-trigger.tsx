@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { useBookHoward } from "@/components/layout/book-howard-provider";
-import type { BookingInquiryType } from "@/components/layout/book-howard-dialog";
+import type { BookingInquiryType } from "@/lib/booking";
 
 type BookHowardTriggerProps = {
   children: React.ReactNode;
