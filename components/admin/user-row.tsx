@@ -2,8 +2,7 @@
 
 import { useActionState, useState, useTransition } from "react";
 import { changePassword, removeUser } from "@/app/admin/actions";
-import { Field, inputClass, Notice } from "@/components/admin/ui";
-import { Button } from "@/components/ui/button";
+import { buttonClass, ConfirmButton, Field, inputClass, Notice } from "@/components/admin/ui";
 
 type Props = { user: { id: string; name: string; email: string; lastLogin: string; added: string }; isMe: boolean };
 
@@ -14,38 +13,30 @@ export function UserRow({ user, isMe }: Props) {
   const [state, action, saving] = useActionState(changePassword, {});
 
   return (
-    <li className="p-4">
-      <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-        <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold">
-            {user.name} {isMe && <span className="font-normal text-muted-foreground">(you)</span>}
-          </p>
-          <p className="text-sm break-all text-muted-foreground">{user.email}</p>
-          <p className="mt-1 text-xs text-muted-foreground">
-            Added {user.added} · Last sign-in: {user.lastLogin}
+    <li className="border-b border-border py-6">
+      <div className="flex flex-wrap items-start justify-between gap-x-8 gap-y-3">
+        <div className="min-w-0">
+          <h2 className="text-xl font-semibold">
+            {user.name}
+            {isMe && <span className="ml-2 font-sans text-sm font-normal tracking-normal text-muted-foreground">You</span>}
+          </h2>
+          <p className="mt-0.5 text-[15px] break-all">{user.email}</p>
+          <p className="mt-1.5 text-sm text-muted-foreground">
+            Last sign-in {user.lastLogin}. Added {user.added}.
           </p>
         </div>
-        <div className="flex gap-4 text-sm">
-          <button
-            type="button"
-            aria-expanded={open}
-            onClick={() => setOpen(!open)}
-            className="cursor-pointer font-medium text-primary hover:underline"
-          >
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1">
+          <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className={buttonClass("quiet")}>
             Change password
           </button>
           {!isMe && (
-            <button
-              type="button"
+            <ConfirmButton
+              label="Remove"
+              question={`Remove ${user.name}?`}
+              confirmLabel="Yes, remove"
               disabled={removing}
-              onClick={() => {
-                if (!confirm(`Remove ${user.name}? They will be signed out right away.`)) return;
-                startRemoving(async () => setError((await removeUser(user.id)).error));
-              }}
-              className="cursor-pointer text-red-700 hover:underline disabled:opacity-50"
-            >
-              Remove
-            </button>
+              onConfirm={() => startRemoving(async () => setError((await removeUser(user.id)).error))}
+            />
           )}
         </div>
       </div>
@@ -55,22 +46,15 @@ export function UserRow({ user, isMe }: Props) {
         </div>
       )}
       {open && (
-        <form action={action} className="mt-4 max-w-sm space-y-3">
+        <form action={action} className="admin-drop mt-5 max-w-sm space-y-4 border-l-4 border-accent pl-5">
           <input type="hidden" name="id" value={user.id} />
           <Field label="New password" hint="At least 10 characters. Other devices will be signed out.">
-            <input
-              name="password"
-              type="password"
-              required
-              minLength={10}
-              autoComplete="new-password"
-              className={inputClass}
-            />
+            <input name="password" type="password" required minLength={10} autoComplete="new-password" className={inputClass} />
           </Field>
           <Notice {...state} />
-          <Button type="submit" size="sm" disabled={saving}>
+          <button type="submit" disabled={saving} className={buttonClass("primary")}>
             {saving ? "Saving…" : "Save password"}
-          </Button>
+          </button>
         </form>
       )}
     </li>

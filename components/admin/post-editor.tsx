@@ -6,11 +6,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Bold, Heading2, Heading3, ImagePlus, Italic, Link2, List, ListOrdered, Quote } from "lucide-react";
 import { deletePost, savePostAction, type PostInput } from "@/app/admin/actions";
-import { Field, inputClass, Notice, Panel, StatusBadge } from "@/components/admin/ui";
+import { buttonClass, ConfirmButton, Field, inputClass, Notice } from "@/components/admin/ui";
 import { sendImage } from "@/components/admin/upload";
-import { Button } from "@/components/ui/button";
 import { slugify } from "@/lib/admin/slugify";
-import { markdownToHtml } from "@/lib/blog/markdown";
+import { markdownToHtml, markdownToText } from "@/lib/blog/markdown";
 import { cn } from "@/lib/utils";
 
 type EditablePost = {
@@ -22,6 +21,8 @@ type EditablePost = {
   edited: boolean;
   input: PostInput;
 };
+
+const IMAGE_TYPES = "image/jpeg,image/png,image/webp,image/gif";
 
 const EMPTY: PostInput = {
   title: "",
@@ -43,6 +44,8 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
   const [busy, setBusy] = useState("");
   const [notice, setNotice] = useState<{ error?: string; ok?: string }>({});
   const [preview, setPreview] = useState(false);
+  /** The small form under the toolbar, asking for a link address or an image description. */
+  const [ask, setAsk] = useState<{ kind: "link" } | { kind: "image"; url: string; at: number }>();
   const bodyRef = useRef<HTMLTextAreaElement>(null);
   const bodyImageRef = useRef<HTMLInputElement>(null);
 
@@ -77,7 +80,6 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
 
   const save = (next: "draft" | "published") =>
     run("Saving…", async () => {
-      if (live && next === "draft" && !confirm("Take this post off the site? Its address will stop working, including in Google.")) return;
       const result = await savePostAction(input, next, post?.slug ?? null);
       if ("error" in result) return setNotice(result);
       setDirty(false);
@@ -88,8 +90,6 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
 
   const remove = () =>
     run("Deleting…", async () => {
-      const question = post!.imported ? "Discard all edits and go back to the original article?" : "Delete this post for good?";
-      if (!confirm(question)) return;
       const result = await deletePost(post!.slug);
       if (result.error) return setNotice(result);
       setDirty(false);
@@ -131,13 +131,19 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
       .map((l, i) => mark(i) + l.replace(/^(#{1,6}|-|>|\d+\.) /, ""))
       .join("\n");
 
-  function addLink() {
-    const href = prompt("Link address (for example https://… or /speaking/)")?.trim();
-    if (!href) return;
-    if (!/^(https?:\/\/|mailto:|\/)\S+$/.test(href)) {
-      return setNotice({ error: "Links must start with https://, mailto: or / and contain no spaces." });
+  /** Returns what is wrong with the answer, if anything. */
+  function answer(value: string): string | undefined {
+    if (ask?.kind === "link") {
+      if (!/^(https?:\/\/|mailto:|\/)\S+$/.test(value)) return "Start with https://, mailto: or / and leave out spaces.";
+      edit((t) => `[${t}](${value.replace(/\)/g, "%29")})`, "link text");
+    } else if (ask) {
+      const { at, url } = ask;
+      const alt = value.replace(/[[\]\n]/g, "");
+      update({
+        body: `${input.body.slice(0, at).trimEnd()}\n\n![${alt}](${url})\n\n${input.body.slice(at).trimStart()}`.trimStart(),
+      });
     }
-    edit((s) => `[${s}](${href.replace(/\)/g, "%29")})`, "link text");
+    setAsk(undefined);
   }
 
   const tools = [
@@ -145,81 +151,97 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
     { label: "Subheading", icon: Heading3, run: () => edit(eachLine(() => "### "), "Subheading", true) },
     { label: "Bold", icon: Bold, run: () => edit((s) => `**${s.trim()}**`, "bold text") },
     { label: "Italic", icon: Italic, run: () => edit((s) => `*${s.trim()}*`, "italic text") },
-    { label: "Link", icon: Link2, run: addLink },
+    { label: "Link", icon: Link2, run: () => setAsk({ kind: "link" }) },
     { label: "Bulleted list", icon: List, run: () => edit(eachLine(() => "- "), "List item", true) },
     { label: "Numbered list", icon: ListOrdered, run: () => edit(eachLine((i) => `${i + 1}. `), "List item", true) },
     { label: "Quote", icon: Quote, run: () => edit(eachLine(() => "> "), "Quote", true) },
     { label: "Add image", icon: ImagePlus, run: () => bodyImageRef.current?.click() },
   ];
 
+  const googleTitle = `${input.seoTitle || input.title || "Post title"} - Howard M. Shore`;
+  const googleText = input.seoDescription || input.excerpt || markdownToText(input.body).replace(/\s+/g, " ");
+  const state = busy || (dirty ? "Unsaved changes" : notice.ok) || (live ? "Published" : post ? "Draft" : "New draft");
+
   return (
     <>
-      <div className="sticky top-0 z-10 -mx-4 mb-5 border-b border-border bg-muted px-4 py-3 md:-mx-8 md:px-8">
-        <div className="flex flex-wrap items-center gap-3">
-          <Link href="/admin/posts/" className="text-sm font-medium text-primary hover:underline">
+      <div className="sticky top-0 z-20 -mx-4 -mt-8 mb-8 border-b border-border bg-white px-4 md:mx-0 md:-mt-12 md:mb-10 md:px-0">
+        <div className="flex min-h-16 flex-wrap items-center gap-x-6 gap-y-2 py-3">
+          <Link href="/admin/posts/" className={buttonClass("quiet")}>
             ← Blog posts
           </Link>
-          {post && <StatusBadge status={status} />}
-          <span className="text-sm text-muted-foreground" aria-live="polite">
-            {busy || (dirty ? "Unsaved changes" : "")}
+          <span role="status" className={cn("text-sm", dirty && !busy ? "font-semibold text-[#8a6410]" : "text-muted-foreground")}>
+            {state}
           </span>
-          <div className="ml-auto flex flex-wrap items-center gap-2">
+          <div className="ml-auto flex flex-wrap items-center gap-x-5 gap-y-2">
             {live && (
-              <Button asChild variant="ghost" size="sm">
-                <a href={`/${post!.slug}/`} target="_blank">
-                  View post
-                </a>
-              </Button>
+              <a href={`/${post!.slug}/`} target="_blank" className={buttonClass("quiet")}>
+                View post
+              </a>
             )}
-            <Button variant="outline" size="sm" disabled={Boolean(busy)} onClick={() => save("draft")}>
-              {live ? "Unpublish" : "Save draft"}
-            </Button>
-            <Button size="sm" disabled={Boolean(busy)} onClick={() => save("published")}>
+            {live ? (
+              <ConfirmButton
+                kind="quiet"
+                label="Unpublish"
+                question="Its address will stop working, also in Google."
+                confirmLabel="Yes, unpublish"
+                disabled={Boolean(busy)}
+                onConfirm={() => save("draft")}
+              />
+            ) : (
+              <button type="button" disabled={Boolean(busy)} onClick={() => save("draft")} className={buttonClass("plain")}>
+                Save draft
+              </button>
+            )}
+            <button type="button" disabled={Boolean(busy)} onClick={() => save("published")} className={buttonClass("primary")}>
               {live ? "Update" : "Publish"}
-            </Button>
+            </button>
           </div>
         </div>
-        {(notice.error || notice.ok) && (
-          <div className="mt-3">
-            <Notice {...notice} />
+        {notice.error && (
+          <div className="pb-3">
+            <Notice error={notice.error} />
           </div>
         )}
       </div>
 
       <h1 className="sr-only">{post ? "Edit post" : "New post"}</h1>
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
-        <Panel className="space-y-5">
-          <Field label="Title">
+      <div className="grid items-start gap-x-16 gap-y-14 xl:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0 max-w-[760px]">
+          <textarea
+            aria-label="Title"
+            value={input.title}
+            maxLength={200}
+            rows={1}
+            placeholder="Title"
+            onKeyDown={(e) => e.key === "Enter" && e.preventDefault()}
+            onChange={(e) => {
+              const title = e.target.value.replace(/\n/g, " ");
+              update({ title, ...(slugTouched ? {} : { slug: slugify(title) }) });
+            }}
+            className="block min-h-14 w-full resize-none bg-transparent font-serif text-4xl leading-[1.15] font-semibold tracking-tight outline-none [field-sizing:content] placeholder:text-[#9aa8af] supports-[field-sizing:content]:overflow-hidden focus-visible:shadow-[0_2px_0_var(--accent)] md:text-[2.75rem]"
+          />
+          <label className="mt-3 flex items-baseline text-[15px]">
+            <span className="shrink-0 text-muted-foreground">howardmshore.com/</span>
             <input
-              value={input.title}
-              maxLength={200}
-              onChange={(e) =>
-                update({ title: e.target.value, ...(slugTouched ? {} : { slug: slugify(e.target.value) }) })
-              }
-              className={cn(inputClass, "font-serif text-xl")}
+              aria-label="Web address"
+              aria-describedby="address-hint"
+              value={input.slug}
+              disabled={slugLocked}
+              maxLength={100}
+              placeholder="web-address"
+              onChange={(e) => {
+                setSlugTouched(true);
+                update({ slug: e.target.value.toLowerCase().replace(/\s+/g, "-") });
+              }}
+              className="min-w-0 flex-1 border-b border-[#aebbc1] bg-transparent pb-0.5 text-primary outline-none hover:border-primary focus-visible:border-accent disabled:border-transparent disabled:text-muted-foreground"
             />
-          </Field>
-          <Field
-            label="Web address"
-            hint={slugLocked ? "Locked so existing links and Google results keep working." : "Can't be changed once published."}
-          >
-            <span className="flex items-center gap-1 text-sm">
-              <span className="shrink-0 text-muted-foreground">howardmshore.com/</span>
-              <input
-                value={input.slug}
-                disabled={slugLocked}
-                maxLength={100}
-                onChange={(e) => {
-                  setSlugTouched(true);
-                  update({ slug: e.target.value.toLowerCase().replace(/\s+/g, "-") });
-                }}
-                className={inputClass}
-              />
-            </span>
-          </Field>
+          </label>
+          <p id="address-hint" className="mt-1.5 text-[13px] text-muted-foreground">
+            {slugLocked ? "Locked so existing links and Google results keep working." : "Can’t be changed once published."}
+          </p>
 
-          <div>
-            <div className="flex flex-wrap items-center gap-1 rounded-t border border-b-0 border-border bg-muted p-1.5">
+          <div className="mt-8 border-y border-border bg-white md:sticky md:top-16 md:z-10">
+            <div className="flex flex-wrap items-center gap-0.5 py-1.5">
               {tools.map(({ label, icon: Icon, run: onClick }) => (
                 <button
                   key={label}
@@ -228,164 +250,219 @@ export function PostEditor({ post, categories }: { post?: EditablePost; categori
                   aria-label={label}
                   disabled={preview || Boolean(busy)}
                   onClick={onClick}
-                  className="grid size-8 cursor-pointer place-items-center rounded hover:bg-white disabled:pointer-events-none disabled:opacity-40"
+                  className="grid size-9 cursor-pointer place-items-center rounded-[3px] text-primary outline-none hover:bg-muted focus-visible:ring-2 focus-visible:ring-accent disabled:pointer-events-none disabled:opacity-35"
                 >
-                  <Icon className="size-4" aria-hidden />
+                  <Icon className="size-[18px]" aria-hidden />
                 </button>
               ))}
               <button
                 type="button"
                 aria-pressed={preview}
-                onClick={() => setPreview(!preview)}
-                className="ml-auto cursor-pointer rounded px-3 py-1.5 text-sm font-semibold text-primary hover:bg-white"
+                onClick={() => {
+                  setPreview(!preview);
+                  setAsk(undefined);
+                }}
+                className={buttonClass("quiet", "ml-auto px-2")}
               >
                 {preview ? "Back to writing" : "Preview"}
               </button>
             </div>
-            <input
-              ref={bodyImageRef}
-              type="file"
-              accept="image/jpeg,image/png,image/webp,image/gif"
-              hidden
-              onChange={(e) => {
-                const at = bodyRef.current?.selectionEnd ?? input.body.length;
-                upload(e.target.files?.[0], (url) => {
-                  const alt = (prompt("Describe the image in a few words") ?? "").replace(/[[\]\n]/g, "").trim();
-                  // Read the latest text: it may have changed while the image was uploading.
-                  setInput((c) => ({
-                    ...c,
-                    body: `${c.body.slice(0, at).trimEnd()}\n\n![${alt}](${url})\n\n${c.body.slice(at).trimStart()}`.trimStart(),
-                  }));
-                  setDirty(true);
-                });
-                e.target.value = "";
-              }}
-            />
-            {preview ? (
-              <div className="min-h-[520px] rounded-b border border-border p-6">
-                <p className="mb-6 font-serif text-4xl">{input.title || "Untitled"}</p>
-                <div className="prose-hms" dangerouslySetInnerHTML={{ __html: markdownToHtml(input.body) }} />
-              </div>
-            ) : (
-              <textarea
-                ref={bodyRef}
-                aria-label="Article"
-                value={input.body}
-                onChange={(e) => update({ body: e.target.value })}
-                placeholder="Write or paste the article here. Leave an empty line between paragraphs."
-                className={cn(inputClass, "block min-h-[520px] rounded-t-none p-4 text-base leading-7")}
-              />
-            )}
+            {ask && <AskBar key={ask.kind} kind={ask.kind} onAnswer={answer} onCancel={() => setAsk(undefined)} />}
           </div>
-        </Panel>
-
-        <div className="space-y-6">
-          <Panel>
-            <h2 className="mb-3 text-lg">Cover image</h2>
-            {input.image && (
-              <div className="relative mb-3 aspect-[3/2] overflow-hidden rounded bg-muted">
-                <Image src={input.image} alt="" fill sizes="300px" className="object-cover" />
-              </div>
-            )}
-            <input
-              type="file"
-              aria-label="Choose cover image"
-              accept="image/jpeg,image/png,image/webp,image/gif"
-              disabled={Boolean(busy)}
-              onChange={(e) => {
-                upload(e.target.files?.[0], (url) => update({ image: url, imageAlt: "" }));
-                e.target.value = "";
-              }}
-              className="w-full text-sm text-transparent file:mr-3 file:cursor-pointer file:rounded-full file:border file:border-border file:bg-white file:px-4 file:py-2 file:text-sm file:font-medium file:text-foreground hover:file:bg-muted"
+          <input
+            ref={bodyImageRef}
+            type="file"
+            accept={IMAGE_TYPES}
+            hidden
+            onChange={(e) => {
+              const at = bodyRef.current?.selectionEnd ?? input.body.length;
+              upload(e.target.files?.[0], (url) => setAsk({ kind: "image", url, at }));
+              e.target.value = "";
+            }}
+          />
+          {preview ? (
+            <div className="admin-fade prose-hms min-h-[520px] pt-8" dangerouslySetInnerHTML={{ __html: markdownToHtml(input.body) }} />
+          ) : (
+            <textarea
+              ref={bodyRef}
+              aria-label="Article"
+              value={input.body}
+              // The place chosen for an image must not shift while its description is being typed.
+              readOnly={ask?.kind === "image"}
+              onChange={(e) => update({ body: e.target.value })}
+              placeholder="Write or paste the article here. Leave an empty line between paragraphs."
+              className="admin-fade block max-h-none min-h-[560px] w-full resize-none bg-transparent pt-8 text-[17px] leading-8 outline-none [field-sizing:content] placeholder:text-[#7d8b92] supports-[field-sizing:content]:overflow-hidden"
             />
+          )}
+        </div>
+
+        <div className="border-t-2 border-primary">
+          <section aria-labelledby="cover" className="border-b border-border py-6">
+            <h2 id="cover" className="mb-3 text-lg font-semibold">
+              Cover image
+            </h2>
+            <label
+              className={cn(
+                "relative block cursor-pointer has-focus-visible:ring-2 has-focus-visible:ring-accent has-focus-visible:ring-offset-2",
+                busy && "pointer-events-none opacity-60",
+              )}
+            >
+              {input.image ? (
+                <>
+                  <span className="relative block aspect-[3/2] overflow-hidden bg-muted">
+                    <Image src={input.image} alt="" fill sizes="320px" className="object-cover" />
+                  </span>
+                  <span className="mt-2.5 block text-sm font-semibold text-primary underline-offset-4 hover:underline">Replace image</span>
+                </>
+              ) : (
+                <span className="grid aspect-[3/2] place-items-center border border-dashed border-[#8fa0a8] bg-muted text-sm font-semibold text-primary hover:border-primary">
+                  Choose an image
+                </span>
+              )}
+              <input
+                type="file"
+                aria-label="Choose cover image"
+                accept={IMAGE_TYPES}
+                disabled={Boolean(busy)}
+                onChange={(e) => {
+                  upload(e.target.files?.[0], (url) => update({ image: url, imageAlt: "" }));
+                  e.target.value = "";
+                }}
+                className="sr-only"
+              />
+            </label>
             {input.image && (
-              <div className="mt-3 space-y-3">
+              <div className="mt-4 space-y-3">
                 <Field label="Image description" hint="Read aloud to blind visitors and used by Google.">
-                  <input
-                    value={input.imageAlt}
-                    maxLength={300}
-                    onChange={(e) => update({ imageAlt: e.target.value })}
-                    className={inputClass}
-                  />
+                  <input value={input.imageAlt} maxLength={300} onChange={(e) => update({ imageAlt: e.target.value })} className={inputClass} />
                 </Field>
-                <button
-                  type="button"
-                  onClick={() => update({ image: "", imageAlt: "" })}
-                  className="cursor-pointer text-sm text-red-700 hover:underline"
-                >
+                <button type="button" onClick={() => update({ image: "", imageAlt: "" })} className={buttonClass("danger")}>
                   Remove image
                 </button>
               </div>
             )}
-          </Panel>
+          </section>
 
-          <Panel>
-            <fieldset>
-              <legend className="mb-3 font-serif text-lg">Categories</legend>
-              <div className="space-y-2">
-                {categories.map((c) => (
-                  <label key={c} className="flex items-start gap-2 text-sm">
-                    <input
-                      type="checkbox"
-                      className="mt-0.5 accent-primary"
-                      checked={input.categories.includes(c)}
-                      onChange={(e) =>
-                        update({
-                          categories: e.target.checked
-                            ? [...input.categories, c]
-                            : input.categories.filter((x) => x !== c),
-                        })
-                      }
-                    />
-                    {c}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-          </Panel>
+          <fieldset className="w-full border-b border-border py-6">
+            <legend className="float-left mb-3 w-full font-serif text-lg font-semibold tracking-tight">Categories</legend>
+            <div className="clear-both space-y-2.5">
+              {categories.map((c) => (
+                <label key={c} className="flex cursor-pointer items-start gap-2.5 text-[15px] leading-5">
+                  <input
+                    type="checkbox"
+                    className="mt-0.5 size-4 shrink-0 accent-primary"
+                    checked={input.categories.includes(c)}
+                    onChange={(e) =>
+                      update({
+                        categories: e.target.checked ? [...input.categories, c] : input.categories.filter((x) => x !== c),
+                      })
+                    }
+                  />
+                  {c}
+                </label>
+              ))}
+            </div>
+          </fieldset>
 
-          <Panel className="space-y-4">
-            <h2 className="text-lg">Summary and Google listing</h2>
-            <Field label="Summary" hint="Shown on blog cards. Left empty, the start of the article is used.">
-              <textarea
-                value={input.excerpt}
-                rows={3}
-                maxLength={400}
-                onChange={(e) => update({ excerpt: e.target.value })}
-                className={inputClass}
-              />
+          <section aria-labelledby="summary" className="border-b border-border py-6">
+            <h2 id="summary" className="mb-3 text-lg font-semibold">
+              Summary
+            </h2>
+            <Field label="Blog card text" hint="Left empty, the start of the article is used.">
+              <textarea value={input.excerpt} rows={3} maxLength={400} onChange={(e) => update({ excerpt: e.target.value })} className={inputClass} />
             </Field>
-            <Field label="Google title" hint="Optional. Left empty, the post title is used.">
-              <input
-                value={input.seoTitle}
-                maxLength={200}
-                onChange={(e) => update({ seoTitle: e.target.value })}
-                className={inputClass}
-              />
-            </Field>
-            <Field label="Google description" hint={`Best under 160 characters (now ${input.seoDescription.length}).`}>
-              <textarea
-                value={input.seoDescription}
-                rows={3}
-                maxLength={400}
-                onChange={(e) => update({ seoDescription: e.target.value })}
-                className={inputClass}
-              />
-            </Field>
-          </Panel>
+          </section>
+
+          <section aria-labelledby="google" className="py-6">
+            <h2 id="google" className="mb-3 text-lg font-semibold">
+              In Google
+            </h2>
+            {/* Imitates a search result, so it uses Google's own font and colours. */}
+            <div className="mb-5 border border-border p-4 font-[Arial,sans-serif]">
+              <p className="truncate text-xs text-[#4d5156]">howardmshore.com › {input.slug || "web-address"}</p>
+              <p className="mt-1 line-clamp-2 text-lg leading-snug break-words text-[#1a0dab]">{googleTitle}</p>
+              <p className="mt-1 line-clamp-3 text-[13px] leading-5 break-words text-[#4d5156]">
+                {googleText.length > 160 ? `${googleText.slice(0, 157).trimEnd()}…` : googleText || "The description appears here."}
+              </p>
+            </div>
+            <div className="space-y-4">
+              <Field label="Google title" hint="Left empty, the post title is used.">
+                <input value={input.seoTitle} maxLength={200} onChange={(e) => update({ seoTitle: e.target.value })} className={inputClass} />
+              </Field>
+              <Field label="Google description" hint={`Best under 160 characters. Now ${input.seoDescription.length}.`}>
+                <textarea
+                  value={input.seoDescription}
+                  rows={3}
+                  maxLength={400}
+                  onChange={(e) => update({ seoDescription: e.target.value })}
+                  className={inputClass}
+                />
+              </Field>
+            </div>
+          </section>
 
           {post?.edited && (
-            <button
-              type="button"
-              disabled={Boolean(busy)}
-              onClick={remove}
-              className="cursor-pointer text-sm text-red-700 hover:underline disabled:opacity-50"
-            >
-              {post.imported ? "Restore the original article" : "Delete this post"}
-            </button>
+            <div className="border-t border-border pt-6">
+              <ConfirmButton
+                label={post.imported ? "Restore the original article" : "Delete this post"}
+                question={post.imported ? "All edits will be lost." : "Delete it for good?"}
+                confirmLabel={post.imported ? "Yes, restore" : "Yes, delete"}
+                disabled={Boolean(busy)}
+                onConfirm={remove}
+              />
+            </div>
           )}
         </div>
       </div>
     </>
+  );
+}
+
+function AskBar({
+  kind,
+  onAnswer,
+  onCancel,
+}: {
+  kind: "link" | "image";
+  onAnswer: (value: string) => string | undefined;
+  onCancel: () => void;
+}) {
+  const [value, setValue] = useState("");
+  const [error, setError] = useState<string>();
+  const label = kind === "link" ? "Link address" : "Describe the image in a few words";
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault();
+        setError(onAnswer(value.trim()));
+      }}
+      onKeyDown={(e) => e.key === "Escape" && onCancel()}
+      className="admin-drop border-t border-border py-3"
+    >
+      <label htmlFor="ask" className="mb-1.5 block text-sm font-semibold">
+        {label}
+      </label>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <input
+          id="ask"
+          autoFocus
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          placeholder={kind === "link" ? "https://… or /speaking/" : ""}
+          className={cn(inputClass, "min-w-0 flex-1 basis-56")}
+        />
+        <button type="submit" className={buttonClass("primary")}>
+          {kind === "link" ? "Add link" : "Insert image"}
+        </button>
+        <button type="button" onClick={onCancel} className={buttonClass("quiet")}>
+          Cancel
+        </button>
+      </div>
+      {error && (
+        <div className="mt-2">
+          <Notice error={error} />
+        </div>
+      )}
+    </form>
   );
 }

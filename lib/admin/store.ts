@@ -189,8 +189,10 @@ export const saveBookingRequest = (b: BookingInput) =>
     message: b.message,
   });
 
-export const listBookingRequests = () =>
-  rest<BookingRequest[]>("GET", `booking_requests?select=${BOOKING_COLUMNS}&order=created_at.desc`);
+/** Newest first. Remembered per page view: the header and the page both ask. */
+export const listBookingRequests = cache(() =>
+  rest<BookingRequest[]>("GET", `booking_requests?select=${BOOKING_COLUMNS}&order=created_at.desc`),
+);
 
 export async function updateBookingRequest(id: string, handled: boolean) {
   if (UUID.test(id)) {

@@ -2,8 +2,7 @@
 
 import { useActionState } from "react";
 import type { FormState } from "@/app/admin/actions";
-import { Button } from "@/components/ui/button";
-import { Field, inputClass, Notice } from "@/components/admin/ui";
+import { buttonClass, Field, inputClass, Notice } from "@/components/admin/ui";
 
 type Action = (state: FormState, form: FormData) => Promise<FormState>;
 
@@ -12,7 +11,7 @@ export function AccountForm({ action, submit, mode }: { action: Action; submit: 
   const [state, formAction, pending] = useActionState(action, {});
   const creating = mode === "create";
   return (
-    <form action={formAction} className="space-y-4">
+    <form action={formAction} className="space-y-5">
       {creating && (
         <Field label="Name">
           <input name="name" required maxLength={100} autoComplete="off" className={inputClass} />
@@ -32,9 +31,9 @@ export function AccountForm({ action, submit, mode }: { action: Action; submit: 
         />
       </Field>
       <Notice {...state} />
-      <Button type="submit" disabled={pending} className="w-full">
+      <button type="submit" disabled={pending} className={buttonClass("primary", "h-11 px-6")}>
         {pending ? "Please wait…" : submit}
-      </Button>
+      </button>
     </form>
   );
 }

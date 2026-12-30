@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "./admin.css";
 
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s - Admin" },
@@ -7,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
-  return <div className="flex-1 bg-muted">{children}</div>;
+  return <div className="flex-1 bg-white">{children}</div>;
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { addUser } from "@/app/admin/actions";
 import { AccountForm } from "@/components/admin/account-form";
-import { PageHeading, Panel } from "@/components/admin/ui";
+import { PageHeading } from "@/components/admin/ui";
 import { UserRow } from "@/components/admin/user-row";
 import { requireUser } from "@/lib/admin/auth";
 import { listUsers } from "@/lib/admin/store";
@@ -9,7 +9,7 @@ import { listUsers } from "@/lib/admin/store";
 export const metadata: Metadata = { title: "Users" };
 
 const when = (iso?: string) =>
-  iso ? new Date(iso).toLocaleDateString("en-US", { dateStyle: "medium", timeZone: "America/New_York" }) : "Never";
+  iso ? new Date(iso).toLocaleDateString("en-US", { dateStyle: "medium", timeZone: "America/New_York" }) : "never";
 
 export default async function UsersPage() {
   const me = await requireUser();
@@ -17,8 +17,8 @@ export default async function UsersPage() {
   return (
     <>
       <PageHeading title="Users" />
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <ul className="divide-y divide-border rounded-lg border border-border bg-white">
+      <div className="grid gap-x-16 gap-y-12 xl:grid-cols-[minmax(0,1fr)_340px]">
+        <ul className="border-t-2 border-primary">
           {users.map((u) => (
             <UserRow
               key={u.id}
@@ -28,13 +28,15 @@ export default async function UsersPage() {
             />
           ))}
         </ul>
-        <Panel>
-          <h2 className="text-xl">Add a user</h2>
-          <p className="mt-1 mb-4 text-sm text-muted-foreground">
-            Users can manage every post and account. Send them the password privately.
+        <section aria-labelledby="add-user" className="border-t-2 border-primary pt-5">
+          <h2 id="add-user" className="text-xl font-semibold">
+            Add a user
+          </h2>
+          <p className="mt-1.5 mb-6 text-[15px] leading-6 text-muted-foreground">
+            They can edit every post, request and account. Send them the password privately.
           </p>
           <AccountForm action={addUser} submit="Add user" mode="create" />
-        </Panel>
+        </section>
       </div>
     </>
   );

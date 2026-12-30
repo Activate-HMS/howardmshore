@@ -129,7 +129,7 @@ export async function setBookingHandled(id: string, handled: boolean): Promise<F
   await requireUser();
   return attempt(async () => {
     await updateBookingRequest(id, handled);
-    revalidatePath("/admin/requests");
+    revalidatePath("/admin", "layout"); // the header shows the count
     return {};
   });
 }
@@ -138,7 +138,7 @@ export async function removeBookingRequest(id: string): Promise<FormState> {
   await requireUser();
   return attempt(async () => {
     await deleteBookingRequest(id);
-    revalidatePath("/admin/requests");
+    revalidatePath("/admin", "layout"); // the header shows the count
     return {};
   });
 }
