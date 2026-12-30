@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getPageBySlug } from "@/lib/content/load-page";
 import { organizationLogos } from "@/lib/content/assets";
 import { BlogArchiveList } from "@/components/sections/blog-archive-list";
+import { getAllPostMetas } from "@/lib/blog/get-posts";
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
 
 const TOPICS = [
@@ -26,9 +27,11 @@ type Props = {
   activeCategoryHref?: string;
 };
 
-export function BlogHubView({ pageSlug, activeCategoryHref }: Props) {
+/** The Blog page, and its Strategy version, which lists only the Strategy articles. */
+export async function BlogHubView({ pageSlug, activeCategoryHref }: Props) {
   const page = getPageBySlug(pageSlug);
   const blogPage = getPageBySlug("blog");
+  const posts = pageSlug === "blog--strategy" ? (await getAllPostMetas()).filter((p) => p.categories.includes("Strategy")) : undefined;
   const orgLogos = blogPage ? organizationLogos(blogPage) : [];
   const subtitle =
     page?.contentBlocks.find((b) => b.tag === "h5")?.text ??
@@ -71,6 +74,8 @@ export function BlogHubView({ pageSlug, activeCategoryHref }: Props) {
                   <Link
                     key={cat.href}
                     href={cat.href}
+                    // These two share this layout: stay at the buttons so the list visibly changes.
+                    scroll={!cat.href.startsWith("/blog/")}
                     aria-current={active ? "page" : undefined}
                     className={
                       active
@@ -87,7 +92,7 @@ export function BlogHubView({ pageSlug, activeCategoryHref }: Props) {
         </div>
       </section>
 
-      <BlogArchiveList />
+      <BlogArchiveList posts={posts} />
     </>
   );
 }

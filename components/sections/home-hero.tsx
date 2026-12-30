@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
 import externalLinks from "@/content/site/external-links.json";
 import { Button } from "@/components/ui/button";
 
@@ -58,10 +57,8 @@ export function HomeHero({ headline, heroPhoto, signature }: HomeHeroProps) {
             <Button asChild variant="outline" className="border-white/30 bg-white/10 text-white hover:bg-white/20">
               <Link href="/speaking/">Speaking</Link>
             </Button>
-            <Button asChild variant="ghost" className="text-white hover:bg-white/10 hover:text-white">
-              <a href={externalLinks.agiHome}>
-                Activate Group <ArrowRight className="size-4" />
-              </a>
+            <Button asChild variant="outline" className="border-white/30 bg-white/10 text-white hover:bg-white/20">
+              <a href={externalLinks.agiHome}>Activate Group</a>
             </Button>
           </div>
         </motion.div>
