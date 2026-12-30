@@ -7,6 +7,7 @@ import { JoinNewsletterSection } from "@/components/sections/join-newsletter-sec
 import { OrgLogoStrip } from "@/components/sections/org-logo-strip";
 import externalLinks from "@/content/site/external-links.json";
 import { ContactWithGlobe } from "@/components/ui/contact-with-globe";
+import { MediaBios, type Bio } from "@/components/sections/media-bios";
 import { MediaPhotographySection } from "@/components/sections/media-photography-section";
 import { getMediaGalleryItems } from "@/lib/content/media-gallery";
 import { MediaInterviewPlayer } from "@/components/ui/media-interview-player";
@@ -19,8 +20,6 @@ const CERT_LOGOS = [
 
 const VIDEOS = ["d5rX7DDwmfY", "PZ-dnMUNltw"] as const;
 const PODCAST = "/wp-content/uploads/2020/03/fpd2q6xwwsgsft17tzennequvb7b.mp3";
-
-type Bio = { id: string; label: string; html: string };
 
 type MediaViewProps = {
   page: PageDocument;
@@ -82,22 +81,7 @@ export function MediaView({ page, bios }: MediaViewProps) {
 
       <ContactWithGlobe mailSubject="Media inquiry" />
 
-      <section className="bg-white px-4 py-12 lg:px-8">
-        <div className="mx-auto max-w-6xl">
-          <h2 className="mb-6 text-center text-3xl font-bold text-primary">Media bios</h2>
-          <div className="grid items-start gap-6 lg:grid-cols-2">
-            {bios.map((bio) => (
-              <div key={bio.id} className="border border-border bg-[#faf9f7] p-6 md:p-8">
-                <h3 className="text-xl font-bold text-primary">{bio.label}</h3>
-                <div
-                  className="mt-3 space-y-3 text-[15px] leading-7 text-[#243038] [&_li]:ml-5 [&_li]:list-disc [&_ul]:space-y-1"
-                  dangerouslySetInnerHTML={{ __html: bio.html }}
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <MediaBios bios={bios} />
 
       <JoinNewsletterSection />
     </>
